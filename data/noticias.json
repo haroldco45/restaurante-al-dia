@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T12:37:19.610Z",
+  "actualizado": "2026-11-29T01:47:03.300Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -8,6 +8,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3QtWmNtSlRTUjBTOGt1RGVJU0g2emxCRUItMWlkVHZvZTFCR1JOSzlqcVVjSWR6VmttczJ0YVRsTDB1aDUyM0RhQ1k2VzVVcVktN2tqMzRPVlBnS1ZuaFZPOE4zTlJEWlBMVURwQkl6NHdMUXBYZWM3Q3dQa1daR1kzM3B4QzJoQVRHNFFTc1RlLXdNMjJ4MDZmRHlWdlVkLUUySUdrc05NMU5zXzJmbDZGYy1vVDVfQTRJeTVKV3JVelA4Mkdqa0hqSkNYZUxIdjJHVXhPejNNUl92S3c?oc=5",
       "fecha": "2026-11-26T20:51:52.000Z",
       "fuente": "El Sol de México",
+      "imagen": ""
+    },
+    {
+      "titulo": "Aumentan ganancias del sector restaurantero en México por concepto de 'ticket', no por más transacciones",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdXBVMlJhVk5sTUdJRlhQS0t3Q2l3Ry1ocDFRbEhsM3F5M3g5S1JhN3c5YmMzZmQzT2dxYmNEdzY0Nm5oWEhJX3JuN0NMakViZU1leHY1Y3RuYkVuc1FBR3hzZWVBUERYOXFuVmEwVVoyeFliRE9iWmU2RHBva181cmkzVFotOHV6X2UzVTQwS3R4ZWF3QW9Nc3JHV1F6bkZ5V0lTaDFNNk5ZUFB5ZmgxY0hnNWcxakRNRTQwVm14QzJid0JtYTdtV19pTQ?oc=5",
+      "fecha": "2026-11-26T19:03:00.000Z",
+      "fuente": "La Jornada",
       "imagen": ""
     },
     {
@@ -29,6 +36,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU8tQ1phRV81X05NeEZXNENGdGVlT3Rjb1RNRUNKNTVXa1RWNlVnbWZVUXhXMU1KTUc1enA3bm16TmYxNlItdVAyejRsZjcybFdyOEN0YlJvTHFrUTZxUllFWGMxY2pvam5Wdjd0VUNsVGVKaTBOa0FiNVpmZWVPRnM5UjdRalNTT080bkRibkZvRExlY3FfTTRrNlliU3lyem9CaUREOXpUaXVyMTc40gG0AUFVX3lxTE1hQXFmYllBU3pzMUVDWjhuTW9rdWo5RnZPTHExbGlXX210aUc0VXNEalMtci0yQXZLVUROVFhLRzlONTJCWTRNRFBBUU45MGVFemgwQ0R6NDY0dmRXVTVCanhYdVVCZFNpdk9RcXRBWHZvUGppYk94bUNXWDBRR1N4Ri1HRGVWXzVWUXItbVZYZG5ndTNteWdPNnBaVkpPVGxHaHZPNzJEWmluTEtkazhfZE5Rcw?oc=5",
       "fecha": "2026-11-25T18:12:35.000Z",
       "fuente": "El Colombiano",
+      "imagen": ""
+    },
+    {
+      "titulo": "Sóller acoge el primero de los talleres de cocina con pescado local para alumnos de FP de este curso",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaE1uaXRlVUthOXRrVTE4VTRUa0hnNnJHa2p3ZHMxQk83Mk9SWmdvUEx1SlRYeGNfcXhlSXVyTUQ0QXRtSXF3Z0dQQ29EbzZJTkdBWklqX1ZXZEhSZU9IS2FMc0xELVNVNmlNcFhfUGpsZWhJWTV1TmFNSEJTclJlMHpkUEJreWN3Tmpxby1yZ2tfWDlLRkZveFpBRmdXanZrc296R01BNUwzR1Z2V0Vwa3kzVjMwZEtOMnZpaUhhUC1qN1JUa3dyZzVueWk5RVFyVVpsZXFubDJzeC13Q3YxZzF2c3F3QWQxbFNCOA?oc=5",
+      "fecha": "2026-11-25T15:20:00.000Z",
+      "fuente": "Forbes España",
       "imagen": ""
     },
     {
@@ -284,13 +298,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Grandes eventos de octubre impulsaron al sector gastronómico de Medellín en medio de la crisis",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWHFVd2JfZEhFOHV4dGtlY2ZucFhQLTNkdmxYMGdTYXk5QVJud2VWUzl1Y0RXQ2N4ZGJNQV82UU1NbGpmZlVrMW9maUowbjJDd21sUGNTTzhwTU5vSVRqbmVuazc0UTQ4a1JSQ3MtYUk0RDFRRllfdGtIdEhPTk1ITjR0VnFQcWlKTWZhSlZlSUNzODRTSHlrY3dBZzlHX2xvdmQ3eE1SSUd5X0VGTUNGN0FLR29sQng0VmxBcDBhcDl2b29hU1ZIcHYwbzBld2FNbHdZUjFCejFseEnSAegBQVVfeXFMUGdHRjItMVhLS2VLNmU3d3pReUpPdE9vNk9LNFdwbTdGeXhHX3JLNkhtRzZKaGxCMEx0aGtkbUQ2YmozY0VRQ3RQZTlCQlIzc3ozeDBMTVdlaVpXVm52TXBUQXp1dEpqODA5N24tNHhNT3FLQ3VPeHFRZ2MzcXdic3FHbmZ4bzlILTdtdnlwRXpjQ3VKc3RDYzhCMXpuUmsya0Z3c2lxZGFmaG5TNUtoRGpIY1F5dUVWUXp0Skh5c1g4NU0yS2dfMkZfMlFORjdERXluc2FfMzFMNE1ycEJGVWtjdWZRVDdvQg?oc=5",
-      "fecha": "2026-11-17T23:24:39.000Z",
-      "fuente": "Blu Radio",
-      "imagen": ""
-    },
-    {
       "titulo": "El Mercado Central de Abastos acoge el 'Ajo Solidario' a beneficio del Comedor El Salvador en el marco de la Capitalidad Gastronómica 2026",
       "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkxyQWJ1M2RBNWZpSV9sTndWaEpIcHdjcTlYdTdCa1JPa2g4azc4dTJjLXpnMEo5RU42T2xjZEg2LXB2TnlITm5wbXYtZGIzbVlqYmdHZVpOVURNVlcxbzNLb0kxNWI0aExwUFlKbVlNX05vTTZtd0dKNy15eWwwcU1PZW5Belo2YUpwZS15Mm02LTUxa29CUzdlbC0tT1ZmR2FDMm1XeWpyQWtYTVVyZWpRdjItMEhEX3daTEtwLVhKbklHT0VZVjNrUzJfNkZhaWFoakNKWVpvRk81OXhqVFBtV21sdXJ3VjJ1VzBXbkM?oc=5",
       "fecha": "2026-11-17T15:52:23.000Z",
@@ -309,6 +316,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmptYW1XVXVpaktfdzViZmZyRWI2clJDcDRhQ1RqSHlkbG1mTzR4TlVISFRIelZwd2RZXy1ndW5GOW4yMjlENGFPUF91WE1ldGlXeU9SbWEtM2dubTdqb0Z1NS1RN01QbkhyTmJ1akEyaGY0UzRZNXVTcktzVmpQX1BELVE4RVVzb0pQbU9PbU9EdnRXbi1jWUlYbG12RVBPUG1HOXFoal91eXEzd3c?oc=5",
       "fecha": "2026-11-17T08:00:00.000Z",
       "fuente": "IFM Noticias",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grandes eventos de octubre impulsaron al sector gastronómico de Medellín en medio de la crisis",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWHFVd2JfZEhFOHV4dGtlY2ZucFhQLTNkdmxYMGdTYXk5QVJud2VWUzl1Y0RXQ2N4ZGJNQV82UU1NbGpmZlVrMW9maUowbjJDd21sUGNTTzhwTU5vSVRqbmVuazc0UTQ4a1JSQ3MtYUk0RDFRRllfdGtIdEhPTk1ITjR0VnFQcWlKTWZhSlZlSUNzODRTSHlrY3dBZzlHX2xvdmQ3eE1SSUd5X0VGTUNGN0FLR29sQng0VmxBcDBhcDl2b29hU1ZIcHYwbzBld2FNbHdZUjFCejFseEnSAegBQVVfeXFMUGdHRjItMVhLS2VLNmU3d3pReUpPdE9vNk9LNFdwbTdGeXhHX3JLNkhtRzZKaGxCMEx0aGtkbUQ2YmozY0VRQ3RQZTlCQlIzc3ozeDBMTVdlaVpXVm52TXBUQXp1dEpqODA5N24tNHhNT3FLQ3VPeHFRZ2MzcXdic3FHbmZ4bzlILTdtdnlwRXpjQ3VKc3RDYzhCMXpuUmsya0Z3c2lxZGFmaG5TNUtoRGpIY1F5dUVWUXp0Skh5c1g4NU0yS2dfMkZfMlFORjdERXluc2FfMzFMNE1ycEJGVWtjdWZRVDdvQg?oc=5",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "fuente": "Blu Radio",
       "imagen": ""
     },
     {
@@ -445,17 +459,17 @@
       "imagen": "http://www.bing.com/th?id=ONUT.o4xWoTcdhQX6XPo67MZLfg&pid=News"
     },
     {
-      "titulo": "Los eventos que impulsaron la gastronomía de Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlRSbkh5anRiRW1ibG9FZDVjMDJRc21Udk9EaUp1bGRydGJDMUJ5UVNhVjZxVkJhRnZpT3ExT0RYVFBVeS1INUpsSHFZNFRCNVVMT2VQcjdxNUpvU245dG9tbFhTX180YzF6UDJjSWJnVDktaWhFMkJXZGl1TTFiOE1jM1Z1MktpNkwxWUk1Ul9kZ3prRV90azhUVQ?oc=5",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "fuente": "Radio Tiempo",
-      "imagen": ""
-    },
-    {
       "titulo": "Los grandes eventos de octubre le dieron un respiro al sector gastronómico de Medellín",
       "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb0cyTUxfX0Z5YVFWUXN1anAxMjk3elpUNVBKM0ZadDJ1bWh1QklvVDVNcnRkMHlnYVZ5N0pyR1B6TTRVWUFQdDdycE9zRThuYWlUOEkwbXpkZ0otN0M2M0xKN21lYWk1RDdzZHhCRjdZMFc0dHdSOVhqRkFteGg0cU5OT2lXNTMxc0FIdkVWQXE4OWt5eWMxUnIwSlRaeU9qV1l1MUotZ3liX2pJYWVyc2tmUl9UWjI1U0NtdmRXRzBlLWh6Q25UMUVVOFkwTHYyNXItWmhveHQ2UjRJN2NFQVFB?oc=5",
       "fecha": "2026-11-12T08:00:00.000Z",
       "fuente": "Revista Semana",
+      "imagen": ""
+    },
+    {
+      "titulo": "Los eventos que impulsaron la gastronomía de Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlRSbkh5anRiRW1ibG9FZDVjMDJRc21Udk9EaUp1bGRydGJDMUJ5UVNhVjZxVkJhRnZpT3ExT0RYVFBVeS1INUpsSHFZNFRCNVVMT2VQcjdxNUpvU245dG9tbFhTX180YzF6UDJjSWJnVDktaWhFMkJXZGl1TTFiOE1jM1Z1MktpNkwxWUk1Ul9kZ3prRV90azhUVQ?oc=5",
+      "fecha": "2026-11-12T08:00:00.000Z",
+      "fuente": "Radio Tiempo",
       "imagen": ""
     },
     {
@@ -547,20 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTi1RY0VEdUNIRElQLTNZamJvQjJVTEgxV3B1UmNoXzR3ZG8yWDFjUWZ1ZmtHRmFYandtT0xZYmxIUXJhU1paNnlVZ18wdDBZRjFZYlVJRE44X2tlNVhJNWFqTFVobTQ3Y1BpYnlKdVVUbXU2VFVuWHl3TTNOVzZKUERhaHFXWVBqcUFmVlFyeVFuLXBLU0Q1VW5VTmk0c3dIckMzRFNjd27SAa4BQVVfeXFMTzZtX01hcEZQWUloV21kaTRMLTk0bTRSX28tRUZZT0JCc2pDOEVXMWdfNXc2YVhGZVJsLVdzcXN4dV9zQTBlUnBLNklyQXJScjkyenVpUnVnbkFZeWVXLV9PeElDNGhHbGQydXc4cWxhNFMtbWcta0lsaWZCdmFqdG5ZVVY5dlQxejdlV1BtZ1k0aU93TkEtSU1qX0xzUkIwMkx2aXBJcFBNTVp4UFN3?oc=5",
       "fecha": "2026-11-10T08:00:00.000Z",
       "fuente": "Gastroactitud",
-      "imagen": ""
-    },
-    {
-      "titulo": "Toledo acoge la entrega de los Premios Nacionales de Gastronomía 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeC1VcGFwSUJKRWIyNFpjTURmT012OEY0bUEyTHVBT1pKcFJxOHhfcDEzYXN0OGxJOVpIWGt6aEluWlQ4RzZRSlZ5b241MHJrclBQbldvZUNKcHZOd2Q2czZ2NkZQTHJuZnd4eVRLSzdLWFVVVmN3ekpqb0lpdnRoal81Q3paaE1UTl9fZ19GWHhORmg5bzRYbHF0UlJNdE9EYkE?oc=5",
-      "fecha": "2026-11-10T08:00:00.000Z",
-      "fuente": "Informativos.Net",
-      "imagen": ""
-    },
-    {
-      "titulo": "Almagro acoge el segundo Congreso Internacional de Gastronomía Cinegética",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjdXZEJlOGFlVmlUc20wVmZWVVluVWJtV2k4TVUyR1pWeWs0T2RtZVNDQzlienJSRzZCb2U1Nml1Z182VnQ3ZEdieFNhN1hqaWFidG40NC1wUkJ4RndNa0lRYmVydVBHenpHcDVCOENxS2xFUVNGTE43eDJucFhyX2dNc1dtdFRVRmZMUGlndkRxN1hiN1QwX0FTeGRkSk51OG1ta0w4aFhKM0RtZ0tRR2wxQ01UNDAwc2tjRWxHS0JlTFlWTmQw?oc=5",
-      "fecha": "2026-11-10T08:00:00.000Z",
-      "fuente": "cmmedia.es",
       "imagen": ""
     }
   ]
