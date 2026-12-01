@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-11-30T22:47:51.308Z",
+  "actualizado": "2026-12-01T11:24:44.443Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Guadalajara Acoge a Chefs Globales en el Evento de los 50 Mejores",
+      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFdTaFlIbmMxVGhBMVQ3Z2I4WmtaZlpISkFReVQtTGxfbDFQRWJzLXhJZFdrdHRUMndKNWVjVEFoVk05a2ZtU28wQjhvTTFQRzk5QUtIX1ZGUllhb1c2UFY2MF9fOVVnMFlkRWdhZU9raFlOTi1DbzVRTTVaNldxV2UwNHJoVUtRa1g4dnMyaWo1X1NYc1FfNzdmWXRWRjFLNkE?oc=5",
+      "fecha": "2026-12-01T08:01:36.000Z",
+      "fuente": "Dimension Turistica Magazine",
+      "imagen": ""
+    },
     {
       "titulo": "Asobares advierte que la cerveza podría subir hasta un 53 % y alerta por el avance del contrabando en Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjVyOVFjemc5R0RDdUZ0VnpfSzY1NGtiTTBnV1UxLXdWMnMzRlljeC1wNWswaFJwQTB6ZmFTUGFqMml3djFuUmtVR1hXODgtb0NXbThkZmVWMzc1SEhMY0U0aEdYUDhXWFBpUVdzdV9WQy1aUVRTSGlSd1VIOUFTYmhxN0xXeVB4dk9sX2cxNmpBMTdpYU1nMFVaaGpBTi1JNzJwLUUzcnVLSzE3RkdzUnI1VjdLYXZaaHpKNV9RTngzZExQUzBtd041MlQ?oc=5",
@@ -152,7 +159,7 @@
     },
     {
       "titulo": "Gremio de restaurantes pide “salvavidas” al Gobierno ante m&#225;s de 5.000 cierres en lo corrido del a&#241;o, &#191;de qu&#233; se trata?",
-      "enlace": "https://www.msn.com/es-co/alimentaci%C3%B3n-y-bebidas/general/gremio-de-restaurantes-pide-salvavidas-al-gobierno-ante-m%C3%A1s-de-5-000-cierres-en-lo-corrido-del-a%C3%B1o-de-qu%C3%A9-se-trata/ar-AA2i8uYM",
+      "enlace": "https://www.msn.com/es-co/dinero/other/gremio-de-restaurantes-pide-salvavidas-al-gobierno-ante-m%C3%A1s-de-5-000-cierres-en-lo-corrido-del-a%C3%B1o-de-qu%C3%A9-se-trata/ar-AA2i8uYM",
       "fecha": "2026-11-24T07:52:55.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.kVMsFepS7q-krUrFYbIT2Q&pid=News"
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSURjWF9lUVZBSHBheTJXcGFYRFo0Q3drUkN6OV9CODFENXlGRzJjelp6cGF6SEU0UG5ZRmRnLXVHYlRpVDVaeDJJVEFCY3VfMHZCWHpHTlVIbzhCRFdtMlJUTm5mNG1pLTktb0FHSVc3T1NGMmpBejllTjhwZXJVa3owOEU3T3NCZjZ2WHR2ZmNPOWktOFFGOG1nV2hoN3VzNDlNRDZxbVdTSjZxamE5YWluU2k5bG82ck5KUWlOQkxzSUd1TndLSk0zcTlLVFVGTVlLV3BjR3NlR1XSAeABQVVfeXFMTTZUQ0pXcjh6cGhucmpNRWlIYVZCTzF5bHREZ1lTQzNZd1lYMnFjRnhPZnFka3Q1M0YweDhzbjNtaUc0RTNkZC1rejQ3WURSVm1CaDd5Y285bmhHMWxMUUNzWVlnc0kyWDFNSmtlS1k2bVdsVEpDR1hGcDR0QkZQQUV4aU5OTVdIbTFLRFpkMmgtb2t1OV9SRVBPQ2k3d0t6b3N6V1pvbnBvclg1THd5cWhjYTlMRERBWUZTQ2I3OWFMc2R5ZE1KdUUxVnRTRzVybThqMGl0elNTdEd5Z3lBOHQ?oc=5",
       "fecha": "2026-11-11T08:00:00.000Z",
       "fuente": "El Informador",
-      "imagen": ""
-    },
-    {
-      "titulo": "¿Quién es el empresario detrás de la Zona K, en Bogotá? Tiene todo un imperio gastronómico",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXFvQU5aSVE5S3VBYXM5RjRocElfUngtOEZVTnRQNHBnT3R1T0RYcDMtU3hmYzBDUU1NQTNKUVhacTZWZkZrWExMVHlOTDdVRXRybXFOTjdMNGpZVklncklvTUxlRWNlUldRb29rVjYyVXQ4aGNtRkNHWnBSOFRzeUFtT296QmlZSGg5OHVRY2MtdDQ2VTk4eUN0OXE5TnhZYTVnRmhB0gGrAUFVX3lxTE04cmUtZHBvMHo3RFdiVG5pUW13ZlVndnR4RFUtUzI1MmFaUGhyQmE3b3FQUXZEWnZoZGdjdXpwd2dUZTFMOFBjS1gtZWtXRXVXSG9JVzJSb0xNV0VHVE5nM3J2MVJCS1F3ZkRoUFRaTHUzT2VlOE84cjl2cS1abWpvQ1FsdEhIUFF1TEVxSnBZaUxkeWc0UEZIbTFpSXg5dUViT3AwajRqSU56cw?oc=5",
-      "fecha": "2026-11-11T08:00:00.000Z",
-      "fuente": "Pulzo",
       "imagen": ""
     }
   ]
