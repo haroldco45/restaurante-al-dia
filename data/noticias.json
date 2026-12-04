@@ -1,13 +1,27 @@
 {
-  "actualizado": "2026-12-04T16:17:10.495Z",
+  "actualizado": "2026-12-04T23:25:00.964Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
     {
+      "titulo": "Apagones y falta de turistas golpean Santa Marta: 22 restaurantes cerrados y 1.100 empleos afectados",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXpLbUlVaHNFUDdEaEpLMm03dGdNZjRLWEJqbXVoUE1hMXBsdTN5UmZkM1ZvUHp2ZEUwT2oxVC1fd3JnMzNNbUg0X25DbkhTaWRobUhuT3docHRPdW55RVBhMkZLbFVsRlFFUkNmSU1JR3JFNlRMSmMtV3FEZWVYOThodEpOSzU0ak9NWjJYV0RTTXY4S2ItbWMyQ25QVDZ1cWhNRkc2TkdCcTlCY084b2NTTzJIZlB1QU5jNk9Tc25DWFR4WXNrV0ItMkFFZ9IB4gFBVV95cUxQQlJqUzc3YS1helRHNGR3amN3LXR2Qnc2V1p0cDBTS2d0WEluUmtGaE9WZElsb201WFVzem5Ta25acEFKeU85cVRwbEZnUXUxYjM4ZzJ3OXpwbXgxZTRmRjZqMV9ibjVmVk9yQVhhck9vS1llWUdSSTFhRERsNlpBeVpJRWkzcHR0TmU5MGgyMUhCQ1ZpYWtHRF9jMkFTZnVhQnBtVGpRWXRpUFAwZUJLeUw2VzhlV3lsZHFnM3R2X0s3TDZSNTVHR213Wno1S1pqTVNKdFc2cFNzOTFuZWtUVFB3?oc=5",
+      "fecha": "2026-12-04T22:13:56.000Z",
+      "fuente": "Caracol Radio",
+      "imagen": ""
+    },
+    {
+      "titulo": "Siete tendencias que dejó Premios LA BARRA 2026 en la gastronomía colombiana",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVdTT2dvZ3JHZ05GNHpyN1RiZW1KMTk5Y0FhSXZlT19LLUloZ1RJUElmV1d0RnNpQWVKTVpNVXltS08tSEZLTWhhX21ZRXZ5SW1fSkZ6MXBpQnNCV3BzUmpVbDNBclYyOWF2b1ZoOHBZeGFlZ2JMaE5RQUpKV09fcTk0OHEwcTh1eEl5NW9oeWhoUjl4N3JyY0hnQXFzeXpOZFp5SFc3ZUdhdUVKS3oyNFh2Nkh0YlRYck44eExWUmNEUFVj?oc=5",
+      "fecha": "2026-12-04T21:14:55.000Z",
+      "fuente": "Revista La Barra",
+      "imagen": ""
+    },
+    {
       "titulo": "Sa Feixina acoge cuatro días de música, gastronomía y tradiciones con la Feria de las Casas Regionales",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMmpBcThyZEZQUnhkcU11NlJNZVZRUkZKM1VYQ1FKNTh3OXBldDhJbjl3eHYyS255c24xV3FUbVhZdXhmSTRzMlVWTzhjWjRIN0g0dlFoRjE3dmhFTGI5T3IwVGFfZW5HcXJfNUdSbGkyajVQSFZHMjFqTThxRng1VEw0QTFPOU5DVHA2d2ZmMGhROU9wTDZaWTBWMzNtOHpWYUFfUGMza3p3M1Bhd0g0M0lkWENDdUNqN21CZDZiZC1uQ25FaTBzc0dCQjNEbmxod1FaemRlUE9tMkF1STlkeGVrZC1FUQ?oc=5",
-      "fecha": "2026-12-04T09:25:00.000Z",
-      "fuente": "Crónica Balear",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ0tkTDUwSk92VWpHM2dnVDE1aVlRR19DbGM1RV9VSl9SYzVnUzhOU2s2QjFJb0YtOXlENFFoeGdMTTVpbENOS0N2MHB5V0t6VkxtbmgyRm1pc3dLTFFQX3V4ZUJBTFJyc1hnZnN1cVpvYTJlOFplakdiUDRPRE16R0FyQzNaTjZoZVE2UjFhNE9ka2tjcE9faDlQZ1d5QlpwTWQ4TEZrUHFSeFNXVU05OUgwTkhxN0NqX1JTLXRMa3g1RVFaSDd6VDhVNERrNVlmNXp5aWh3XzBkMnBEZGhqMmdmdFZhNmM?oc=5",
+      "fecha": "2026-12-04T16:54:13.000Z",
+      "fuente": "Canal 4 Diario",
       "imagen": ""
     },
     {
@@ -15,6 +29,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMThpUzVSc09VUk02TDhQbjVaTlJldkpRV2Z2TW4zWU51anlFYjZKcU1NZkJUX1E3U2c0YktfTFJ3SHVpU1BpLVI4VnBKZXR0WGR0YVVfcDdVTk9LWnA5WkFRdHFDWWU0RVZhdGtlWVRIcmtWZi1hSVRhVWhDeFdCYk5ja1g1cS1EU0N4djZYQ2txRXFtZWd3Q3doRUdqcEVHNGYwR1VkM1NkWlRDb0t0dXBkZFBPNkZWUUpScE9yXzEtX2tOcUZIVVlGbmJ5RnZ5aldrQ2x4c0fSAd4BQVVfeXFMTUdLWUJyRnRDZmxSbTA5S1hoZzNxR0VRNzlXTGVpSHBiRWd5RGxmN1ViVW5JOWtDcV82eU1XaGpoLTJ4VklHb3d3ZHNLUEZFVmxMc0YtWWJERFdtNkw2TnhZSklyZDhvTDdaQ0NXN1hfMmh6RzFOZkJ0azdfN2h4cW9HU0xjNXlJdkQwc0phMnRZUlBGYmtEdm5fNlFJQXUwc2FPZ1NIMGlZa3paTlRwd1I0RmFKSGtNOXhlRzBzMVBFendYU0xYc2pCZVJTTi1RN1oxNUtGbUtnU1BVZXd3?oc=5",
       "fecha": "2026-12-03T12:42:45.000Z",
       "fuente": "Cartagena Actualidad",
+      "imagen": ""
+    },
+    {
+      "titulo": "Colombia conquistó el segundo puesto entre los mejores restaurantes de América Latina y sumó seis lugares en el top 50",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMU1VX1M0elZQaTllZ2xOcFlBaGxHZzdjaHFqTlgxSEhpZGgwa3I1OC05MGdrbWEwVHpEOVBPQnZ4Vm5KaFNtYkJsTnpEcmtsd3VOb2h2dmFkZEZkYUVjOXRKZmI2MjBNNUhUYkdkNVVvNVZGUXdyOC1hYUFkSzRmeEVpSVNSYktMNTVhZEEtd09waVNiWEJWMFRMaFZTZVlXNkYzLURHOU5SbVBVdngzVkhDRlNfaUxPOFpDZkFzR0szeDlPOVAzX2F1SHVxVm5vN3JkZlg0LTA4UG1yLWJSNDNWQllMNVZZMGkwNEdYYUU0WU5QdFHSAZACQVVfeXFMTksxOU96M1pTdDRPNmlFT0lsNHdNYWVzLXdLT3NDYkU1Q3pTbGN6RzBUMnBXMzJTVHA3UW1CWWNwZ3RkVzd2alByeGk1ZlJlek04WktLOVJta2V3RlZiOXR0a3FoWnlLQTlJUDk1Q1BrWjlJTGltbXFZbERYSms1bnItd25Fc0hpT29OZ1B1Y29oV1RMQUtxT0hRcFZRcEhJcl9EZHoyYjVPclRwc19kWjRsU1g3RzYzeVE1MEp4Vko3TXAtcXFCTktQS1pleE0xcV9HZU1nclBDYUU1T1ZrQ3p2Z1NwYU5SemFpTzhsZHZNUVVtaU1IOUZjUTVLWnVheEFkeHduMFFEVmRidnRQUVA?oc=5",
+      "fecha": "2026-12-02T21:15:00.000Z",
+      "fuente": "Infobae",
       "imagen": ""
     },
     {
@@ -26,9 +47,9 @@
     },
     {
       "titulo": "El Casino de Agricultura acoge la Primera Gala de la Anguila que unirá tradición, sostenibilidad y alta gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2FsUVhiV3V3MnlnVXpsc29ZSThxdlVLWW9NTkExQTdlNjdVTHEwcjZFRXg3VzRkZ2lnNXFONkJDWnZ6Tlk4SVlmRUVtNE0zVUp2UVRuZ2VwaGxvSmVCeTEtWVZxLXZtSkc0aUlsUGIwTFRGcWx0MjlyVXdoY3Jabk9xN0pjUkRQeTdmTVVqazJIdXJvUk9KQ0VrTDBHNmVtcG1XUTlvQXA1T2JHZmVBc2xsRk9nWDljT2ZQOFU4ZUVYLUpySFE2b0JwZ0Z6MmxQWmdRejZZQzNaOTZ4VmFITldCRmFrMWdVU1psX0UwN3JoNU0?oc=5",
-      "fecha": "2026-12-02T14:05:52.000Z",
-      "fuente": "Valencia Plaza",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLVU5RkI5T0ZhbVRDd2tDNDNUOWJNNmgtOHY1dWZFVFBrVm0xeUxabkFrNUhDTzR4SDVTcTNLSU01bVFRUnlFZGhHYkhCV0lYVlFlU1hUM1V5ZWhaZG5FS1NzWUxUblI0bTBNc1lKOFBqMEhUdmZtRm9DWUJic0MxTk1EN3RMNzNtMnBNM2VKSldJX1NMbTVyTGR6V3ZMbnFMSU9ZSzRmNG1wcmlxUG04Nm9OTm5EU2xaV09TdEE5aDNoc1B0NGtKaV92clcyYWg2YUliNjFLZ0RxU0kwSGZ6RVFmcUpUdXhZdzJHTnhPcHZfSk9IUVByQU9PSdIBgAJBVV95cUxQT3VoZm9sRExRM0w2N0JVYW5NVE9iQWNMd2RYR29FSGFhUmxobFV0WTNLZm5FbUdtZU9rNjNUaElTcUlESGZPT29YbUlnLTBEVXdqSHJHM3JQTVM0TUNyUi1NcGw4ekZzeFJ5Ql83eXlLRlNxUmJxdkE5ZFl3ekoza3hMbGVZQTF4SGdURHVvODFfS1o2OTE3QWFrMGdfblIxZWQ2N01Fem1VeGE1c2NJTmZoQ1F6TXhDX190TW1TVWpHdnJ1anJBTjNRRDl6MmFPcjk1V0psMGVZRnNkNFBVSDhBVzdQNVR2THE0UlZCRVlFZGJTUHJmUlFWWHhYNkpQ?oc=5",
+      "fecha": "2026-12-02T13:45:54.000Z",
+      "fuente": "El Debate",
       "imagen": ""
     },
     {
@@ -207,13 +228,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Gremio de restaurantes pide “salvavidas” al Gobierno ante más de 5.000 cierres en lo corrido del año, ¿de qué se trata? | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1RGc2F6VEtKaUgtQjBqQm1iejY3VjFNYk0wU0Z4UmNQZkN3bWl2dTY1MmdoVFQybDBLSlEzaGpHdElwOGtfQUlXLXZUVzZGQ0tvZUdZNldnSnFqbWJaNHFhSm1HMVNuTDlucld6ZG1ydWdvdGc2d0daa05PajZjOVpsT0ViYklqZDdfSDRuT0lXeGlfR3hQRU9hLU54ZlZEWWJFVDgtRHNYUldmMUU2dWtUS21yMWd0ZGM00gHAAUFVX3lxTFA0NEFjV2ptNUVQdDVjTnhzU1hlUldhWnViallIWHA5SXF1dlpYR3FMMEw1b2xTTHN5b2VLYVQ1Y2JaQW9tWDJlMG9YU1BhOFdkb0JlMnhSNEpvWldZU3R0aFo0QzRQWVFwRDdOc3FRM2FfSnFhZ18waFlUTDN3b1F3ZHZZdjdLb1o5Q0RMR01BaG9qcVFaRC1SY21FZjZ6a1lzYUI2Wk42Z0E3ZTRnc245Mkl3UnpYaG9xSlltQktiMw?oc=5",
-      "fecha": "2026-11-24T16:31:01.000Z",
-      "fuente": "El Colombiano",
-      "imagen": ""
-    },
-    {
       "titulo": "Valle Gran Rey acoge la sexta Semana África con música, danza y gastronomía senegalesa",
       "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNXRpeUFENDFOTFB5VFFjVk1uYXNsbmNVTmNSOHFzRnUzQ0FyVnRpTzJVbUJZdGhIZWZWa2RVVTZwT19YQTBJTEpMZ085T2kwSnc2WEd4d0JJTHVOSzdzU0pTZDFyQzlHdjJlX2pVLXRsQ1BadWF3Nk9kZ1U4SG1PXzVDNzd2STRIdktjR3hEOEJSN01lWmgyY3NPVXEyNGFkM2pQRTZPLTVBOWtna1dHZEwyZ2R1c1kzSU9Dd09PX2RNbk5hOUp3U1ExeTN1ZGJi?oc=5",
       "fecha": "2026-11-24T14:01:43.000Z",
@@ -235,18 +249,25 @@
       "imagen": ""
     },
     {
+      "titulo": "Losa del Obispo acoge en el puente de diciembre dos días de cultura, música, gastronomía y actividades gratuitas para toda la familia",
+      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkdy1pUTJNaVpjVlp6VXFmektIM1Qwb3E3eHhJODd4MS10ejhUSV9TeTNTcnFYOTYwNm56SlJrNUN6eU5YZk00bi1VN2pjZ1JEOEpOTURBQ0s2dHl0TV95aGVhd0ZtaGxsTEJ2dUpabGFwMUk?oc=5",
+      "fecha": "2026-11-24T08:00:00.000Z",
+      "fuente": "Valenciabonita",
+      "imagen": ""
+    },
+    {
+      "titulo": "Gremio de restaurantes pide “salvavidas” al Gobierno ante más de 5.000 cierres en lo corrido del año, ¿de qué se trata? | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ1RGc2F6VEtKaUgtQjBqQm1iejY3VjFNYk0wU0Z4UmNQZkN3bWl2dTY1MmdoVFQybDBLSlEzaGpHdElwOGtfQUlXLXZUVzZGQ0tvZUdZNldnSnFqbWJaNHFhSm1HMVNuTDlucld6ZG1ydWdvdGc2d0daa05PajZjOVpsT0ViYklqZDdfSDRuT0lXeGlfR3hQRU9hLU54ZlZEWWJFVDgtRHNYUldmMUU2dWtUS21yMWd0ZGM00gHAAUFVX3lxTFA0NEFjV2ptNUVQdDVjTnhzU1hlUldhWnViallIWHA5SXF1dlpYR3FMMEw1b2xTTHN5b2VLYVQ1Y2JaQW9tWDJlMG9YU1BhOFdkb0JlMnhSNEpvWldZU3R0aFo0QzRQWVFwRDdOc3FRM2FfSnFhZ18waFlUTDN3b1F3ZHZZdjdLb1o5Q0RMR01BaG9qcVFaRC1SY21FZjZ6a1lzYUI2Wk42Z0E3ZTRnc245Mkl3UnpYaG9xSlltQktiMw?oc=5",
+      "fecha": "2026-11-24T08:00:00.000Z",
+      "fuente": "El Colombiano",
+      "imagen": ""
+    },
+    {
       "titulo": "Gremio de restaurantes pide “salvavidas” al Gobierno ante m&#225;s de 5.000 cierres en lo corrido del a&#241;o, &#191;de qu&#233; se trata?",
       "enlace": "https://www.msn.com/es-co/alimentaci%C3%B3n-y-bebidas/general/gremio-de-restaurantes-pide-salvavidas-al-gobierno-ante-m%C3%A1s-de-5-000-cierres-en-lo-corrido-del-a%C3%B1o-de-qu%C3%A9-se-trata/ar-AA2i8uYM",
       "fecha": "2026-11-24T07:52:55.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.YCerk8ssRlNxMJlTPYYwGg&pid=News"
-    },
-    {
-      "titulo": "Losa del Obispo acoge en el puente de diciembre dos días de cultura, música, gastronomía y actividades gratuitas para toda la familia",
-      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkdy1pUTJNaVpjVlp6VXFmektIM1Qwb3E3eHhJODd4MS10ejhUSV9TeTNTcnFYOTYwNm56SlJrNUN6eU5YZk00bi1VN2pjZ1JEOEpOTURBQ0s2dHl0TV95aGVhd0ZtaGxsTEJ2dUpabGFwMUk?oc=5",
-      "fecha": "2026-11-24T00:40:39.000Z",
-      "fuente": "Valenciabonita",
-      "imagen": ""
     },
     {
       "titulo": "Jerez acoge un foro de gastronomía que aborda la cultura alimentaria en la ciudad a través de la historia",
@@ -300,7 +321,7 @@
     {
       "titulo": "El 14.º Festival Internacional de Cultura Gastronómica 2026 fomenta el intercambio cultural y la amistad",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOHBqV3AwZjIxMTJPMmhYSF8wWlRrdUFBbWFDeF94b3hCdF9CSHh3UEc2Tl91Qjg5WExVTU9QYWNoOXNKbDhPOFVnMGhJakl1bVZiU0g3MWVoaWtHUTVWZXk2d3M1SGI4dWViY3ZqX05uclNha0hPenIzOEZPZHJ3djh6T2ZwQXU5dmRhQ1NyT1NmRmhDa2d4UHNWYVd4NmNORlh6bGt5THN6TlZlWHkzTERndW91c044RWg3UTRnbWJHeTJUbEdFUnlOQ0MyTzVoVG8yRHpGYlE4T28?oc=5",
-      "fecha": "2026-11-22T08:54:09.000Z",
+      "fecha": "2026-11-22T08:00:00.000Z",
       "fuente": "Vietnam+ (VietnamPlus)",
       "imagen": ""
     },
@@ -540,27 +561,6 @@
       "enlace": "https://radiotiempo.co/secciones/noticias/los-eventos-que-impulsaron-la-gastronomia-de-medellin",
       "fecha": "2026-11-12T12:43:00.000Z",
       "fuente": "radiotiempo",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Edificio Ensanche acoge hoy la segunda jornada de Bilbao Moda con diseño, gastronomía y humor",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdnFpTURiUjJadmI5bmtQdEFuVF8yZ3VyelFxTDNnazFkWHhvNm05cTZWZWlXVVVGanJweTJXSks2TzhVV1duM0Z1cUVweTZ0ZXNRaDlWY0g3TVdjVF9DYnBWUzhtWEY4Smo0VDc5cGFKUFhXTkVYUldPZUZPN0J1SHpkRGFFSHBVcGpMTzFzSmdSU2oxcEtUcjc5SENoVUlFRVotcFRZS3h6NGJaTUw3Y0Nub3RUMHlOcnh2U2JGNlY5T1BQSi1JZkp6M2hhYTd5?oc=5",
-      "fecha": "2026-11-12T09:29:19.000Z",
-      "fuente": "BizkaiaGaur",
-      "imagen": ""
-    },
-    {
-      "titulo": "EDC Colombia y Ritvales ayudaron a reactivar la gastronom&#237;a de Medell&#237;n",
-      "enlace": "https://www.msn.com/es-co/dinero/general/edc-colombia-y-ritvales-ayudaron-a-reactivar-la-gastronom%C3%ADa-de-medell%C3%ADn/ar-AA2hjv6E",
-      "fecha": "2026-11-12T08:13:00.000Z",
-      "fuente": "MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.o4xWoTcdhQX6XPo67MZLfg&pid=News"
-    },
-    {
-      "titulo": "Los grandes eventos de octubre le dieron un respiro al sector gastronómico de Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb0cyTUxfX0Z5YVFWUXN1anAxMjk3elpUNVBKM0ZadDJ1bWh1QklvVDVNcnRkMHlnYVZ5N0pyR1B6TTRVWUFQdDdycE9zRThuYWlUOEkwbXpkZ0otN0M2M0xKN21lYWk1RDdzZHhCRjdZMFc0dHdSOVhqRkFteGg0cU5OT2lXNTMxc0FIdkVWQXE4OWt5eWMxUnIwSlRaeU9qV1l1MUotZ3liX2pJYWVyc2tmUl9UWjI1U0NtdmRXRzBlLWh6Q25UMUVVOFkwTHYyNXItWmhveHQ2UjRJN2NFQVFB?oc=5",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "fuente": "Revista Semana",
       "imagen": ""
     }
   ]
