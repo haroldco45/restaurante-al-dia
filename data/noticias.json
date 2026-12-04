@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-04T07:28:16.544Z",
+  "actualizado": "2026-12-04T16:17:10.495Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Sa Feixina acoge cuatro días de música, gastronomía y tradiciones con la Feria de las Casas Regionales",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMmpBcThyZEZQUnhkcU11NlJNZVZRUkZKM1VYQ1FKNTh3OXBldDhJbjl3eHYyS255c24xV3FUbVhZdXhmSTRzMlVWTzhjWjRIN0g0dlFoRjE3dmhFTGI5T3IwVGFfZW5HcXJfNUdSbGkyajVQSFZHMjFqTThxRng1VEw0QTFPOU5DVHA2d2ZmMGhROU9wTDZaWTBWMzNtOHpWYUFfUGMza3p3M1Bhd0g0M0lkWENDdUNqN21CZDZiZC1uQ25FaTBzc0dCQjNEbmxod1FaemRlUE9tMkF1STlkeGVrZC1FUQ?oc=5",
+      "fecha": "2026-12-04T09:25:00.000Z",
+      "fuente": "Crónica Balear",
+      "imagen": ""
+    },
     {
       "titulo": "El CCT acoge unas Jornadas de Alta Cocina con el chef dos estrellas Michelin Joel Castanyé",
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMThpUzVSc09VUk02TDhQbjVaTlJldkpRV2Z2TW4zWU51anlFYjZKcU1NZkJUX1E3U2c0YktfTFJ3SHVpU1BpLVI4VnBKZXR0WGR0YVVfcDdVTk9LWnA5WkFRdHFDWWU0RVZhdGtlWVRIcmtWZi1hSVRhVWhDeFdCYk5ja1g1cS1EU0N4djZYQ2txRXFtZWd3Q3doRUdqcEVHNGYwR1VkM1NkWlRDb0t0dXBkZFBPNkZWUUpScE9yXzEtX2tOcUZIVVlGbmJ5RnZ5aldrQ2x4c0fSAd4BQVVfeXFMTUdLWUJyRnRDZmxSbTA5S1hoZzNxR0VRNzlXTGVpSHBiRWd5RGxmN1ViVW5JOWtDcV82eU1XaGpoLTJ4VklHb3d3ZHNLUEZFVmxMc0YtWWJERFdtNkw2TnhZSklyZDhvTDdaQ0NXN1hfMmh6RzFOZkJ0azdfN2h4cW9HU0xjNXlJdkQwc0phMnRZUlBGYmtEdm5fNlFJQXUwc2FPZ1NIMGlZa3paTlRwd1I0RmFKSGtNOXhlRzBzMVBFendYU0xYc2pCZVJTTi1RN1oxNUtGbUtnU1BVZXd3?oc=5",
@@ -403,13 +410,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Restaurantes de Medellín realizarán evento solidario por la niñez del Chocó",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmptYW1XVXVpaktfdzViZmZyRWI2clJDcDRhQ1RqSHlkbG1mTzR4TlVISFRIelZwd2RZXy1ndW5GOW4yMjlENGFPUF91WE1ldGlXeU9SbWEtM2dubTdqb0Z1NS1RN01QbkhyTmJ1akEyaGY0UzRZNXVTcktzVmpQX1BELVE4RVVzb0pQbU9PbU9EdnRXbi1jWUlYbG12RVBPUG1HOXFoal91eXEzd3c?oc=5",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "fuente": "IFM Noticias",
-      "imagen": ""
-    },
-    {
       "titulo": "Grandes eventos de octubre impulsaron al sector gastronómico de Medellín en medio de la crisis",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWHFVd2JfZEhFOHV4dGtlY2ZucFhQLTNkdmxYMGdTYXk5QVJud2VWUzl1Y0RXQ2N4ZGJNQV82UU1NbGpmZlVrMW9maUowbjJDd21sUGNTTzhwTU5vSVRqbmVuazc0UTQ4a1JSQ3MtYUk0RDFRRllfdGtIdEhPTk1ITjR0VnFQcWlKTWZhSlZlSUNzODRTSHlrY3dBZzlHX2xvdmQ3eE1SSUd5X0VGTUNGN0FLR29sQng0VmxBcDBhcDl2b29hU1ZIcHYwbzBld2FNbHdZUjFCejFseEnSAegBQVVfeXFMUGdHRjItMVhLS2VLNmU3d3pReUpPdE9vNk9LNFdwbTdGeXhHX3JLNkhtRzZKaGxCMEx0aGtkbUQ2YmozY0VRQ3RQZTlCQlIzc3ozeDBMTVdlaVpXVm52TXBUQXp1dEpqODA5N24tNHhNT3FLQ3VPeHFRZ2MzcXdic3FHbmZ4bzlILTdtdnlwRXpjQ3VKc3RDYzhCMXpuUmsya0Z3c2lxZGFmaG5TNUtoRGpIY1F5dUVWUXp0Skh5c1g4NU0yS2dfMkZfMlFORjdERXluc2FfMzFMNE1ycEJGVWtjdWZRVDdvQg?oc=5",
       "fecha": "2026-11-17T08:00:00.000Z",
@@ -428,6 +428,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX0JTRjF2VThReVFIWTVIU00tYjR3X3lhVnZYOVQ4TkUwU1piWXI0M0NjY2xYUFFXMzE2UDh5UkttaXF1LVJRVTB0RVg3M1JCSXl6UG40ZU1raWN3QUNYbFFqZlo5S3gwMEpuMU5LVzkwRUY5cFNaeXdOVlBKMVItZld3RGJkaWw5eVFmOW5HUU14Y0tJeFoxUms2ZnVWbnMtVGlfLTcxOTdjbmpNRjV4RjVEOHJxZ3FqVlhKTXc0R3B4NGNUbHlJczd6X1FEYjcwblVmdFFR0gHqAUFVX3lxTE1mRTFQLVBuOEl0MkJEbHVrbnNMWG1ldkc3ZzVqQ081d0lDc3JZTFM1U1d6YmRjb2dNbWh5QzRoQUFkUzZQUTJTbE9qc2JzTVZWRXUyaU5lMEF1R1lkMldaay1fR1RLNXNjZ1RVR2tsNGZtdFJjYUlEa01ZUVl4b3hMYnJ0cFM5MGd0d0tENEFlZFRJcV9FTVpIel9hcy1vXzQtXzdZekR2R0pqLXZwaU1ZSWpmTkhsQnNjYXhNb2V6WW44RDNCNmtiVkFhQi12ei1wRmxEb2o4MkV2Z0RVZEVsemlkUFltdjlSdw?oc=5",
       "fecha": "2026-11-17T08:00:00.000Z",
       "fuente": "Cadena SER",
+      "imagen": ""
+    },
+    {
+      "titulo": "Restaurantes de Medellín realizarán evento solidario por la niñez del Chocó",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmptYW1XVXVpaktfdzViZmZyRWI2clJDcDRhQ1RqSHlkbG1mTzR4TlVISFRIelZwd2RZXy1ndW5GOW4yMjlENGFPUF91WE1ldGlXeU9SbWEtM2dubTdqb0Z1NS1RN01QbkhyTmJ1akEyaGY0UzRZNXVTcktzVmpQX1BELVE4RVVzb0pQbU9PbU9EdnRXbi1jWUlYbG12RVBPUG1HOXFoal91eXEzd3c?oc=5",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "fuente": "IFM Noticias",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOb0cyTUxfX0Z5YVFWUXN1anAxMjk3elpUNVBKM0ZadDJ1bWh1QklvVDVNcnRkMHlnYVZ5N0pyR1B6TTRVWUFQdDdycE9zRThuYWlUOEkwbXpkZ0otN0M2M0xKN21lYWk1RDdzZHhCRjdZMFc0dHdSOVhqRkFteGg0cU5OT2lXNTMxc0FIdkVWQXE4OWt5eWMxUnIwSlRaeU9qV1l1MUotZ3liX2pJYWVyc2tmUl9UWjI1U0NtdmRXRzBlLWh6Q25UMUVVOFkwTHYyNXItWmhveHQ2UjRJN2NFQVFB?oc=5",
       "fecha": "2026-11-12T08:00:00.000Z",
       "fuente": "Revista Semana",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los eventos que impulsaron la gastronomía de Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlRSbkh5anRiRW1ibG9FZDVjMDJRc21Udk9EaUp1bGRydGJDMUJ5UVNhVjZxVkJhRnZpT3ExT0RYVFBVeS1INUpsSHFZNFRCNVVMT2VQcjdxNUpvU245dG9tbFhTX180YzF6UDJjSWJnVDktaWhFMkJXZGl1TTFiOE1jM1Z1MktpNkwxWUk1Ul9kZ3prRV90azhUVQ?oc=5",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "fuente": "Radio Tiempo",
       "imagen": ""
     }
   ]
