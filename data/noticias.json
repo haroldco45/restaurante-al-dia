@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T23:25:00.964Z",
+  "actualizado": "2026-12-05T04:35:13.343Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -16,6 +16,13 @@
       "fecha": "2026-12-04T21:14:55.000Z",
       "fuente": "Revista La Barra",
       "imagen": ""
+    },
+    {
+      "titulo": "Bares y discotecas de Medell&#237;n ir&#225;n hasta tarde en diciembre: conozca las fechas y los sectores",
+      "enlace": "https://www.elcolombiano.com/medellin/horario-de-discotecas-bares-de-medellin-en-diciembre-OF44504381",
+      "fecha": "2026-12-04T18:24:00.000Z",
+      "fuente": "El Colombiano",
+      "imagen": "http://www.bing.com/th?id=ONUT.gfyt8YTDs364_MikzEKgWg&pid=News"
     },
     {
       "titulo": "Sa Feixina acoge cuatro días de música, gastronomía y tradiciones con la Feria de las Casas Regionales",
@@ -480,17 +487,17 @@
       "imagen": ""
     },
     {
-      "titulo": "EDC Colombia generó US$ 37,1 millones para Medellín mientras la gastronomía acumula 4.400 cierres en el país",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVll2aXkwUmNMZkQxanJyRFNxcjFOVzg2WFpwLTNYQXBET0NpSlg4UThXWWhBLTZkdXZTS2JaTUlCMG1UaDFZWmVBc3FqUjc5U2ZEWlBKVnJpSTljSFBQbHR4cFExYWZqZEJnYVlrXzNHVWR3aW50dlA3NmVldDd5aWRvSTVWclhGUHRRcFJtc00wMUh0RWJDNi1oRENZeFY5cjhMdDdEdFlLc1p4YkZMVktNcU1Mc25jQ3ppSnNlVWhJVzBGaUZ0SDhHSlZWdnFhWnVWSzJWSXpXbk5sYWNVemF5bXHSAf8BQVVfeXFMTzZvUDVDdGJzQ01lVGRSOUVYWjFGdEpMTkdMaEdnQ0RQVUVDLVZlODRUQ09ENHVvc2N3VmtIWm1NdERIenhnUDZueXNsRjUxbXE5b0Y2M0t1TDFObFpGZWUwZU52dlVOeWctUkZlcFJaazRZdGsxTnZ0eFNycjFxUDAxZWpIWWl5a2NJQVRCbHl0Y1hsZkVZc3hheDJwZVlPRmlhR1lxYkpQMEdLSG5PVnB6RUpsUmVRZ3phNlhiLVZxUkdiMFYxQ3NaQi1SdWIyeEpEcVd3MXVfaWJ6OFE4SjRQMkI5NW9oUXRkdzg1NDNNMTFYeVhVS3hwMHdWeExr?oc=5",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "fuente": "Infobae",
-      "imagen": ""
-    },
-    {
       "titulo": "asociación colombiana de gastronomía, Acoga Sustentó Iva del 8% al Ministro de Hacienda",
       "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHY3REQ2WTVSNkdNMTExQ2RHNVp3Z3JvU2phSzEweGJnX1dvOXpzMlRZbjZKdkMzQ1RHbVBKY1Z5VFRBS1drbm14SlJqTTFQS25tTHEwZFQyaUk1Sll6M2FwdWlYakJFMEZhUkYwSTlua2o5Tl9QdnFtOW00b1BBM25Sak45ZkhaVzEzWjlYYmJwakxRNnBOdQ?oc=5",
       "fecha": "2026-11-16T08:00:00.000Z",
       "fuente": "Revista La Barra",
+      "imagen": ""
+    },
+    {
+      "titulo": "EDC Colombia generó US$ 37,1 millones para Medellín mientras la gastronomía acumula 4.400 cierres en el país",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVll2aXkwUmNMZkQxanJyRFNxcjFOVzg2WFpwLTNYQXBET0NpSlg4UThXWWhBLTZkdXZTS2JaTUlCMG1UaDFZWmVBc3FqUjc5U2ZEWlBKVnJpSTljSFBQbHR4cFExYWZqZEJnYVlrXzNHVWR3aW50dlA3NmVldDd5aWRvSTVWclhGUHRRcFJtc00wMUh0RWJDNi1oRENZeFY5cjhMdDdEdFlLc1p4YkZMVktNcU1Mc25jQ3ppSnNlVWhJVzBGaUZ0SDhHSlZWdnFhWnVWSzJWSXpXbk5sYWNVemF5bXHSAf8BQVVfeXFMTzZvUDVDdGJzQ01lVGRSOUVYWjFGdEpMTkdMaEdnQ0RQVUVDLVZlODRUQ09ENHVvc2N3VmtIWm1NdERIenhnUDZueXNsRjUxbXE5b0Y2M0t1TDFObFpGZWUwZU52dlVOeWctUkZlcFJaazRZdGsxTnZ0eFNycjFxUDAxZWpIWWl5a2NJQVRCbHl0Y1hsZkVZc3hheDJwZVlPRmlhR1lxYkpQMEdLSG5PVnB6RUpsUmVRZ3phNlhiLVZxUkdiMFYxQ3NaQi1SdWIyeEpEcVd3MXVfaWJ6OFE4SjRQMkI5NW9oUXRkdzg1NDNNMTFYeVhVS3hwMHdWeExr?oc=5",
+      "fecha": "2026-11-16T08:00:00.000Z",
+      "fuente": "Infobae",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHBDbDhMSktVamh1T21XaXFkU2QzaTdYTmFMQkNBTHZSWVkyVElKS0oxUThDZzNuTmc0VGZZcWhTWUxmRXU1eWF3NW5Sb2lmcHp6OVVuYTNHaUJpR25jX0NVLXF2bUU0c2hjZTJXUEU0akJudWRpNjZMV09NWjBEZEJNMmhhbnVLVXpFX0N2emVxTzZIRGxDNFBpN1ZaRmFDWUVMRlc3VFVJVXVvb0dJSnU1V2lQUkJlbzAwVXV1VXF0ZUpFczFfU1hlek9xYjczOGhpVA?oc=5",
       "fecha": "2026-11-13T08:00:00.000Z",
       "fuente": "Revista La Barra",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los eventos que impulsaron la gastronom&#237;a de Medell&#237;n",
-      "enlace": "https://radiotiempo.co/secciones/noticias/los-eventos-que-impulsaron-la-gastronomia-de-medellin",
-      "fecha": "2026-11-12T12:43:00.000Z",
-      "fuente": "radiotiempo",
       "imagen": ""
     }
   ]
