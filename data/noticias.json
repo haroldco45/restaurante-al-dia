@@ -1,8 +1,22 @@
 {
-  "actualizado": "2026-12-06T19:26:21.592Z",
+  "actualizado": "2026-12-07T10:08:07.447Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Restaurantes en Colombia: persistir entre costos, cierres y cambio de hábitos",
+      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TTFltV0F3T1lLZ3J3S2pWSUJZMVU0WnRGQkVmbVdFMFhhbVE4cG1zcUxRaWpURmxBMWhkT2N5ZGJsX19pS21UWFpnVjlVTWNCZzJxR1Rval8zYklaT0xORjVTRG5rejIx?oc=5",
+      "fecha": "2026-12-07T06:00:45.000Z",
+      "fuente": "7 Caníbales",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cierres y alza de costos golpean a los restaurantes en Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ0pvbE5ocUdWYklVTXJTQkRSSXlPcjBWeXNBWXNBUXUta1llLS12bDZZeUZxa2p2WWwyaUxBcTVIR3B5YUJDckhGSUlWYlFLMURhM2ZZbm1nNnd6cE9nYUJLdEVUbTRSMVJZbFJmcktoYnBYWDgxWDgxb29VTzIwdW0wZw?oc=5",
+      "fecha": "2026-12-07T06:00:45.000Z",
+      "fuente": "Columna Digital",
+      "imagen": ""
+    },
     {
       "titulo": "Crisis gastronómica en Santa Marta: 22 restaurantes han cerrado y más de 1.100 empleos se han perdido en 2026",
       "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDdYTXhjU3YzcTZLR3FvbkFnbEVsWHh3WHA2YTFUWG1vNGN4U2pQSjl5NXR3ckQ3elZBNVdJV0FGQ1ZXaGZWV051UXBzZ1A0UHNkYmJuZl9NeldMWF9NZFBsQkd1enhCRFFzNTNidGxUYnlOQUR6dmVnSkZGY2tITndqUmFzSGZGOEJ5QmNhMWNTVEZpT2FwTFlUVl9JX0ZBSGNMNVNxc0U0c055U2ZRUnU5bUNIZThJWkZBamNkSDJPdW5GakxvaTExMEF3UlVZYnNNNkJxZVV1MnF1bHVzMm1COA?oc=5",
@@ -548,20 +562,6 @@
       "fecha": "2026-11-17T08:00:00.000Z",
       "fuente": "IFM Noticias",
       "imagen": ""
-    },
-    {
-      "titulo": "EDC Colombia gener&#243; US$ 37,1 millones para Medell&#237;n mientras la gastronom&#237;a acumula 4.400 cierres en el pa&#237;s",
-      "enlace": "https://www.infobae.com/colombia/2026/11/17/edc-colombia-genero-us-371-millones-para-medellin-mientras-la-gastronomia-acumula-4400-cierres-en-el-pais/",
-      "fecha": "2026-11-16T17:00:00.000Z",
-      "fuente": "Infobae",
-      "imagen": "http://www.bing.com/th?id=ONUT.K3lOj1CjbbqgSEPc19HriQ&pid=News"
-    },
-    {
-      "titulo": "Acodr&#233;s pide incluir la gastronom&#237;a en la agenda de competitividad de Ibagu&#233;",
-      "enlace": "https://vozdelpueblo920am.com/acodres-pide-incluir-la-gastronomia-en-la-agenda-de-competitividad-de-ibague/",
-      "fecha": "2026-11-16T16:00:00.000Z",
-      "fuente": "La Voz Del Pueblo - 920AM",
-      "imagen": "http://www.bing.com/th?id=ONUT.p8FFzE9Bt6mpttBjsdN-wQ&pid=News"
     }
   ]
 }
