@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T23:56:00.990Z",
+  "actualizado": "2026-12-08T09:32:11.427Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -30,6 +30,13 @@
       "fecha": "2026-12-07T12:20:00.000Z",
       "fuente": "Infobae",
       "imagen": ""
+    },
+    {
+      "titulo": "Medell&#237;n extiende la rumba de diciembre: bares y discotecas de 11 zonas podr&#225;n abrir hasta las 4:00 a. m.",
+      "enlace": "https://ifmnoticias.com/entretenimiento/medellin-extiende-la-rumba-de-diciembre-bares-y-discotecas-de-11-zonas-podran-ab/",
+      "fecha": "2026-12-07T10:13:00.000Z",
+      "fuente": "ifmnoticias",
+      "imagen": "http://www.bing.com/th?id=ONUT.d18Hxw2tm869Pq0wnWnBgw&pid=News"
     },
     {
       "titulo": "Restaurantes en Colombia: persistir entre costos, cierres y cambio de hábitos",
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnNzRmFDcWduYjJpb0RYZW14czgzUU9LNkd0eWozZ1NkWklONXFNVzRCdTlNOW1Ea0lkLTFCQmpRZ0RHY3QzV2dKa2pqNVRvUzkwSEpQVk5UclQ0QTVCZF9leGo1enpMOEFUOXl2ZmtYTXJtRWRvTkJ4ZzVzU0w0bkQ5Y0p1SlBSRDBzM21uVmdOMi1jWXpkVWFFaXRuQzgtSl9HcS0wTVlVWmR3RDVyLQ?oc=5",
       "fecha": "2026-11-18T08:00:00.000Z",
       "fuente": "HOLA",
-      "imagen": ""
-    },
-    {
-      "titulo": "GASTRONOMÍA | Adeje acoge el I Gastro Foro sobre Setas y Trufas dentro de la programación del Degustame 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbHA5Y1RfYXgtdkg2eWlVUTBka3FXOFd2Ni1sc1l5NlJGSHhjWmI3cnJTUnlyVWkzbXMxMU5pcWxBWW1UdmU4cHBNUm9KOWYzd1NBTzNaMUhiRGVrS2NtRTlFTTlacUlZOTVpd3dLUzNNUkF4NXBvXzJRT0l5MW1VSGpsNzhqcXpLTkF0eDRmYTRoRWt5QUNpc2FnOEhJaG5SaE5BMlVCYThOa2ctalQ5ZDVWaVBQMkVqLThPeVdKc3k1UklBYkJJT1l5OVd3eUhqbWVFa2xpeU1NLWotSlp1aw?oc=5",
-      "fecha": "2026-11-18T02:35:39.000Z",
-      "fuente": "Elblogoferoz",
       "imagen": ""
     }
   ]
