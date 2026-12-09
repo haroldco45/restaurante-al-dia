@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-08T09:32:11.427Z",
+  "actualizado": "2026-12-09T06:18:41.608Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Asobares advierte que la cerveza podría subir hasta un 53 % y alerta por el avance del contrabando en Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjVyOVFjemc5R0RDdUZ0VnpfSzY1NGtiTTBnV1UxLXdWMnMzRlljeC1wNWswaFJwQTB6ZmFTUGFqMml3djFuUmtVR1hXODgtb0NXbThkZmVWMzc1SEhMY0U0aEdYUDhXWFBpUVdzdV9WQy1aUVRTSGlSd1VIOUFTYmhxN0xXeVB4dk9sX2cxNmpBMTdpYU1nMFVaaGpBTi1JNzJwLUUzcnVLSzE3RkdzUnI1VjdLYXZaaHpKNV9RTngzZExQUzBtd041MlQ?oc=5",
+      "fecha": "2026-12-08T06:36:19.000Z",
+      "fuente": "LaVibrante.Com",
+      "imagen": ""
+    },
     {
       "titulo": "Reforma tributaria y restaurantes: La Barra abre un conversatorio gratuito antes del debate final en el Congreso",
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUdyYlVtc2JsQ3c5NjRFN3VNa3RWQTlseDFuOW9leC1MdXQ0NDdBSS1iQUlEV2dvRWZ5QVBQWjRGSHo0dDk3aFcxYzBlaGhJOWRiY1JWekRWT3laSDlUSkFkQW5HMmpXa0owTkFNX2h2RFdfemdEaU1KZFlfMXF5X1hoQVRvVG8zenBXTzgzb0lYa1paczRoV0dR?oc=5",
@@ -40,7 +47,7 @@
     },
     {
       "titulo": "Restaurantes en Colombia: persistir entre costos, cierres y cambio de hábitos",
-      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TTFltV0F3T1lLZ3J3S2pWSUJZMVU0WnRGQkVmbVdFMFhhbVE4cG1zcUxRaWpURmxBMWhkT2N5ZGJsX19pS21UWFpnVjlVTWNCZzJxR1Rval8zYklaT0xORjVTRG5rejIx?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iTWwtM29sZURiZ1dhNmFCcmU2MlQ4MnhIZVJiZkQwX05NNFV5cFB3Y2Q1bE9LNDFWN2hzaVIyMDRVSFR3RjZzZjF2ZzllcTQ3WEVjZHltZFJNMzJpdDRmbmtmQlZEbkRsT1hHd2ZwU2dheURFY3ZkVzdfWC1LUQ?oc=5",
       "fecha": "2026-12-07T06:00:45.000Z",
       "fuente": "7 Caníbales",
       "imagen": ""
@@ -58,6 +65,13 @@
       "fecha": "2026-12-07T05:58:00.000Z",
       "fuente": "Blu Radio",
       "imagen": "http://www.bing.com/th?id=ONUT.s_OKZOqEgOwBzlyaD37a3A&pid=News"
+    },
+    {
+      "titulo": "Crisis en servicios públicos y seguridad provoca el cierre de 22 restaurantes",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3VDQlpILTVfNWVOV2NoaEw2Q1F5X25sN2QzLUhTLV9FU1FVNDl2dzFMNWVZQVFtTXZHWHRqbzh4Qkh5VmJUbEpQSUZmZ2cwaHVGazRORi1HaXUzd3hDRXgxOHpNQ21Bc1cxUF9oYS1STzBaSlc0SGNBMWJacVR3blhrUmhwRE1UeEQ5VlBkc3h0QXRVV1FZZ1pXVjlyTmNFUklqOF9jS0JkVllIQ2Y1NkhUQnR2RFRSRkRLS2hKTVpPV01CVUloSGpEZUI?oc=5",
+      "fecha": "2026-12-06T12:25:00.000Z",
+      "fuente": "hoy diario del magdalena",
+      "imagen": ""
     },
     {
       "titulo": "Crisis gastronómica en Santa Marta: 22 restaurantes han cerrado y más de 1.100 empleos se han perdido en 2026",
@@ -187,9 +201,9 @@
     },
     {
       "titulo": "El Casino de Agricultura acoge la Primera Gala de la Anguila que unirá tradición, sostenibilidad y alta gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2FsUVhiV3V3MnlnVXpsc29ZSThxdlVLWW9NTkExQTdlNjdVTHEwcjZFRXg3VzRkZ2lnNXFONkJDWnZ6Tlk4SVlmRUVtNE0zVUp2UVRuZ2VwaGxvSmVCeTEtWVZxLXZtSkc0aUlsUGIwTFRGcWx0MjlyVXdoY3Jabk9xN0pjUkRQeTdmTVVqazJIdXJvUk9KQ0VrTDBHNmVtcG1XUTlvQXA1T2JHZmVBc2xsRk9nWDljT2ZQOFU4ZUVYLUpySFE2b0JwZ0Z6MmxQWmdRejZZQzNaOTZ4VmFITldCRmFrMWdVU1psX0UwN3JoNU0?oc=5",
-      "fecha": "2026-12-02T14:05:52.000Z",
-      "fuente": "Valencia Plaza",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLVU5RkI5T0ZhbVRDd2tDNDNUOWJNNmgtOHY1dWZFVFBrVm0xeUxabkFrNUhDTzR4SDVTcTNLSU01bVFRUnlFZGhHYkhCV0lYVlFlU1hUM1V5ZWhaZG5FS1NzWUxUblI0bTBNc1lKOFBqMEhUdmZtRm9DWUJic0MxTk1EN3RMNzNtMnBNM2VKSldJX1NMbTVyTGR6V3ZMbnFMSU9ZSzRmNG1wcmlxUG04Nm9OTm5EU2xaV09TdEE5aDNoc1B0NGtKaV92clcyYWg2YUliNjFLZ0RxU0kwSGZ6RVFmcUpUdXhZdzJHTnhPcHZfSk9IUVByQU9PSdIBgAJBVV95cUxQT3VoZm9sRExRM0w2N0JVYW5NVE9iQWNMd2RYR29FSGFhUmxobFV0WTNLZm5FbUdtZU9rNjNUaElTcUlESGZPT29YbUlnLTBEVXdqSHJHM3JQTVM0TUNyUi1NcGw4ekZzeFJ5Ql83eXlLRlNxUmJxdkE5ZFl3ekoza3hMbGVZQTF4SGdURHVvODFfS1o2OTE3QWFrMGdfblIxZWQ2N01Fem1VeGE1c2NJTmZoQ1F6TXhDX190TW1TVWpHdnJ1anJBTjNRRDl6MmFPcjk1V0psMGVZRnNkNFBVSDhBVzdQNVR2THE0UlZCRVlFZGJTUHJmUlFWWHhYNkpQ?oc=5",
+      "fecha": "2026-12-02T13:45:54.000Z",
+      "fuente": "El Debate",
       "imagen": ""
     },
     {
@@ -232,13 +246,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFdTaFlIbmMxVGhBMVQ3Z2I4WmtaZlpISkFReVQtTGxfbDFQRWJzLXhJZFdrdHRUMndKNWVjVEFoVk05a2ZtU28wQjhvTTFQRzk5QUtIX1ZGUllhb1c2UFY2MF9fOVVnMFlkRWdhZU9raFlOTi1DbzVRTTVaNldxV2UwNHJoVUtRa1g4dnMyaWo1X1NYc1FfNzdmWXRWRjFLNkE?oc=5",
       "fecha": "2026-12-01T08:01:36.000Z",
       "fuente": "Dimension Turistica Magazine",
-      "imagen": ""
-    },
-    {
-      "titulo": "Asobares advierte que la cerveza podría subir hasta un 53 % y alerta por el avance del contrabando en Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjVyOVFjemc5R0RDdUZ0VnpfSzY1NGtiTTBnV1UxLXdWMnMzRlljeC1wNWswaFJwQTB6ZmFTUGFqMml3djFuUmtVR1hXODgtb0NXbThkZmVWMzc1SEhMY0U0aEdYUDhXWFBpUVdzdV9WQy1aUVRTSGlSd1VIOUFTYmhxN0xXeVB4dk9sX2cxNmpBMTdpYU1nMFVaaGpBTi1JNzJwLUUzcnVLSzE3RkdzUnI1VjdLYXZaaHpKNV9RTngzZExQUzBtd041MlQ?oc=5",
-      "fecha": "2026-11-30T15:46:50.000Z",
-      "fuente": "LaVibrante.Com",
       "imagen": ""
     },
     {
@@ -334,7 +341,7 @@
     },
     {
       "titulo": "Hoteles y restaurantes m&#225;s caros y d&#243;lar barato: por qu&#233; Medell&#237;n espera menos gasto tur&#237;stico esta Navidad pese a los 400.000 visitantes proyectados",
-      "enlace": "https://www.msn.com/es-co/noticias/otras/hoteles-y-restaurantes-m%C3%A1s-caros-y-d%C3%B3lar-barato-por-qu%C3%A9-medell%C3%ADn-espera-menos-gasto-tur%C3%ADstico-esta-navidad-pese-a-los-400000-visitantes-proyectados/ar-AA2ie7s6",
+      "enlace": "https://www.msn.com/es-co/dinero/general/hoteles-y-restaurantes-m%C3%A1s-caros-y-d%C3%B3lar-barato-por-qu%C3%A9-medell%C3%ADn-espera-menos-gasto-tur%C3%ADstico-esta-navidad-pese-a-los-400-000-visitantes-proyectados/ar-AA2ie7s6",
       "fecha": "2026-11-25T09:56:55.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.nBnPLZmwobwJ2ML7yE1I6Q&pid=News"
@@ -404,7 +411,7 @@
     },
     {
       "titulo": "Gremio de restaurantes pide “salvavidas” al Gobierno ante m&#225;s de 5.000 cierres en lo corrido del a&#241;o, &#191;de qu&#233; se trata?",
-      "enlace": "https://www.msn.com/es-co/alimentaci%C3%B3n-y-bebidas/general/gremio-de-restaurantes-pide-salvavidas-al-gobierno-ante-m%C3%A1s-de-5-000-cierres-en-lo-corrido-del-a%C3%B1o-de-qu%C3%A9-se-trata/ar-AA2i8uYM",
+      "enlace": "https://www.msn.com/es-co/dinero/other/gremio-de-restaurantes-pide-salvavidas-al-gobierno-ante-m%C3%A1s-de-5-000-cierres-en-lo-corrido-del-a%C3%B1o-de-qu%C3%A9-se-trata/ar-AA2i8uYM",
       "fecha": "2026-11-24T07:52:55.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.YCerk8ssRlNxMJlTPYYwGg&pid=News"
@@ -424,13 +431,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Adeje acoge la jornada 'Sabor a Emprender' para impulsar el talento gastronómico y empresarial en el sur de Tenerife",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVo5cnpOTlI5THdPYnBtU0JsdFFTa0JiSGFZcS1UQ0kxYWVORUY1dmppT3k0T3NnbzR4eGhTZDlaVDd5MVFOaWVob1ctRS1zanRQZndvY3JpcFcxOXpBR2pKQWlhQzc3SnByaUpUeG9XNkVpTEVKc1NSWFdqMXA4cWw0VVlGTVFyVUNZcWRmYUVvelZEODlyOFlwS3FSYUcxX05nSWtKSUhidWM4WVZ4TV9KTFh6M0E1aGdwcy1jelhLNVhxdXhzVkdJdzBmdFByU19FRXo3elFuX0RtQ1E?oc=5",
-      "fecha": "2026-11-23T18:05:32.000Z",
-      "fuente": "Canal 4 Tenerife",
-      "imagen": ""
-    },
-    {
       "titulo": "Veganí, el restaurante vegano de la calle Feria, anuncia su cierre: «Nos vamos felices de haber podido aportar algo diferente»",
       "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnBfQWZ3T29iUTRCSVRhajhLYnVyZDdBUUlRbldZakxjUFpVQkJpNG8zLWl4aVJMZnRBRmFnZlZSYTB5VW84aTJ4b09kbTNIVjlKUlpPZ2xCdkdxRTV3OGpKRURJNDE1dDFUaFF0RGxUbkdvc1Z3ZG1ORm5tckk3bUxYekFPVlBzc0xySVRhMVVpN0NBanhpTWQ2TEo1NXhmTUpiVGFPeENIVF9jT3BqTTk2XzhLbVo3MmdvRjU5NWp3T0VzNERLNTRn0gHPAUFVX3lxTE5iYWNTZTIyZG8wZ3BRbFlqQ2ZSQ1gxakRfRGp4dzRWYTM2UzlkMnNjekhfZkpoM0JzRzgzM1BTYk4tOGZ1Tjd0OGNIc0x4UmhFVXpSN3dkZUplMkxjVFdoUEJLNjgxd1JrZzN3R0g4aFk0UkpaQ3lVdUVKZ283UWJUc091S0IxQll1WXVxTEdYVUE5N0ZzMFZYYl9rVmNwMk5HTGQ1RzlIeTVfTGpkM1hLVnFFcDc5SlQxOXVNaTNLMFVHcWR0d1l1QlRmb05JZw?oc=5",
       "fecha": "2026-11-23T13:45:28.000Z",
@@ -442,6 +442,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2dkb200aERsWV81anA2OHpGTmtyekVuWk10OHdFSHU0Zmh2Ulo0d0djZ3h6OFBoeHpuRUVXcWdvdG5XWi1NSFUwMjdWZ1lEdlgtQnNZeXhkbHo1Tk5RMGxybFBGcVpuQjkzWFdkdWtXUjFZVjBzMVRxVUlxc2NYSnF4M3piQWRmTjh0TGFSY0tmd0k0MFV3?oc=5",
       "fecha": "2026-11-23T09:44:15.000Z",
       "fuente": "Jerez News",
+      "imagen": ""
+    },
+    {
+      "titulo": "Adeje acoge la jornada 'Sabor a Emprender' para impulsar el talento gastronómico y empresarial en el sur de Tenerife",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeVo5cnpOTlI5THdPYnBtU0JsdFFTa0JiSGFZcS1UQ0kxYWVORUY1dmppT3k0T3NnbzR4eGhTZDlaVDd5MVFOaWVob1ctRS1zanRQZndvY3JpcFcxOXpBR2pKQWlhQzc3SnByaUpUeG9XNkVpTEVKc1NSWFdqMXA4cWw0VVlGTVFyVUNZcWRmYUVvelZEODlyOFlwS3FSYUcxX05nSWtKSUhidWM4WVZ4TV9KTFh6M0E1aGdwcy1jelhLNVhxdXhzVkdJdzBmdFByU19FRXo3elFuX0RtQ1E?oc=5",
+      "fecha": "2026-11-23T08:00:00.000Z",
+      "fuente": "Canal 4 Tenerife",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzVLYzFiQjM3Ty1haGtjSm9VMlZzM2NnSmxyZ1hFdEw2bTI4TlJQR3RJZ2lFM0g4c2ZhZ042cFVYT2lzUFhPamxmNXN5aTRENG5HbkRkdHhzbnJ0RWM1UXM1THk4OHA3QmtFRENfcUx1eVFNN25WckV0Y1hpTVhHX1pHSEdERnJ6ZFdBNi1sdXV0WXZpcnduS2ZYT0NTeE1QMGVEUGRUczVYNTlBSkVDRDVDY9IBxwFBVV95cUxOSUVFSkg5cGNDam1XTE5OTDViVUI1M09taFlwUDVpcTV3TG1Ic0E4LTJaUmRjaGF6SGpYY1E5djZ2OFhiX3pIdlZ3RzNKa3A2QlRObXZlVVhtN21Uei12a2RhblM5T0xtUUxfNWNpNE4yOThwNkdOUFhnV3BJYXppZ05IQ1N6LS01MkhXUDVxcXVkakRwczQwM1pWSXk0cER1LWtUMGhpNlhRZHhVR1dETkNESGdhZ2ZGLV9MZzV6ZmZqWWppLWZV?oc=5",
       "fecha": "2026-11-18T08:00:00.000Z",
       "fuente": "Caracol Radio",
-      "imagen": ""
-    },
-    {
-      "titulo": "La faceta de Karol G como empresaria gastronómica y sus favoritos en la mesa: “Soy catadora profesional de bandejas paisas”",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTnNzRmFDcWduYjJpb0RYZW14czgzUU9LNkd0eWozZ1NkWklONXFNVzRCdTlNOW1Ea0lkLTFCQmpRZ0RHY3QzV2dKa2pqNVRvUzkwSEpQVk5UclQ0QTVCZF9leGo1enpMOEFUOXl2ZmtYTXJtRWRvTkJ4ZzVzU0w0bkQ5Y0p1SlBSRDBzM21uVmdOMi1jWXpkVWFFaXRuQzgtSl9HcS0wTVlVWmR3RDVyLQ?oc=5",
-      "fecha": "2026-11-18T08:00:00.000Z",
-      "fuente": "HOLA",
       "imagen": ""
     }
   ]
