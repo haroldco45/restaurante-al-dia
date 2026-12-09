@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-09T06:18:41.608Z",
+  "actualizado": "2026-12-09T21:29:03.724Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Santa Marta enfrenta crisis en el sector gastronómico, mientras la Alcaldía defiende sus resultados y anuncia medidas",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU05jSlpacHA3MzZYUHhSbnpYbXRKY1d6azVOb3VnV1k5Sl9RNjRha3BNeGhscHFudnFQYm03MC1PU0hjVmZFNFZNNUlGV0wtdnVMX014MV9KR1dVdldkUUM0OXJaNVR2TG44OS1DUEFQNXpmZ0xuYkViS2lzTVExYkJOXzB5NmRVSmZjcG8tdzNMVmF5alczZ2Zncm1aRjFVLWFfWVcwNU1hQmIzTXRtZGYzYWhMN09aeVlDSEgtcE5aRnVTRURSRWVIOFRSWnU2ZzNlQW83dnhkSEJwd1VCMGNOU3p4aW9rNU9neUNn?oc=5",
+      "fecha": "2026-12-09T20:29:28.000Z",
+      "fuente": "Diario La Libertad",
+      "imagen": ""
+    },
     {
       "titulo": "Asobares advierte que la cerveza podría subir hasta un 53 % y alerta por el avance del contrabando en Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjVyOVFjemc5R0RDdUZ0VnpfSzY1NGtiTTBnV1UxLXdWMnMzRlljeC1wNWswaFJwQTB6ZmFTUGFqMml3djFuUmtVR1hXODgtb0NXbThkZmVWMzc1SEhMY0U0aEdYUDhXWFBpUVdzdV9WQy1aUVRTSGlSd1VIOUFTYmhxN0xXeVB4dk9sX2cxNmpBMTdpYU1nMFVaaGpBTi1JNzJwLUUzcnVLSzE3RkdzUnI1VjdLYXZaaHpKNV9RTngzZExQUzBtd041MlQ?oc=5",
@@ -22,13 +29,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1pRThpaUFFSjBxeXVIUnBpRkxFbExsUUFOak9SSm5jaWxmUERsQlRnZ2t5dzF0cXFhYkNWdkl2MGsyc2tyVnY1aThjNTliNWRQMFRMY0JXM1FaeFBUUlMxWENtdU9TZ3pJU19SYlZYaHpoLVZxX3pUVjBuV05IdnhITFM5d1RsUzMyUjBweDF1OTNqaUFJcGkxeFozaG0tZjlNcEhFUjBJd1pzMnRZRml1TFp6Um9kcHh6OUZ0NDNsZ3A2VFd4cEkyRmRkWUlR0gHeAUFVX3lxTE02bG5fcHFtOVhSRm40eDczWDNGaThvRlJ1eGxfZmViZ1VnTURpOU53NS1BQWdmVlkyZzl5RVRSYmZIV1o0WWtWNFR3aEFfejNMakhUbHh0QzJfVHhFdXpzSEFJVUtYcTRpS2Qwd3FSZUhITE1mWnBvU3FpeTNMOTNOa2hVQWdrRjJFMGkzbWNHbElUZ3BhR3RaWmpmUzRId3JURXJXUHZvS21HbEVnWmtZWkFCOXA3N1BXaHlBSThPdF8yb2xhdnRPTHZjVVFROGFZUTVIYnVtRzNYQVMzdw?oc=5",
       "fecha": "2026-12-07T13:58:22.000Z",
       "fuente": "Blu Radio",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cierre de 22 restaurantes y más de 1.100 empleos afectados: crisis golpea al sector gastronómico del Centro Histórico",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYjZyQWRRUkxNOE5SdUk1YTh3c2JJRFRZMzVDNnJnLVlfYmMwQjcxM2hIUHFueU1CYVVlSlNGODNtbTNIbjIwREYzbWVxX2FTQXNHeGJfTk1vNzIzY2VFZTE3UnlYLS1aWWxjRGF6clhoVGdxdmdidlFubWtCUHhqR2hpckZEWVdrVFpOYWI3ZHpsZlhpbTFIa3k2SmliUmtZU2pISWhoUTlBaGVEZjBSNlRVcjZPTW5RLTRHdV9Na2I1bW9kcDVVTnp6eHRtbW5zbk8tSkV1VWNIVnZ1UGRlck5uS3E2eGdtdUZEVWFn?oc=5",
-      "fecha": "2026-12-07T13:25:09.000Z",
-      "fuente": "Diario La Libertad",
       "imagen": ""
     },
     {
@@ -85,6 +85,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHBhTFB6MmZ1Y2c5VlRZcmVSa1hmMmRmckFWZmk0RkFSR3k1ZEU2MENkOWV4eUF4ZU1rQmI0VGlydExpc2xNYXhvMmxDcUpKd2FRb0xpUlRWSjk0ZGhnU1ZsZEJ5Uy1NZDF2X1BoZTlJVFp1MzJjQWZSZmE2eGNIY1IzVi1ra0VManN1bTloS2VkX1dfT19CTzNwVFlPelZpcEhXdUljOHh6RW1sd3pWVlRLZWw1cnlsRVgwT0RzLUIyYlAyMDFj?oc=5",
       "fecha": "2026-12-05T19:07:00.000Z",
       "fuente": "hoy diario del magdalena",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cierre de 22 restaurantes y más de 1.100 empleos afectados: crisis golpea al sector gastronómico del Centro Histórico",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMW9ZeVdFUDF3bU5Pa0VwWlpsVWVEbjNOSnJaQ1ZWVU5iV0E3WW5YSGpXdEw2a3RMWGRGUHhfbkd0a1FMM0NzRlZ5RTdUdmxRc3dhTjgxT055aGZQNEotdnVBSmpWWjZuQ3N1ZGUxWGk2VWNHUmZYOVpfTjhtUHJNajJtcl9CVkFzcGtSMUtTcFg5TV9OY3VVS0NUU2NTMjcydGo5dmstMVZHNW1iTF9YUzhzTU5hdzJhX3RBUHFUdEE4aTFRbFZlaS1MR3A3WGRoeF9WV1lRelVoZEFHZUZIX2xINUlRUy1qNS03ZTRn?oc=5",
+      "fecha": "2026-12-05T13:12:09.000Z",
+      "fuente": "Diario La Libertad",
       "imagen": ""
     },
     {
@@ -207,13 +214,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Gremios advierten que nuevos impuestos a la cerveza y los licores ponen en riesgo a tiendas, bares y restaurantes en Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNXzdyMFlkRnROUHhYY0V1blNkYUc0R1NJV09qdjFkWm9Sd0YtN2ExRE9uanNrVmx1aFJNRld4M1psZ3ZJTllxWFRHS21QckNRTnVQYlJDaTNoVkpza1ZUYUFmNXNRNzQ3aVVUM09LQ3h3X0pCZmt2WjI3UTFWbGJ6WHFROGt5c2RSSE00Q3IwQ19HcUhCN1NudHBwWF9obzZvY0RjLU9Nb3hYV05pbkluc1NJTG9ubjhvUUZLbHZZRzY2NW1aa1Z2cVBGZ2ZUYnRpdl9WeE83dHZrZGk2RnI4d09GaDl4c3JJYWotV24zeHAzMUV5d0QzTHJ5NmY0QdIBmAJBVV95cUxPeXVJSjBTLW5pQTM4dFNxQzNiVnhTVHNibDdkbGxkWW8xV0NNTUdiLU82NGlMbXF4SkVVNC1ETklwQTA4YU05OUVqXzFGU3BQcXd6Y2dnSjJHbjExUnh4Z29LRzBVQm9EeTVwQ2Z5SjIxMTRvWU9kWTFNS3puSENxaDRPMjdhOWwxaWdBWDJyZ0tzUld5QTE5d2tyRVpmME1NVmRFcXJTYXNSdllaUXBaeVlYTFhtYmhfZTkyZDIwU0szQmNRalphZV9Gd0YtUEJ5NEFfRDFTU2VjNkFldHVMYzd5cmNKYTJjZ1hLVzNjYzFTYXZIcUlwWHVldTVSRm1LcEFOU215Uk8zN2pkMW5BUzRkVHp5SEVE?oc=5",
-      "fecha": "2026-12-02T06:37:00.000Z",
-      "fuente": "Infobae",
-      "imagen": ""
-    },
-    {
       "titulo": "Huesca acoge la Gala Michelin y destaca la gastronomía aragonesa",
       "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZYbDZDUTMzQzY3ajV5aXNPVUEwdWRkcGwwMGJKUU5tYndiRnMxbjZmcVlMdGZ3ZE1CME4zNWZhcTVoSDlxeTJ6TW5EMEd6VlMySVFGcUdHaTJDNWlKY3Y4dnhvejNQZjdZeXd6cEpvMVdvTm9zelF4MUNNdlBqSlNMbGRqYnJyZHBNUE5vRnRTZUZmZ0E?oc=5",
       "fecha": "2026-12-02T02:38:11.000Z",
@@ -246,6 +246,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFdTaFlIbmMxVGhBMVQ3Z2I4WmtaZlpISkFReVQtTGxfbDFQRWJzLXhJZFdrdHRUMndKNWVjVEFoVk05a2ZtU28wQjhvTTFQRzk5QUtIX1ZGUllhb1c2UFY2MF9fOVVnMFlkRWdhZU9raFlOTi1DbzVRTTVaNldxV2UwNHJoVUtRa1g4dnMyaWo1X1NYc1FfNzdmWXRWRjFLNkE?oc=5",
       "fecha": "2026-12-01T08:01:36.000Z",
       "fuente": "Dimension Turistica Magazine",
+      "imagen": ""
+    },
+    {
+      "titulo": "Gremios advierten que nuevos impuestos a la cerveza y los licores ponen en riesgo a tiendas, bares y restaurantes en Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNXzdyMFlkRnROUHhYY0V1blNkYUc0R1NJV09qdjFkWm9Sd0YtN2ExRE9uanNrVmx1aFJNRld4M1psZ3ZJTllxWFRHS21QckNRTnVQYlJDaTNoVkpza1ZUYUFmNXNRNzQ3aVVUM09LQ3h3X0pCZmt2WjI3UTFWbGJ6WHFROGt5c2RSSE00Q3IwQ19HcUhCN1NudHBwWF9obzZvY0RjLU9Nb3hYV05pbkluc1NJTG9ubjhvUUZLbHZZRzY2NW1aa1Z2cVBGZ2ZUYnRpdl9WeE83dHZrZGk2RnI4d09GaDl4c3JJYWotV24zeHAzMUV5d0QzTHJ5NmY0QdIBmAJBVV95cUxPeXVJSjBTLW5pQTM4dFNxQzNiVnhTVHNibDdkbGxkWW8xV0NNTUdiLU82NGlMbXF4SkVVNC1ETklwQTA4YU05OUVqXzFGU3BQcXd6Y2dnSjJHbjExUnh4Z29LRzBVQm9EeTVwQ2Z5SjIxMTRvWU9kWTFNS3puSENxaDRPMjdhOWwxaWdBWDJyZ0tzUld5QTE5d2tyRVpmME1NVmRFcXJTYXNSdllaUXBaeVlYTFhtYmhfZTkyZDIwU0szQmNRalphZV9Gd0YtUEJ5NEFfRDFTU2VjNkFldHVMYzd5cmNKYTJjZ1hLVzNjYzFTYXZIcUlwWHVldTVSRm1LcEFOU215Uk8zN2pkMW5BUzRkVHp5SEVE?oc=5",
+      "fecha": "2026-12-01T08:00:00.000Z",
+      "fuente": "Infobae",
       "imagen": ""
     },
     {
@@ -340,18 +347,18 @@
       "imagen": ""
     },
     {
-      "titulo": "Hoteles y restaurantes m&#225;s caros y d&#243;lar barato: por qu&#233; Medell&#237;n espera menos gasto tur&#237;stico esta Navidad pese a los 400.000 visitantes proyectados",
-      "enlace": "https://www.msn.com/es-co/dinero/general/hoteles-y-restaurantes-m%C3%A1s-caros-y-d%C3%B3lar-barato-por-qu%C3%A9-medell%C3%ADn-espera-menos-gasto-tur%C3%ADstico-esta-navidad-pese-a-los-400-000-visitantes-proyectados/ar-AA2ie7s6",
-      "fecha": "2026-11-25T09:56:55.000Z",
-      "fuente": "El Colombiano on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.nBnPLZmwobwJ2ML7yE1I6Q&pid=News"
-    },
-    {
       "titulo": "Estos son los restaurantes que ofrecen cenas durante la festividad de Acción de Gracias",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0hTRHdMRkZ0dWxONFpzLUdud0dqOVlUa1RtMGtxX1hyY2pELXhKMGgyVUExVWJRWTBpMXp4dXhYZEtDSmx0b3F2NmRhc1pmUDJlZUI0YS1jaDlPU3EyMVpldXZfVEpEeHNvWmhvTHN3LUp3TUNvRmR5cUpObkluTmFPbEtSMEhRWG1NWmdRXzlTZTRzNmljMWlDQnJScC1HUWNHdWZxWERmQU52dGM3aHVzZnc2dy1PQklyVkZLNzJDaUVuMmfSAcYBQVVfeXFMTjZ2UEhOdFRjcGJTbnowWXpIYXdXUGZBRV9xYWE0WFZ6S1ppdGZ2STJWeDZYY21BTGJDMnVKaEhrQTUxN2picWloY3NkdmFOLS1Zdk1ueFh3ZnJGaXo4dXlOVlF4bG5IQ2tXcmk4Q0doWHhaX25wTzVTNkJZSTZZamFleGVZam9vclBJZ1JVbWdma1d3RmtHdnM3WWZ6T1lHODJpLVg4N09SMV80OE93WUdwaGtlUEh5bGVITjZCTEdELXJWRDJB?oc=5",
       "fecha": "2026-11-25T05:01:02.000Z",
       "fuente": "LaRepublica.co",
       "imagen": ""
+    },
+    {
+      "titulo": "Hoteles y restaurantes m&#225;s caros y d&#243;lar barato: por qu&#233; Medell&#237;n espera menos gasto tur&#237;stico esta Navidad pese a los 400.000 visitantes proyectados",
+      "enlace": "https://www.elcolombiano.com/medellin/medellin-espera-menos-gasto-turistico-visitantes-navidad-2026-GF44055333",
+      "fecha": "2026-11-25T04:56:00.000Z",
+      "fuente": "El Colombiano",
+      "imagen": "http://www.bing.com/th?id=ONUT.nBnPLZmwobwJ2ML7yE1I6Q&pid=News"
     },
     {
       "titulo": "Gastronomía en Boyacá busca impulsar la economía durante la temporada alta de turismo",
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeExQV1pnYjB6bHhNV2hId2FPOGdFZHpFRjJDanpRV3FTOFZDV3RyajhkcG9UVm5HemYwNWMtWWFVclZfc3BfaFkxYjdZZnJZcVA5OWpoVWlSZUZ3NFdqRl9POHBtdXhTWkhEMkw1b1RnQjZ5cnBrcFU0WVdVX1h4NjVhcWZzZDByeUhkYm00aDFPSkoxRHpad0J3bWxoOGxaeEsydVJZbnROY0s0Y3ZUOF91U3JkeTV3dmc0cEgzcGxfUGlRLWEwdGFFZlg2YjY4NUlz0gHuAUFVX3lxTE5iVURhV1RnQzB2WDE3ZUxFQzg3d3h4Sk43bGJWUFBFa2VMZXNuTHJ0V0kwWHR2M2ROUGVnVlNIQWdkTTA4MWxhSVFGQ0lUdkVJczlLSzRVRkxXT0xrNVl1SFpJN1UwNktrWUxvY3BJMlJCS3E5T01HdXFMRDhpaEoxNmRjbE1HcUpKbXlKTjVvMjdndDVmVmFuZWI4NEJfM1B0SzRrcVRNaTNFZDlKQm9ob1g4ZFVsVjkzQnk0cF9zV1RiSVlTYmNIWHRQYjktUk1ZVkNhcFJUN08wenlfczZsQmMxQUVHcXRfSG15UHc?oc=5",
       "fecha": "2026-11-19T08:00:00.000Z",
       "fuente": "Infobae",
-      "imagen": ""
-    },
-    {
-      "titulo": "Impuesto a los licores genera descontento en empresarios: bares alertan cierres",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzVLYzFiQjM3Ty1haGtjSm9VMlZzM2NnSmxyZ1hFdEw2bTI4TlJQR3RJZ2lFM0g4c2ZhZ042cFVYT2lzUFhPamxmNXN5aTRENG5HbkRkdHhzbnJ0RWM1UXM1THk4OHA3QmtFRENfcUx1eVFNN25WckV0Y1hpTVhHX1pHSEdERnJ6ZFdBNi1sdXV0WXZpcnduS2ZYT0NTeE1QMGVEUGRUczVYNTlBSkVDRDVDY9IBxwFBVV95cUxOSUVFSkg5cGNDam1XTE5OTDViVUI1M09taFlwUDVpcTV3TG1Ic0E4LTJaUmRjaGF6SGpYY1E5djZ2OFhiX3pIdlZ3RzNKa3A2QlRObXZlVVhtN21Uei12a2RhblM5T0xtUUxfNWNpNE4yOThwNkdOUFhnV3BJYXppZ05IQ1N6LS01MkhXUDVxcXVkakRwczQwM1pWSXk0cER1LWtUMGhpNlhRZHhVR1dETkNESGdhZ2ZGLV9MZzV6ZmZqWWppLWZV?oc=5",
-      "fecha": "2026-11-18T08:00:00.000Z",
-      "fuente": "Caracol Radio",
       "imagen": ""
     }
   ]
