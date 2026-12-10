@@ -1,8 +1,29 @@
 {
-  "actualizado": "2026-12-09T21:29:03.724Z",
+  "actualizado": "2026-12-10T09:54:26.335Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Plan de choque para frenar el cierre de restaurantes en Santa Marta",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHhKOEEyeEpndjRKbjJBY01nTUZ0QklGb2JSVnZScG16UlJqTVR2NEJTcEJPSDh2YmZoYndMM0paTjJuZGg0WGVoeG85ZFB0eDNNY2xZOV9BZnVNWEM2NEdTZ2VzMTk5a045bElGNGs0dll4ZVM5YkFyRGlEbjlnU1ZSclhXdDVoTGVFVEQ0NnVTUG02MnNKOGhER3ZqWFpGT1lyY2s4T0wyZzItOGlqOVRJN1BWVG1wdFlVTEJ1Zm9ZNllkS25TSmx3N19ONW1QLXhOcw?oc=5",
+      "fecha": "2026-12-10T05:00:00.000Z",
+      "fuente": "EL INFORMADOR - Santa Marta, Colombia",
+      "imagen": ""
+    },
+    {
+      "titulo": "Gremio gastronómico advierte crisis y pide alivios tributarios ante el aumento de costos en Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQS14bE9jTl9JalVDc2RTbDAwOTNWbXBMby1uSkhkUjlubHNWcGQ3MGNNbTJRTWYwSE1vZ3lybjhrdDhTRnB6RkxmOGo4OHFLaEtUSC1EV1g3TUx4NjhzcE1EVzlCMlFrNUpVQ1BaT0x0T01Edi1nMFM5SnUtWlBrVUNRdDNxZ3lYRkFkNDN0SFp2ZV9mT3lsU3N3WXBTX25lSmVEVEExSE5lX05zWG11VllKdGJycW5JVTU1eUpzUndmMzZ0aGVzR2prSUFxb3p2aVk5SHdlaUFtSnBfUlHSAeMBQVVfeXFMTXhVOF95dFZEWFZBM045V2JOdDk5bDBJc3AtUjh3RUswX192TUVaR0FhMGRKaTZNLUp3TnBpVUdxRjVzbVh4X3dDSEtpdkplOGxKNjZMUjlja2RUNkVHVVg2ZzEwMnpPeVVGM1Nsd1lBYWwzUWQ5WlAyNmZ1SDI0ZHFXcmJpRmZ0OXNjbmlmUnZNUlZqbzVtV0IwdU81QjFHQXR2X2FYczEzRFZ5MW5nVVljWndveGEyNnZnaG9HX0lNblVQRUo5Y0dHT3Z6YzVET0pZMkcwR3pvTExFanljaDdFbDA?oc=5",
+      "fecha": "2026-12-09T23:09:58.000Z",
+      "fuente": "El País",
+      "imagen": ""
+    },
+    {
+      "titulo": "Alcaldía de Santa Marta responde por cierre de restaurantes y anuncia gestión para apoyar al sector",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlY2RHNDSk5VR3NQYWN2cXRqZHNiVXVSSjYwT1pMRHFaNnpNOUt3emV2V044RkxFdXRqQmRjeEp1VEg4eHhKb19tcXA5RlBVd0hTQ3QxUGFaUUFLaWNCaER2U0l3aExfaWg0Z2tEWFloRkhHa010YzM3LVk1RWttMlMzVFJvajREd21HN2o1Y19JdF8xbkhobFhRR1lxMERnS0FLM1hncE5pRVk4RXpNVlBySkZUaWJKRGZMU2J2VDR5TjJ4a0NhNURMSWRmQ2fSAeMBQVVfeXFMTnY0RHM4R1I5MkJVbTBVNGtCUTVNNmpjb2xTclZMUmlMaHFiN1Zuc1hqQXk4akNRbS1TZFdfQW1PUXhXSGJxWU5KSVQ1bVRpcE1ESFZjX19KOEZKN2dmeUhsNi1nZ2RjaTVMX0lvUVQ1bFF0amRTZlhIN1dILXVxVDc2ejFkMGM0TGFjQmZ6YUs0dUFlT2xDckRoUjVwUjAwMmtoaUx2M0FzTy1HTkRZT0RVSXRQU1owMVU0dWRkN3FYMmd0X09OSzRzWDR5cW5ZaFJFQ0M0WTJQaElTa1N2MFR1dUE?oc=5",
+      "fecha": "2026-12-09T22:15:00.000Z",
+      "fuente": "Caracol Radio",
+      "imagen": ""
+    },
     {
       "titulo": "Santa Marta enfrenta crisis en el sector gastronómico, mientras la Alcaldía defiende sus resultados y anuncia medidas",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU05jSlpacHA3MzZYUHhSbnpYbXRKY1d6azVOb3VnV1k5Sl9RNjRha3BNeGhscHFudnFQYm03MC1PU0hjVmZFNFZNNUlGV0wtdnVMX014MV9KR1dVdldkUUM0OXJaNVR2TG44OS1DUEFQNXpmZ0xuYkViS2lzTVExYkJOXzB5NmRVSmZjcG8tdzNMVmF5alczZ2Zncm1aRjFVLWFfWVcwNU1hQmIzTXRtZGYzYWhMN09aeVlDSEgtcE5aRnVTRURSRWVIOFRSWnU2ZzNlQW83dnhkSEJwd1VCMGNOU3p4aW9rNU9neUNn?oc=5",
@@ -208,9 +229,9 @@
     },
     {
       "titulo": "El Casino de Agricultura acoge la Primera Gala de la Anguila que unirá tradición, sostenibilidad y alta gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLVU5RkI5T0ZhbVRDd2tDNDNUOWJNNmgtOHY1dWZFVFBrVm0xeUxabkFrNUhDTzR4SDVTcTNLSU01bVFRUnlFZGhHYkhCV0lYVlFlU1hUM1V5ZWhaZG5FS1NzWUxUblI0bTBNc1lKOFBqMEhUdmZtRm9DWUJic0MxTk1EN3RMNzNtMnBNM2VKSldJX1NMbTVyTGR6V3ZMbnFMSU9ZSzRmNG1wcmlxUG04Nm9OTm5EU2xaV09TdEE5aDNoc1B0NGtKaV92clcyYWg2YUliNjFLZ0RxU0kwSGZ6RVFmcUpUdXhZdzJHTnhPcHZfSk9IUVByQU9PSdIBgAJBVV95cUxQT3VoZm9sRExRM0w2N0JVYW5NVE9iQWNMd2RYR29FSGFhUmxobFV0WTNLZm5FbUdtZU9rNjNUaElTcUlESGZPT29YbUlnLTBEVXdqSHJHM3JQTVM0TUNyUi1NcGw4ekZzeFJ5Ql83eXlLRlNxUmJxdkE5ZFl3ekoza3hMbGVZQTF4SGdURHVvODFfS1o2OTE3QWFrMGdfblIxZWQ2N01Fem1VeGE1c2NJTmZoQ1F6TXhDX190TW1TVWpHdnJ1anJBTjNRRDl6MmFPcjk1V0psMGVZRnNkNFBVSDhBVzdQNVR2THE0UlZCRVlFZGJTUHJmUlFWWHhYNkpQ?oc=5",
-      "fecha": "2026-12-02T13:45:54.000Z",
-      "fuente": "El Debate",
+      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2FsUVhiV3V3MnlnVXpsc29ZSThxdlVLWW9NTkExQTdlNjdVTHEwcjZFRXg3VzRkZ2lnNXFONkJDWnZ6Tlk4SVlmRUVtNE0zVUp2UVRuZ2VwaGxvSmVCeTEtWVZxLXZtSkc0aUlsUGIwTFRGcWx0MjlyVXdoY3Jabk9xN0pjUkRQeTdmTVVqazJIdXJvUk9KQ0VrTDBHNmVtcG1XUTlvQXA1T2JHZmVBc2xsRk9nWDljT2ZQOFU4ZUVYLUpySFE2b0JwZ0Z6MmxQWmdRejZZQzNaOTZ4VmFITldCRmFrMWdVU1psX0UwN3JoNU0?oc=5",
+      "fecha": "2026-12-02T14:05:52.000Z",
+      "fuente": "Valencia Plaza",
       "imagen": ""
     },
     {
@@ -540,27 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IdGsyN2hQcFBpbGQzMzRwX3lrTDN5ZGoyMFB0blpDSERMM202dWVBSk9jYmtxbkVjMTcwQ3l2bS1LdUp1OEJrTlFrQ2pZY3Rkb3hWQ3hlTnJiN0hyOFhPdzd1dG5uNFAwRFhSempSMkFLZw?oc=5",
       "fecha": "2026-11-19T15:15:00.000Z",
       "fuente": "QPASA",
-      "imagen": ""
-    },
-    {
-      "titulo": "Reconocida franquicia de comida rápida se declaró en quiebra; 84 restaurantes podrían cerrar sus puertas",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObmRORUhHMjNGcVN2TUZVYVlONkgxX3lIQzlUV3pON0hmcnFaTW5UbVpYS0NtekNuWTkzSjRLdkpQWFliTWRhTWZUQU55NnJLSDJ1UHVvNkxuMG9zcVJrVkxkbWFfOXJRUU9MZ2d1aXBwakNwSW9PVDgteFJnZGdyVWNNdmVmRWEzMlFscU0tbG1tSFpVYTdjSE5uLW16cUpuMHhYaFRqbzNNYnF0dGxjdU1XWFlJdnVBZEF0N3pQUXB5NmhlTFJmeFd0emU5ZGI5UzFoUjhfTW1IcUphOVcyN1Q4T0FtT2RiSU9oSmU2N1VNREnSAfgBQVVfeXFMT2pMLThINnFTdTVHbUFjTzBFeU9GUGU4aW13bUlxdzdHWUhYVU41Zk9HVjJHYkpKdzQ3RDBqTFQ2eHoxSTl2S0NRQjZQWnh2d3RJRnJRY29sWEttWkZLOHh1cXFiZWJ4NWw1MEVJQjlxTGFRa2syRm12T1BuaURzWEEyY3cyZ3ZWbUlwZWhNeGR6UzBsSm5Cbno2VEV3cHd1cFBuUmhDbkNFZUhRdXBJSWx4akh5amhDN3lldVVuNGZHNmwzZ1FtU0p1S2dEdjRaMUtySEhnV0FkU1Q3eVBIeDNGajR0cGQtajF6WENMRWMxT1kxTFltTXM?oc=5",
-      "fecha": "2026-11-19T11:31:12.000Z",
-      "fuente": "Revista Semana",
-      "imagen": ""
-    },
-    {
-      "titulo": "Can Saura acoge una jornada sobre la cocina señorial de Menorca y su influencia en la gastronomía actual",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2I5YUk3SnFIallZZG9Bc1Z5LWhtOU93VWZaYk5kd2hRVXlCZWllbUN5WlFhZVYxbXB0M2hfWWNJdExiY1ZJSzhfYUhxTEJJdzNtSS05T1lSWjZhME52Tld5TzRfU24wOWEtRUJOOE04LVlRSkk4NmdhOHB1MVlaQWJqZkJyOWZPNkpZODBOSk55NXhJbjlRcW1XME5fRW80NjhHUHRWMk5vSGZyYVdLaVRzYXJ3NHVpRVJoX0QzS1N1QWxkcjg3eVdQR1RGSFJCc0FpT0JHRUI3UnNtcFIybXFNSQ?oc=5",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "fuente": "Menorca al Dia",
-      "imagen": ""
-    },
-    {
-      "titulo": "Vino al Parque 2026: el último brindis del año llega con música y gastronomía a Bogotá",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeExQV1pnYjB6bHhNV2hId2FPOGdFZHpFRjJDanpRV3FTOFZDV3RyajhkcG9UVm5HemYwNWMtWWFVclZfc3BfaFkxYjdZZnJZcVA5OWpoVWlSZUZ3NFdqRl9POHBtdXhTWkhEMkw1b1RnQjZ5cnBrcFU0WVdVX1h4NjVhcWZzZDByeUhkYm00aDFPSkoxRHpad0J3bWxoOGxaeEsydVJZbnROY0s0Y3ZUOF91U3JkeTV3dmc0cEgzcGxfUGlRLWEwdGFFZlg2YjY4NUlz0gHuAUFVX3lxTE5iVURhV1RnQzB2WDE3ZUxFQzg3d3h4Sk43bGJWUFBFa2VMZXNuTHJ0V0kwWHR2M2ROUGVnVlNIQWdkTTA4MWxhSVFGQ0lUdkVJczlLSzRVRkxXT0xrNVl1SFpJN1UwNktrWUxvY3BJMlJCS3E5T01HdXFMRDhpaEoxNmRjbE1HcUpKbXlKTjVvMjdndDVmVmFuZWI4NEJfM1B0SzRrcVRNaTNFZDlKQm9ob1g4ZFVsVjkzQnk0cF9zV1RiSVlTYmNIWHRQYjktUk1ZVkNhcFJUN08wenlfczZsQmMxQUVHcXRfSG15UHc?oc=5",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "fuente": "Infobae",
       "imagen": ""
     }
   ]
