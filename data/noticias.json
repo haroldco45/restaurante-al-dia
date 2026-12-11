@@ -1,8 +1,36 @@
 {
-  "actualizado": "2026-12-10T09:54:26.335Z",
+  "actualizado": "2026-12-11T02:59:03.503Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Alcalde de Santa Marta anuncia gestiones para aliviar el cierre de 22 restaurantes",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGJFU05keUJhVzlmeHhQdHZnRk5QQ0ZVbmYyTjFhOVdqaGktcXpzZTVoUWtKcW9wSjdKNnBtWm5qQjVuMVhlaG1ERjRicFYxTTRmV2d5bXVHSF9DNGVGU1VRaGNzTUdjOXM0c09ON0diRFliaFNnSzVWMVpHZnlLMmFqZzM2ckEyN19RQXB1WGN3eUJlYnl4NWVFVmxWS1ZabGZBeTFjZ1VFa3RPUzZFUEc0UkZtUFJzTC1fWGI4VjBGUU3SAcMBQVVfeXFMTW5mY3ZZM2NnMTQ4ekFHM0cxbjJIZEYyWmsxOS0yRkpsYkhlYXdKRklFTHNKazJwNWF5Sjd1MTlsdFJqNUJZUDZvRzhFUEVlb011aHdMaW9jdEJNTW1pYVdZUGlDdDdjTGFtZlVtQ29BcWFFVkZ1WW5PQWNJSEVKbFdVVFJ5aUJWVEVNNUI2cnlObWpROS0ydjVua2FubDFtZEZfdEZmN2JvZzRMVXhmODJQbFBna0hnaXdBTlRlblViUHVJ?oc=5",
+      "fecha": "2026-12-10T23:06:23.000Z",
+      "fuente": "Alerta",
+      "imagen": ""
+    },
+    {
+      "titulo": "¿Cuánto cuesta sostener un restaurante en Colombia? Los retos tributarios y económicos del sector",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcldYNVdORS1HLV9qZG1FWW1DQ3lUa29oVDdmM2dNVlRiWUFqX1RvZ3NWTWRDY0VNOVFiUmN6blhfQzJVenhWcHZzbVM0U3FIaU13QlhQNEl0RWhQVWFhLTk5bU45VnBtTEFzNUt5MTN2UWdjRGc0MDZvUXlBM3VRT181UHdKd1liWk9Hd3VfelNsQVZoS3RKRy00TEp2SXlGMTFBd0lLTFhUX2tLTnBmTGFvVm5VTkZvZ1djbUl6dFgzNGRaUWxEaW1ETF91TzBXZzhqV0hwZ1ZNcDg?oc=5",
+      "fecha": "2026-12-10T20:10:06.000Z",
+      "fuente": "Revista La Barra",
+      "imagen": ""
+    },
+    {
+      "titulo": "Instituto Profesional enfocado en gastronomía acortará sus carreras: Ajuste reducirá además costo de los estudios",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSVBWeGVPdVRmX0VudjhPMDdCTWxobnJzTTNYaEpnUzNSZXM3bjhseU1IQTY3cjBzRS1nSmc4UVVveW41NWItbnlDYTRSVkpEUWdBR09uQ240YmVueU5VcVNjRm9rQTExbjd6VF91eENIaGx4T1p4bVZ4eklHZTJLM3c2Vm8xd0xNTzZRMHlRQ25Ba09sVEQwTm13bzVYNHVvU3Zid2JmRWd2M21wVnA5SzZNYUt2dVFMYnfSAb8BQVVfeXFMTk9ZUmNlV01YQTBjbmw4dm5hMXNLZjlsd2RSRjNKcncwUWduTW5CeWdsSVhzalN5NzdEdExLUGpsVGNOWU5FT3NNTEJqYW5QcTY0Q1gyZnBYZVRWWi00bWI1ME03dzVXV0prenZNMDZpNnVuSUNzV25CMUNfMzY0WGlBb0dqeVdrVGhKMFFxYTRIVC10NFNrNjNPZlBwT29Od2UwTGRNcEVnLUxvVzFsbFF6NjdsWENoOVF5UE1mbEk?oc=5",
+      "fecha": "2026-12-10T18:57:00.000Z",
+      "fuente": "Meganoticias",
+      "imagen": ""
+    },
+    {
+      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados y 1.100 empleos perdidos; alcalde gestiona alivios ante la Naci&#243;n",
+      "enlace": "https://www.msn.com/es-co/noticias/other/santa-marta-llega-a-la-temporada-alta-con-22-restaurantes-cerrados-y-1-100-empleos-perdidos-alcalde-gestiona-alivios-ante-la-naci%C3%B3n/ar-AA2jjevu",
+      "fecha": "2026-12-10T14:32:20.000Z",
+      "fuente": "El Tiempo on MSN",
+      "imagen": "http://www.bing.com/th?id=ONUT.hCHeiTXNUw-pV0ISEvLopg&pid=News"
+    },
     {
       "titulo": "Plan de choque para frenar el cierre de restaurantes en Santa Marta",
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHhKOEEyeEpndjRKbjJBY01nTUZ0QklGb2JSVnZScG16UlJqTVR2NEJTcEJPSDh2YmZoYndMM0paTjJuZGg0WGVoeG85ZFB0eDNNY2xZOV9BZnVNWEM2NEdTZ2VzMTk5a045bElGNGs0dll4ZVM5YkFyRGlEbjlnU1ZSclhXdDVoTGVFVEQ0NnVTUG02MnNKOGhER3ZqWFpGT1lyY2s4T0wyZzItOGlqOVRJN1BWVG1wdFlVTEJ1Zm9ZNllkS25TSmx3N19ONW1QLXhOcw?oc=5",
@@ -30,6 +58,20 @@
       "fecha": "2026-12-09T20:29:28.000Z",
       "fuente": "Diario La Libertad",
       "imagen": ""
+    },
+    {
+      "titulo": "Pinedo responde por el cierre de 22 restaurantes y anuncia alivios para el sector gastronómico",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU1lXOWd5T1JndzFXU1FYR280TXU5NEZoRnh0SUFldVNfdFU4aHhsZ0lDYURzSTZ5VTZtMDBzNTRiRHIwblkzRm5NTURsS1BEdGNpckF1SUhmc3dTX21aajFNS0VsSDVEd0UzZlkzQ3AtTV8yZWR1UnFyRFp5S0VseTVUa2lrV2VpOFZOaGlUbGlZWmJTNUIxa2d3QnAwaUFKbF9BenR4ZVBlRi1RV0I5ZXNSeHc1VWF2RXVrblp4OXI5ZlFuWVEzbF9jejEyNlJJMGdwX0hmTUJ0cG1mUVlOaXVzQVB2QQ?oc=5",
+      "fecha": "2026-12-09T17:11:00.000Z",
+      "fuente": "Seguimiento.co",
+      "imagen": "http://www.bing.com/th?id=ONUT.2mCjZrt7UgIeAHnmiyA2bA&pid=News"
+    },
+    {
+      "titulo": "Restaurantes con m&#250;sica en vivo, pet friendly y abiertos 24 horas: gu&#237;a por zonas para comer en Medell&#237;n",
+      "enlace": "https://www.elcolombiano.com/tendencias/restaurantes-con-musica-en-vivo-pet-friendly-abiertos-24-horas-para-comer-en-medellin-EC44648851",
+      "fecha": "2026-12-09T09:49:00.000Z",
+      "fuente": "El Colombiano",
+      "imagen": "http://www.bing.com/th?id=ONUT.-VyENlFpHMi4GIsRVRowoA&pid=News"
     },
     {
       "titulo": "Asobares advierte que la cerveza podría subir hasta un 53 % y alerta por el avance del contrabando en Colombia",
@@ -208,9 +250,9 @@
     },
     {
       "titulo": "El CCT acoge unas Jornadas de Alta Cocina con el chef dos estrellas Michelin Joel Castanyé",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVU0xR3RTZ3NKaTN1cFpkMFl4dDNWbGZRVmRCSUZFbHY1X1VxMDVNREEzUEJ5V2ZOY19XLTF6VWJ6QzAtamN2cEZPd0htTjFSQ3AySm4wMGZPVmN6cWU5R2FrbGZQV2lmQ1NiVnI3WWJWVHc4VDVTU1g2cFlYcllTOER0b0ZMdWtTbTlSTmREdk94M2Q1dmFCLW1acHI3QmhPQlVfZGd3RGJZREx1a1JYNXRYbkpTZjdSeUxnLUVBNE12YlFfY0wySXBubXFuUFlJSTFsTm5FTDZWZEVo0gHcAUFVX3lxTFBIUTdUbmg4aXgwUzNoazJhcVR5cXZfYmtnUC0xM09LSlJlWUwyOUw3V2dkNHF5dmlIdVZYRnQxOEpPWXpsSGVfU2tDdUZMZ19LOUtOTEs1aF92eGlKclVOM25IMWRWWFlxVHNzdzJVbHlZc2xoa3Fqdm40azEwYWtFcmpZbzBBQTlZZ3pmaWhkU0ZOaTlYLU5jQ3hUQzA1cjlhZGRPSHY5TDltOTFqZnR4YUE4bm42eVZqM0hCLXRkZ0cwY01IVDF4OXlYc2otRlJmUjZKSU9wQXhST2w?oc=5",
-      "fecha": "2026-12-03T16:10:56.000Z",
-      "fuente": "Murcia.com",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHVaSVFEdnc0M0pMZWs4aVRTOUNYeHFWMTF3MXpCWGZGbU8zZ1dtOGhKcDg1SXdjRDFyanM4eVliZUtlWk12ZlVleUx2c1h4dVhWSjFSQkZyT0x3MVMzTE1UVlcxUFpuRlhDVFA2cVF1TEd2YnkzMTNUb2hGLVFOZkN1UlM5d29HRXJsMGdVNEJTM1dKX3V2bEZmUUltM2FERmRkWVB4c3pSMTB4czhMMVFuWW5EdVJPTWVKUC14RzVlWmFhU1Rhbl96UDA5N2hNMmVBRmZIYUh2bFJNTmFYMGpuX1g?oc=5",
+      "fecha": "2026-12-03T12:41:50.000Z",
+      "fuente": "Murcia Actualidad",
       "imagen": ""
     },
     {
@@ -229,9 +271,9 @@
     },
     {
       "titulo": "El Casino de Agricultura acoge la Primera Gala de la Anguila que unirá tradición, sostenibilidad y alta gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2FsUVhiV3V3MnlnVXpsc29ZSThxdlVLWW9NTkExQTdlNjdVTHEwcjZFRXg3VzRkZ2lnNXFONkJDWnZ6Tlk4SVlmRUVtNE0zVUp2UVRuZ2VwaGxvSmVCeTEtWVZxLXZtSkc0aUlsUGIwTFRGcWx0MjlyVXdoY3Jabk9xN0pjUkRQeTdmTVVqazJIdXJvUk9KQ0VrTDBHNmVtcG1XUTlvQXA1T2JHZmVBc2xsRk9nWDljT2ZQOFU4ZUVYLUpySFE2b0JwZ0Z6MmxQWmdRejZZQzNaOTZ4VmFITldCRmFrMWdVU1psX0UwN3JoNU0?oc=5",
-      "fecha": "2026-12-02T14:05:52.000Z",
-      "fuente": "Valencia Plaza",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLVU5RkI5T0ZhbVRDd2tDNDNUOWJNNmgtOHY1dWZFVFBrVm0xeUxabkFrNUhDTzR4SDVTcTNLSU01bVFRUnlFZGhHYkhCV0lYVlFlU1hUM1V5ZWhaZG5FS1NzWUxUblI0bTBNc1lKOFBqMEhUdmZtRm9DWUJic0MxTk1EN3RMNzNtMnBNM2VKSldJX1NMbTVyTGR6V3ZMbnFMSU9ZSzRmNG1wcmlxUG04Nm9OTm5EU2xaV09TdEE5aDNoc1B0NGtKaV92clcyYWg2YUliNjFLZ0RxU0kwSGZ6RVFmcUpUdXhZdzJHTnhPcHZfSk9IUVByQU9PSdIBgAJBVV95cUxQT3VoZm9sRExRM0w2N0JVYW5NVE9iQWNMd2RYR29FSGFhUmxobFV0WTNLZm5FbUdtZU9rNjNUaElTcUlESGZPT29YbUlnLTBEVXdqSHJHM3JQTVM0TUNyUi1NcGw4ekZzeFJ5Ql83eXlLRlNxUmJxdkE5ZFl3ekoza3hMbGVZQTF4SGdURHVvODFfS1o2OTE3QWFrMGdfblIxZWQ2N01Fem1VeGE1c2NJTmZoQ1F6TXhDX190TW1TVWpHdnJ1anJBTjNRRDl6MmFPcjk1V0psMGVZRnNkNFBVSDhBVzdQNVR2THE0UlZCRVlFZGJTUHJmUlFWWHhYNkpQ?oc=5",
+      "fecha": "2026-12-02T13:45:54.000Z",
+      "fuente": "El Debate",
       "imagen": ""
     },
     {
@@ -519,48 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42WUNPSjdkNExrX0lPTnR4d3BCbWhOcnBiOEpqd0daaWg5VjJHMF9lTmFhMFdhWlFSSmZHd0ZzUjlMdEI4SzduSkpJYkYzdDdxaVRLUFlwWmRLSzRrVVNmTTFlcFV4eGtYQTJkVWt3MG1QMW9wbEhVRUFYVQ?oc=5",
       "fecha": "2026-11-21T08:00:00.000Z",
       "fuente": "Valenciabonita",
-      "imagen": ""
-    },
-    {
-      "titulo": "La Vall d’Uixó acoge «La Sala i el Vi», el gran encuentro profesional del vino y la gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQVdRLXZ6elBCNXZxcnBoajNza3lPc3lVU3gyWXlrTFNXVVFrYXhPcE1haEcwMlAyYzZhQTU3aUZaaEx0dUpFNFFCUEE4UThHcUQ4bFM4c0lOUXdxbGJ6TTk0Nkt3SzE1a0lzMkdwMFhxcmI2MjZTR3R3cDcxZjRMbFpHMEJXckNtSEZrQ1pTRE5TcGh6ajQ5MmpRNVRNX1kyR2ZJT1dDbW1md2tGRC1yUDhzcHV1OWE1SjVGRm5zT2dyX1pjWVRZZ2NnVDVLZnlRTjVKMjZ3YzIwaXEzVTlIdzFaMU50R1RqUVVLU2l3UQ?oc=5",
-      "fecha": "2026-11-20T11:07:28.000Z",
-      "fuente": "5barricas",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Mercantic de Sant Cugat acoge un nuevo mercado de Navidad con arte, diseño y gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMzhxLXNJckQweVRjancyMi1vTFM2aXJLRGdlTHZoRjdxdUNmakpsbkt3VUk0Nk56bVN5VlQ0VlJBQk5QNDctaGtlc1dlMTdYNzBQaHlzTUVCOXB0Z1F0VXJUMnBMd2x5NHc3ai0wazZybHRxZk8xdXF2alJ4eTU3N2lrTjJFREZ6NmJnUEZ5RlNsbnNBbk15UUJpald1RUhUQlZQQUl2NFJKcXJrd2h6NGwyQTBiQmlaMzJWbXB3NkNGUnJfNUhkZmxqbTdVYnZIWUVTd0YxVEozQQ?oc=5",
-      "fecha": "2026-11-20T09:43:10.000Z",
-      "fuente": "Time Out",
-      "imagen": ""
-    },
-    {
-      "titulo": "Eventos masivos impulsan en 28 % las ventas de restaurantes en Medellín, en medio de una ola de cierres del sector",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZXloQ0ZYSmh6ZEdwdkEwMDFySmdOOXBmV0MtY2JGdWdnWUlSSm11VlU1SERhQXktRmI2SndUSTlJYkxaTDJNWDZQVldRck9DMWVkWkpGZy0yQl9qUU15ZWJnV2NtRVYyX0M2TUUxbV9fNFN3NWVoaXdDT3dQWEU3WVZ2aVVlbjMzSnVsRFRHQVp4Y3k5NUx2dURHQTdrZGJfNDM3VFpVUmZrWEM2bEMyWjRBOWJSVG1hTTFhOVdEbHVBWHFWUThDWlRtdld1Y19ESUhHYkticS1BMk9CS3E4WFVFZlE?oc=5",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "fuente": "Forbes Colombia",
-      "imagen": ""
-    },
-    {
-      "titulo": "'Bar Week' en Bogotá: 10 días de cócteles y gastronomía con precios especiales",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVI1NkZqT21tSnMzQ0RZZC05SlYyNlREQlpCeDUxc3VDOHV3SmJYN2s3eGtlWktPMDZwVWczT28ycWJTVXBIZjZXMjRTZERqbzFrbmN3YmZVbkdPOWRoeUpwUWxnNHU4Znk4UVo5QS1mdXB3LVp2ZHV4UXJUa1U3WDlDR3l5emMzdHdURFN3X1RfY0tGaEtGbW52cEVESFgtQk9OT0gtbnpkZXZ6LUtJ0gG0AUFVX3lxTE9CaWh6X3c2SHpEcWhKOF81UFlqQ2RfTm5qa2dCcl9LVGJDV2dnbGZnaC1icmtqcWlIdm0tSWs5LTZnbG5XenJUZzlvdnhWa2lUUk5IVkJQLWJkek04T29zdXBMdWxwZU5udmFocUNJUDBHUXJqNjJhVU5XRklSVUN0RnNmTm93TnlHV24xVkVDWTRnSDg5U1VPM1N5RWFxMDMtaEJ4OVAyM2ZDTmdPT21wM2lCRA?oc=5",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "fuente": "Pulzo",
-      "imagen": ""
-    },
-    {
-      "titulo": "Franquicia de KFC en quiebra: 84 restaurantes en EE. UU. quedan en el aire",
-      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FaXNiYUlCRGhoOUFtOGQ3c0wxVFRFcVhoRVVaV082eXBaOFNXTDFRb2FXS3JxUDQ2Tl9Ed0hiZnF1U2FyMG44UFd6RHlSekhHM2lyel9DeW5YSXRKR20tYnFyOWRLenFKMlc1NGRoSQ?oc=5",
-      "fecha": "2026-11-19T19:48:05.000Z",
-      "fuente": "Minuto30",
-      "imagen": ""
-    },
-    {
-      "titulo": "Estos son los 25 mejores restaurantes de Colombia y el número uno no está en Bogotá",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IdGsyN2hQcFBpbGQzMzRwX3lrTDN5ZGoyMFB0blpDSERMM202dWVBSk9jYmtxbkVjMTcwQ3l2bS1LdUp1OEJrTlFrQ2pZY3Rkb3hWQ3hlTnJiN0hyOFhPdzd1dG5uNFAwRFhSempSMkFLZw?oc=5",
-      "fecha": "2026-11-19T15:15:00.000Z",
-      "fuente": "QPASA",
       "imagen": ""
     }
   ]
