@@ -1,8 +1,22 @@
 {
-  "actualizado": "2026-12-13T02:08:55.278Z",
+  "actualizado": "2026-12-13T16:21:25.738Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Situación de la gastronomía colombiana entre galardones internacionales y crisis financiera",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblQ5cHR4SFNoV1ZWSThnSzQxTF9Fc1pqYWR4aDliYUY1MEw3Qm9FQnp0a053cU5CcnJKV2ppd1ZLZm1rX2hCaF9hNW5aUkUyMmY1WnZCX3k5VERRZGZ2T01rZm9uZmxKdDJpX09oWXIxR1RWdDdtRXdTa3B6d2pHeVRPT2RlMGI1MzREVTRsRV9RYVU4TW9nQl95cnFWWUtlN1JLVGRTSHZWTDZ1NlhZUlpFSklxMDdJ?oc=5",
+      "fecha": "2026-12-13T13:42:45.000Z",
+      "fuente": "IFM Noticias",
+      "imagen": ""
+    },
+    {
+      "titulo": "Los dos bares de Medell&#237;n que quedaron entre los 50 mejores del mundo",
+      "enlace": "https://www.eltiempo.com/cultura/gastronomia/los-dos-bares-de-medellin-que-quedaron-entre-los-50-mejores-del-mundo-3608767",
+      "fecha": "2026-12-12T13:09:00.000Z",
+      "fuente": "El Tiempo",
+      "imagen": "http://www.bing.com/th?id=ONUT.cBZXsxMIm2MY8RbQMaYBZw&pid=News"
+    },
     {
       "titulo": "El turismo y la gastronomía buscan superar un año de desafíos en Santa Marta",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3dGaUNTNXM0SUdwcTFwYVAtTmM0bmpjeXpvODVuS3dkQ1hQQWxzVENFWVhWRjVRM0pid0ZjeGxzTU9Wb3ZVTDNuS1N3M25ObHBoUGZLd2VGdmVpUW1seU9hTm5nQWZUTUU2WEFxX0cwVGxQV1otQUQxNFlzcWZEVW5aREVfX2dqaW9OMTNxN0RObHN1UEVRMXpBalNfRmxnUXRkMEtFdFBvVEp1TVhHQ0dGc1hGSW9meU9qdVZjb3REYi0tbWFOZk9DSlFnb0xJaE5nTEpGVmVhQWfSAdsBQVVfeXFMTTd3RmlDUzVzNElHcHExcGFQLU5jNG5qY3l6bzg1bkt3ZENYUEFsc1RDRVlYVkY1UTNKYndGY3hsc01PVm92VUwzbktTdzNuTmxwaFBmS3dlRnZlaVFtbHlPYU5uZ0FmVE1FNlhBcV9HMFRsUFdaLUFEMTRZc3FmRFVuWkRFX19namlvTjEzcTdETmxzdVBFUTF6QWpTX0ZsZ1F0ZDBLRXRQb1RKdU1YR0NHRnNYRklvZnlPanVWY290RGItLW1hTmZPQ0pRZ29MSWhOZ0xKRlZlYUFn?oc=5",
@@ -74,13 +88,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Pinedo responde por el cierre de 22 restaurantes y anuncia alivios para el sector gastron&#243;mico",
-      "enlace": "https://seguimiento.co/que-pasa-en/la-samaria/2026/12/10/pinedo-responde-por-el-cierre-de-22-restaurantes-y-anuncia-alivios-para-el-sector-gastronomico",
-      "fecha": "2026-12-10T09:15:00.000Z",
-      "fuente": "Seguimiento.co",
-      "imagen": "http://www.bing.com/th?id=ONUT.2mCjZrt7UgIeAHnmiyA2bA&pid=News"
-    },
-    {
       "titulo": "Plan de choque para frenar el cierre de restaurantes en Santa Marta",
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHhKOEEyeEpndjRKbjJBY01nTUZ0QklGb2JSVnZScG16UlJqTVR2NEJTcEJPSDh2YmZoYndMM0paTjJuZGg0WGVoeG85ZFB0eDNNY2xZOV9BZnVNWEM2NEdTZ2VzMTk5a045bElGNGs0dll4ZVM5YkFyRGlEbjlnU1ZSclhXdDVoTGVFVEQ0NnVTUG02MnNKOGhER3ZqWFpGT1lyY2s4T0wyZzItOGlqOVRJN1BWVG1wdFlVTEJ1Zm9ZNllkS25TSmx3N19ONW1QLXhOcw?oc=5",
       "fecha": "2026-12-10T05:00:00.000Z",
@@ -109,6 +116,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Pinedo responde por el cierre de 22 restaurantes y anuncia alivios para el sector gastronómico",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU1lXOWd5T1JndzFXU1FYR280TXU5NEZoRnh0SUFldVNfdFU4aHhsZ0lDYURzSTZ5VTZtMDBzNTRiRHIwblkzRm5NTURsS1BEdGNpckF1SUhmc3dTX21aajFNS0VsSDVEd0UzZlkzQ3AtTV8yZWR1UnFyRFp5S0VseTVUa2lrV2VpOFZOaGlUbGlZWmJTNUIxa2d3QnAwaUFKbF9BenR4ZVBlRi1RV0I5ZXNSeHc1VWF2RXVrblp4OXI5ZlFuWVEzbF9jejEyNlJJMGdwX0hmTUJ0cG1mUVlOaXVzQVB2QQ?oc=5",
+      "fecha": "2026-12-09T17:11:00.000Z",
+      "fuente": "Seguimiento.co",
+      "imagen": "http://www.bing.com/th?id=ONUT.2mCjZrt7UgIeAHnmiyA2bA&pid=News"
+    },
+    {
       "titulo": "Restaurantes con m&#250;sica en vivo, pet friendly y abiertos 24 horas: gu&#237;a por zonas para comer en Medell&#237;n",
       "enlace": "https://www.elcolombiano.com/tendencias/restaurantes-con-musica-en-vivo-pet-friendly-abiertos-24-horas-para-comer-en-medellin-EC44648851",
       "fecha": "2026-12-09T09:49:00.000Z",
@@ -134,6 +148,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1pRThpaUFFSjBxeXVIUnBpRkxFbExsUUFOak9SSm5jaWxmUERsQlRnZ2t5dzF0cXFhYkNWdkl2MGsyc2tyVnY1aThjNTliNWRQMFRMY0JXM1FaeFBUUlMxWENtdU9TZ3pJU19SYlZYaHpoLVZxX3pUVjBuV05IdnhITFM5d1RsUzMyUjBweDF1OTNqaUFJcGkxeFozaG0tZjlNcEhFUjBJd1pzMnRZRml1TFp6Um9kcHh6OUZ0NDNsZ3A2VFd4cEkyRmRkWUlR0gHeAUFVX3lxTE02bG5fcHFtOVhSRm40eDczWDNGaThvRlJ1eGxfZmViZ1VnTURpOU53NS1BQWdmVlkyZzl5RVRSYmZIV1o0WWtWNFR3aEFfejNMakhUbHh0QzJfVHhFdXpzSEFJVUtYcTRpS2Qwd3FSZUhITE1mWnBvU3FpeTNMOTNOa2hVQWdrRjJFMGkzbWNHbElUZ3BhR3RaWmpmUzRId3JURXJXUHZvS21HbEVnWmtZWkFCOXA3N1BXaHlBSThPdF8yb2xhdnRPTHZjVVFROGFZUTVIYnVtRzNYQVMzdw?oc=5",
       "fecha": "2026-12-07T13:58:22.000Z",
       "fuente": "Blu Radio",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cierre de 22 restaurantes y más de 1.100 empleos afectados: crisis golpea al sector gastronómico del Centro Histórico",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYjZyQWRRUkxNOE5SdUk1YTh3c2JJRFRZMzVDNnJnLVlfYmMwQjcxM2hIUHFueU1CYVVlSlNGODNtbTNIbjIwREYzbWVxX2FTQXNHeGJfTk1vNzIzY2VFZTE3UnlYLS1aWWxjRGF6clhoVGdxdmdidlFubWtCUHhqR2hpckZEWVdrVFpOYWI3ZHpsZlhpbTFIa3k2SmliUmtZU2pISWhoUTlBaGVEZjBSNlRVcjZPTW5RLTRHdV9Na2I1bW9kcDVVTnp6eHRtbW5zbk8tSkV1VWNIVnZ1UGRlck5uS3E2eGdtdUZEVWFn?oc=5",
+      "fecha": "2026-12-07T13:25:09.000Z",
+      "fuente": "Diario La Libertad",
       "imagen": ""
     },
     {
@@ -187,16 +208,9 @@
     },
     {
       "titulo": "Crisis en la gastronomía provoca cierre de 22 restaurantes en Santa Marta",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnNzLWtuTW5vOU9hSjRaQWJZTFJ3dkVqejlwWWRMWG5QSWRfX3pjYll0Nndmdnk5dDBIVmtCelMtYjNjR09iekNGVW5YeUlVaTZPQlJpdVFZaHk0ZzF5NmhFNzlCOXRPS1JrZFJ3ZFg5cl9XNHBaUFN4VG5oZXBnLXhMRXJJRXZ2N19HdXoxbTc0YXVlT0FQQXVEb1lkQVU0S3B2TDZpbi1DalZTa0hHM21tUjhwTVhP?oc=5",
-      "fecha": "2026-12-05T19:09:11.000Z",
-      "fuente": "RADIO HOY",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cierre de 22 restaurantes y más de 1.100 empleos afectados: crisis golpea al sector gastronómico del Centro Histórico",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMW9ZeVdFUDF3bU5Pa0VwWlpsVWVEbjNOSnJaQ1ZWVU5iV0E3WW5YSGpXdEw2a3RMWGRGUHhfbkd0a1FMM0NzRlZ5RTdUdmxRc3dhTjgxT055aGZQNEotdnVBSmpWWjZuQ3N1ZGUxWGk2VWNHUmZYOVpfTjhtUHJNajJtcl9CVkFzcGtSMUtTcFg5TV9OY3VVS0NUU2NTMjcydGo5dmstMVZHNW1iTF9YUzhzTU5hdzJhX3RBUHFUdEE4aTFRbFZlaS1MR3A3WGRoeF9WV1lRelVoZEFHZUZIX2xINUlRUy1qNS03ZTRn?oc=5",
-      "fecha": "2026-12-05T13:12:09.000Z",
-      "fuente": "Diario La Libertad",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHBhTFB6MmZ1Y2c5VlRZcmVSa1hmMmRmckFWZmk0RkFSR3k1ZEU2MENkOWV4eUF4ZU1rQmI0VGlydExpc2xNYXhvMmxDcUpKd2FRb0xpUlRWSjk0ZGhnU1ZsZEJ5Uy1NZDF2X1BoZTlJVFp1MzJjQWZSZmE2eGNIY1IzVi1ra0VManN1bTloS2VkX1dfT19CTzNwVFlPelZpcEhXdUljOHh6RW1sd3pWVlRLZWw1cnlsRVgwT0RzLUIyYlAyMDFj?oc=5",
+      "fecha": "2026-12-05T19:07:00.000Z",
+      "fuente": "hoy diario del magdalena",
       "imagen": ""
     },
     {
@@ -270,18 +284,18 @@
       "imagen": ""
     },
     {
-      "titulo": "Sa Feixina acoge cuatro días de música, gastronomía y tradiciones con la Feria de las Casas Regionales",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ0tkTDUwSk92VWpHM2dnVDE1aVlRR19DbGM1RV9VSl9SYzVnUzhOU2s2QjFJb0YtOXlENFFoeGdMTTVpbENOS0N2MHB5V0t6VkxtbmgyRm1pc3dLTFFQX3V4ZUJBTFJyc1hnZnN1cVpvYTJlOFplakdiUDRPRE16R0FyQzNaTjZoZVE2UjFhNE9ka2tjcE9faDlQZ1d5QlpwTWQ4TEZrUHFSeFNXVU05OUgwTkhxN0NqX1JTLXRMa3g1RVFaSDd6VDhVNERrNVlmNXp5aWh3XzBkMnBEZGhqMmdmdFZhNmM?oc=5",
-      "fecha": "2026-12-04T16:54:13.000Z",
-      "fuente": "Canal 4 Diario",
-      "imagen": ""
-    },
-    {
       "titulo": "Bares y discotecas de Medell&#237;n ir&#225;n hasta tarde en diciembre: conozca las fechas y los sectores",
       "enlace": "https://www.elcolombiano.com/medellin/horario-de-discotecas-bares-de-medellin-en-diciembre-OF44504381",
       "fecha": "2026-12-04T13:24:00.000Z",
       "fuente": "El Colombiano",
       "imagen": "http://www.bing.com/th?id=ONUT.gfyt8YTDs364_MikzEKgWg&pid=News"
+    },
+    {
+      "titulo": "Sa Feixina acoge cuatro días de música, gastronomía y tradiciones con la Feria de las Casas Regionales",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ0tkTDUwSk92VWpHM2dnVDE1aVlRR19DbGM1RV9VSl9SYzVnUzhOU2s2QjFJb0YtOXlENFFoeGdMTTVpbENOS0N2MHB5V0t6VkxtbmgyRm1pc3dLTFFQX3V4ZUJBTFJyc1hnZnN1cVpvYTJlOFplakdiUDRPRE16R0FyQzNaTjZoZVE2UjFhNE9ka2tjcE9faDlQZ1d5QlpwTWQ4TEZrUHFSeFNXVU05OUgwTkhxN0NqX1JTLXRMa3g1RVFaSDd6VDhVNERrNVlmNXp5aWh3XzBkMnBEZGhqMmdmdFZhNmM?oc=5",
+      "fecha": "2026-12-04T08:00:00.000Z",
+      "fuente": "Canal 4 Diario",
+      "imagen": ""
     },
     {
       "titulo": "¿Cómo contribuir a que los negocios de cocina persistan?",
@@ -547,20 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeS1ta2sxcndhXzhTRUVLX1dTQ090dXhuRzB4SXpKUDl5cDNYdmpYNmFlU3lXZ2Y3ZWJ2aVdMLXY5em5YOTBzRVFNbEpfYWpmQzNmSml6c2tnMjNNRU5manJ5cm9kd2lfbXJTWWZwV1hicUNlWTlVMWhJU0VhRjhmcHlMQ1dmc0owMFZ6MlRwaVZWakppZUhTbk9fM2J2Skh2ZVhLZHJXSWVqZkVoeDdSbEhYVVlZM0J6UU1rODFuTkJJRktDTFgwTFI2NGV6eW5UaWc2ZVNLNkp6RlhVcWwya2R30gHnAUFVX3lxTE1GRmxBRWx5MUpfeVpaUm0zZGNTOVk1S2VTTFRwWWtVN194TUg1ZmFhRWpOQnVPcTZqVlJBLWF2X0pGOWwtVHlveWc2ZDVZNVYxWjVTYVZBVUljSnpacmhfMFNPUmt3VWZhZnN3LVVoQURQSDRCdkZSVW5qem1NUDRlc200T2ZpSlBuTENpU0RSZXVtOVF1UC1BdVB2X0VLcUlCTGRJRW4xa2UtclFIcHpickd3eTdTTlBmVDdPZ2oxcTZnZWxQbGE1Zm05eWs3Zm5qcW1nQXdkRjRSTGVVNkdOOWt5QnpqQQ?oc=5",
       "fecha": "2026-11-23T20:55:33.000Z",
       "fuente": "Portafolio.co",
-      "imagen": ""
-    },
-    {
-      "titulo": "Veganí, el restaurante vegano de la calle Feria, anuncia su cierre: «Nos vamos felices de haber podido aportar algo diferente»",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnBfQWZ3T29iUTRCSVRhajhLYnVyZDdBUUlRbldZakxjUFpVQkJpNG8zLWl4aVJMZnRBRmFnZlZSYTB5VW84aTJ4b09kbTNIVjlKUlpPZ2xCdkdxRTV3OGpKRURJNDE1dDFUaFF0RGxUbkdvc1Z3ZG1ORm5tckk3bUxYekFPVlBzc0xySVRhMVVpN0NBanhpTWQ2TEo1NXhmTUpiVGFPeENIVF9jT3BqTTk2XzhLbVo3MmdvRjU5NWp3T0VzNERLNTRn0gHPAUFVX3lxTE5iYWNTZTIyZG8wZ3BRbFlqQ2ZSQ1gxakRfRGp4dzRWYTM2UzlkMnNjekhfZkpoM0JzRzgzM1BTYk4tOGZ1Tjd0OGNIc0x4UmhFVXpSN3dkZUplMkxjVFdoUEJLNjgxd1JrZzN3R0g4aFk0UkpaQ3lVdUVKZ283UWJUc091S0IxQll1WXVxTEdYVUE5N0ZzMFZYYl9rVmNwMk5HTGQ1RzlIeTVfTGpkM1hLVnFFcDc5SlQxOXVNaTNLMFVHcWR0d1l1QlRmb05JZw?oc=5",
-      "fecha": "2026-11-23T13:45:28.000Z",
-      "fuente": "ABC",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Alcázar de Jerez acoge hoy el I Foro de Gastronomía: horario y objetivos",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2dkb200aERsWV81anA2OHpGTmtyekVuWk10OHdFSHU0Zmh2Ulo0d0djZ3h6OFBoeHpuRUVXcWdvdG5XWi1NSFUwMjdWZ1lEdlgtQnNZeXhkbHo1Tk5RMGxybFBGcVpuQjkzWFdkdWtXUjFZVjBzMVRxVUlxc2NYSnF4M3piQWRmTjh0TGFSY0tmd0k0MFV3?oc=5",
-      "fecha": "2026-11-23T09:44:15.000Z",
-      "fuente": "Jerez News",
       "imagen": ""
     }
   ]
