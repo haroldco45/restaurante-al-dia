@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-14T06:36:45.887Z",
+  "actualizado": "2026-12-15T03:02:30.054Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "El Mercado Central acoge la I Jornada de Gastronomía Navideña",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHlTYWpObjJ6ZlFrQW5oQmVGMWdpanpURFo3LVdlbVFHMzh3WERHcTFHZHpsVTBqX0F0RHoxaTNxd0QzQ1dhYjVKRU5nNy1Ka0VkeTdrMS1ESTdlVmNqTUN3QWlvV3JrRm9NbUtub2pvQVVoeTVFcnhEeUs2SXg0UFFyQl9hVl81ODVkVnVTT3hFT3V3VnYzeklEXzXSAaIBQVVfeXFMUDZnV2EyY2JzNkJtX2dmZy1ETFJpQ2tLZWN3ZE96X0pkVTFWWVl3azFTcUZHdEJLTkdDVGFHbWg3SWt5OXc1RUJZSnk2RlN0Q0ExTTFsd1djWHB4TkJtdHN0MzdlQnJFWVlyY1JxQUhlbkNXVDdycnJKUHUwaWxGcmZhcUk3cnB2S0lndnM0MkxsdWxzeERwcF9iNGc2YTVLbF93?oc=5",
+      "fecha": "2026-12-14T17:48:37.000Z",
+      "fuente": "Andalucía Información",
+      "imagen": ""
+    },
     {
       "titulo": "Situación de la gastronomía colombiana entre galardones internacionales y crisis financiera",
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblQ5cHR4SFNoV1ZWSThnSzQxTF9Fc1pqYWR4aDliYUY1MEw3Qm9FQnp0a053cU5CcnJKV2ppd1ZLZm1rX2hCaF9hNW5aUkUyMmY1WnZCX3k5VERRZGZ2T01rZm9uZmxKdDJpX09oWXIxR1RWdDdtRXdTa3B6d2pHeVRPT2RlMGI1MzREVTRsRV9RYVU4TW9nQl95cnFWWUtlN1JLVGRTSHZWTDZ1NlhZUlpFSklxMDdJ?oc=5",
@@ -67,6 +74,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados y 1.100 empleos perdidos; alcalde gestiona alivios ante la Nación",
+      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeWRHNmdiTXlqMmdDQ2Frd1NFWU1tWm85YXdaT25VWUNtQndkTmx0TnhNUHNvaWxzMDJuNTgtR19JYjV2RHJWZVY4RHFBTkotbjNvSXJmNWxubDNFVldEdzFkcGJaa1JFMHpPY1NOT3owaHYway01czF6ZjRrT09iU3ZRWjR2R3Iyd0pvWksyc0NnYklJZWtYLTVnUTVDa2pQZEVDVGhUZVcxNmZ5WXVLdWI4c1ItbWplbjZEd0FMWW9NUWxGc3AzSENqa1dHS1NQNFdVSlY4bGlNMUNCOGFjVHZpRnk0elplaXA2MnR3aTFIMkNLcml1dU1sMGRTT1pBQUVmSXBFYWlQcmZlQ24tSlVlM29aWFnSAZwCQVVfeXFMUFBvX1NFQjBTUXhEa2EwbHd4WHJxVUZGUE9ubUt0SVlZNkVab0JPLUJlaUNhWnVrcnYxOTA2d09VcWtacGt2bmlLZ2l0YllWbEZ2b1pSQWktR1Blc2U5TjR4X3F4V3h1XzR2WFU5STlnUTlWenhXQmhZZ2J5eTdlUDZDUHNOZ012R2RwTFZyajBucUpsTlJzR0dfYnBBZ2V4WEdoTVkyRjFCRklWTjYwY2EteEpWbEMyb2FnUW9TYUwtZlBsRnZBc3didE1Ga2FUc1U5YVF4NkxsX3ROWUI4blJITW5KX0dJdlFLcG8wcUl5WHlmR0FEdnhaaDQ5WUMyMW02aTdfNzRZMGhIa2p5NnB3UnYtX3BoUWNnSEo?oc=5",
+      "fecha": "2026-12-10T22:32:20.000Z",
+      "fuente": "El Tiempo",
+      "imagen": "http://www.bing.com/th?id=ONUT.hCHeiTXNUw-pV0ISEvLopg&pid=News"
+    },
+    {
       "titulo": "¿Cuánto cuesta sostener un restaurante en Colombia? Los retos tributarios y económicos del sector",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcldYNVdORS1HLV9qZG1FWW1DQ3lUa29oVDdmM2dNVlRiWUFqX1RvZ3NWTWRDY0VNOVFiUmN6blhfQzJVenhWcHZzbVM0U3FIaU13QlhQNEl0RWhQVWFhLTk5bU45VnBtTEFzNUt5MTN2UWdjRGc0MDZvUXlBM3VRT181UHdKd1liWk9Hd3VfelNsQVZoS3RKRy00TEp2SXlGMTFBd0lLTFhUX2tLTnBmTGFvVm5VTkZvZ1djbUl6dFgzNGRaUWxEaW1ETF91TzBXZzhqV0hwZ1ZNcDg?oc=5",
       "fecha": "2026-12-10T20:10:06.000Z",
@@ -79,13 +93,6 @@
       "fecha": "2026-12-10T18:57:00.000Z",
       "fuente": "Meganoticias",
       "imagen": ""
-    },
-    {
-      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados y 1.100 empleos perdidos; alcalde gestiona alivios ante la Naci&#243;n",
-      "enlace": "https://www.msn.com/es-co/noticias/other/santa-marta-llega-a-la-temporada-alta-con-22-restaurantes-cerrados-y-1-100-empleos-perdidos-alcalde-gestiona-alivios-ante-la-naci%C3%B3n/ar-AA2jjevu",
-      "fecha": "2026-12-10T14:32:20.000Z",
-      "fuente": "El Tiempo on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.hCHeiTXNUw-pV0ISEvLopg&pid=News"
     },
     {
       "titulo": "Plan de choque para frenar el cierre de restaurantes en Santa Marta",
@@ -215,9 +222,9 @@
     },
     {
       "titulo": "Crisis en la gastronomía provoca cierre de 22 restaurantes en Santa Marta",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHBhTFB6MmZ1Y2c5VlRZcmVSa1hmMmRmckFWZmk0RkFSR3k1ZEU2MENkOWV4eUF4ZU1rQmI0VGlydExpc2xNYXhvMmxDcUpKd2FRb0xpUlRWSjk0ZGhnU1ZsZEJ5Uy1NZDF2X1BoZTlJVFp1MzJjQWZSZmE2eGNIY1IzVi1ra0VManN1bTloS2VkX1dfT19CTzNwVFlPelZpcEhXdUljOHh6RW1sd3pWVlRLZWw1cnlsRVgwT0RzLUIyYlAyMDFj?oc=5",
-      "fecha": "2026-12-05T19:07:00.000Z",
-      "fuente": "hoy diario del magdalena",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnNzLWtuTW5vOU9hSjRaQWJZTFJ3dkVqejlwWWRMWG5QSWRfX3pjYll0Nndmdnk5dDBIVmtCelMtYjNjR09iekNGVW5YeUlVaTZPQlJpdVFZaHk0ZzF5NmhFNzlCOXRPS1JrZFJ3ZFg5cl9XNHBaUFN4VG5oZXBnLXhMRXJJRXZ2N19HdXoxbTc0YXVlT0FQQXVEb1lkQVU0S3B2TDZpbi1DalZTa0hHM21tUjhwTVhP?oc=5",
+      "fecha": "2026-12-05T19:09:11.000Z",
+      "fuente": "RADIO HOY",
       "imagen": ""
     },
     {
@@ -256,18 +263,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.TwsalrKyXGTMgbsX7FOHdg&pid=News"
     },
     {
-      "titulo": "“Cierre de 22 restaurantes y m&#225;s de mil empleos perdidos”: falta de turistas y apagones golpean a Santa Marta",
-      "enlace": "https://impactonews.co/apagones-y-falta-de-turistas-golpean-a-santa-marta-en-2026-mas-de-mil-empleos-perdidos-por-cierre-de-22-restaurantes/",
-      "fecha": "2026-12-05T05:43:00.000Z",
-      "fuente": "impactonews",
-      "imagen": "http://www.bing.com/th?id=ONUT._ztud8zzmu5EsQeqTy1Llg&pid=News"
-    },
-    {
       "titulo": "Cierre de 22 restaurantes y m&#225;s de 1.100 empleos afectados: crisis golpea al sector gastron&#243;mico del Centro Hist&#243;rico",
       "enlace": "https://diariolalibertad.com/2026/12/05/cierre-de-22-restaurantes-y-mas-de-1-100-empleos-afectados-crisis-golpea-al-sector-gastronomico-del-centro-historico/",
       "fecha": "2026-12-05T05:12:00.000Z",
       "fuente": "Diario La Libertad",
       "imagen": "http://www.bing.com/th?id=ONUT.JnsM52LVWr60hgQEaS7ubQ&pid=News"
+    },
+    {
+      "titulo": "“Cierre de 22 restaurantes y m&#225;s de mil empleos perdidos”: falta de turistas y apagones golpean a Santa Marta",
+      "enlace": "https://impactonews.co/apagones-y-falta-de-turistas-golpean-a-santa-marta-en-2026-mas-de-mil-empleos-perdidos-por-cierre-de-22-restaurantes/",
+      "fecha": "2026-12-05T05:04:00.000Z",
+      "fuente": "impactonews",
+      "imagen": "http://www.bing.com/th?id=ONUT._ztud8zzmu5EsQeqTy1Llg&pid=News"
     },
     {
       "titulo": "Horarios de bares y discotecas en Medell&#237;n cambian en diciembre: estas son las zonas",
@@ -326,17 +333,17 @@
       "imagen": ""
     },
     {
-      "titulo": "Pánico entre licores y cervezas: comercio, gastronomía y tenderos podrían irse a la quiebra por Ley de Rescate Económico",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNmZkZEZza1ZDbHhiOUM0UHJSNDN5MHN4SzlYS1R6amtsUHd0c3JzV3pubkRYQjJiZ3RpX19RMFA3NjhDbThjdFNqdFlSZzNHUnpfR08tS3Y5Qzh2R2NkQTF6Q1ppZ3lxNy1nQ0FnSXNhNFpybENIbU5nSlhpbmJ6X01VWTEzUjZ3TkNGX2Jxa19xUjFqek5fRUNaTktPN3F1OWIxYURHbWx3TmFIbkNFb2Nxa0tIUGs1TWFIS0k5bkEzclNyUjNfNERHU0h6dzllMTZPODBGYjM5ZUY1S3h5VlB3bTE4U1J4dV9nRmZwZDVwYlJxY1d6V3RnMjhCQdIBgwJBVV95cUxQVlR0dTlESFUyWmFKUXZ0YUZjbjdJbzdFSzRidXZLaXpiYmJUVUk4V010QlkzakhScWlBbHdYV3RkM0h2NzlQNXFpb1hvOUw1Y0ZjdmItdnRnZHVhclJSdDl1V1M1QmVYWU43dWdiTWF1SFc3SEFhWWdYWWFrTTFCM0E4X2Z5bS0xYUxMZmNJclZkbnJCaC16TGhCV0hHTkw1dGZlM0NNOFhDQWoxVWZmU3NfY0phZ0RkZU5xSEFzY19DaDZNQ0luSmFRQ0pYOW0zQWhSd25qVUdDemJJY3kyQlNwRmxlbXhSV2lXcDVabXR1WGpmdl9CRWt5aHlHODV0eEZF?oc=5",
-      "fecha": "2026-12-02T17:35:00.000Z",
-      "fuente": "El Tiempo",
-      "imagen": ""
-    },
-    {
       "titulo": "El Casino de Agricultura acoge la Primera Gala de la Anguila que unirá tradición, sostenibilidad y alta gastronomía",
       "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLVU5RkI5T0ZhbVRDd2tDNDNUOWJNNmgtOHY1dWZFVFBrVm0xeUxabkFrNUhDTzR4SDVTcTNLSU01bVFRUnlFZGhHYkhCV0lYVlFlU1hUM1V5ZWhaZG5FS1NzWUxUblI0bTBNc1lKOFBqMEhUdmZtRm9DWUJic0MxTk1EN3RMNzNtMnBNM2VKSldJX1NMbTVyTGR6V3ZMbnFMSU9ZSzRmNG1wcmlxUG04Nm9OTm5EU2xaV09TdEE5aDNoc1B0NGtKaV92clcyYWg2YUliNjFLZ0RxU0kwSGZ6RVFmcUpUdXhZdzJHTnhPcHZfSk9IUVByQU9PSdIBgAJBVV95cUxQT3VoZm9sRExRM0w2N0JVYW5NVE9iQWNMd2RYR29FSGFhUmxobFV0WTNLZm5FbUdtZU9rNjNUaElTcUlESGZPT29YbUlnLTBEVXdqSHJHM3JQTVM0TUNyUi1NcGw4ekZzeFJ5Ql83eXlLRlNxUmJxdkE5ZFl3ekoza3hMbGVZQTF4SGdURHVvODFfS1o2OTE3QWFrMGdfblIxZWQ2N01Fem1VeGE1c2NJTmZoQ1F6TXhDX190TW1TVWpHdnJ1anJBTjNRRDl6MmFPcjk1V0psMGVZRnNkNFBVSDhBVzdQNVR2THE0UlZCRVlFZGJTUHJmUlFWWHhYNkpQ?oc=5",
       "fecha": "2026-12-02T13:45:54.000Z",
       "fuente": "El Debate",
+      "imagen": ""
+    },
+    {
+      "titulo": "Pánico entre licores y cervezas: comercio, gastronomía y tenderos podrían irse a la quiebra por Ley de Rescate Económico",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNmZkZEZza1ZDbHhiOUM0UHJSNDN5MHN4SzlYS1R6amtsUHd0c3JzV3pubkRYQjJiZ3RpX19RMFA3NjhDbThjdFNqdFlSZzNHUnpfR08tS3Y5Qzh2R2NkQTF6Q1ppZ3lxNy1nQ0FnSXNhNFpybENIbU5nSlhpbmJ6X01VWTEzUjZ3TkNGX2Jxa19xUjFqek5fRUNaTktPN3F1OWIxYURHbWx3TmFIbkNFb2Nxa0tIUGs1TWFIS0k5bkEzclNyUjNfNERHU0h6dzllMTZPODBGYjM5ZUY1S3h5VlB3bTE4U1J4dV9nRmZwZDVwYlJxY1d6V3RnMjhCQdIBgwJBVV95cUxQVlR0dTlESFUyWmFKUXZ0YUZjbjdJbzdFSzRidXZLaXpiYmJUVUk4V010QlkzakhScWlBbHdYV3RkM0h2NzlQNXFpb1hvOUw1Y0ZjdmItdnRnZHVhclJSdDl1V1M1QmVYWU43dWdiTWF1SFc3SEFhWWdYWWFrTTFCM0E4X2Z5bS0xYUxMZmNJclZkbnJCaC16TGhCV0hHTkw1dGZlM0NNOFhDQWoxVWZmU3NfY0phZ0RkZU5xSEFzY19DaDZNQ0luSmFRQ0pYOW0zQWhSd25qVUdDemJJY3kyQlNwRmxlbXhSV2lXcDVabXR1WGpmdl9CRWt5aHlHODV0eEZF?oc=5",
+      "fecha": "2026-12-02T08:00:00.000Z",
+      "fuente": "El Tiempo",
       "imagen": ""
     },
     {
@@ -555,13 +562,6 @@
       "fecha": "2026-11-24T07:52:55.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.YCerk8ssRlNxMJlTPYYwGg&pid=News"
-    },
-    {
-      "titulo": "El restaurante colombiano que escaló 40 puestos en el ranking de los mejores de América Latina en 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeS1ta2sxcndhXzhTRUVLX1dTQ090dXhuRzB4SXpKUDl5cDNYdmpYNmFlU3lXZ2Y3ZWJ2aVdMLXY5em5YOTBzRVFNbEpfYWpmQzNmSml6c2tnMjNNRU5manJ5cm9kd2lfbXJTWWZwV1hicUNlWTlVMWhJU0VhRjhmcHlMQ1dmc0owMFZ6MlRwaVZWakppZUhTbk9fM2J2Skh2ZVhLZHJXSWVqZkVoeDdSbEhYVVlZM0J6UU1rODFuTkJJRktDTFgwTFI2NGV6eW5UaWc2ZVNLNkp6RlhVcWwya2R30gHnAUFVX3lxTE1GRmxBRWx5MUpfeVpaUm0zZGNTOVk1S2VTTFRwWWtVN194TUg1ZmFhRWpOQnVPcTZqVlJBLWF2X0pGOWwtVHlveWc2ZDVZNVYxWjVTYVZBVUljSnpacmhfMFNPUmt3VWZhZnN3LVVoQURQSDRCdkZSVW5qem1NUDRlc200T2ZpSlBuTENpU0RSZXVtOVF1UC1BdVB2X0VLcUlCTGRJRW4xa2UtclFIcHpickd3eTdTTlBmVDdPZ2oxcTZnZWxQbGE1Zm05eWs3Zm5qcW1nQXdkRjRSTGVVNkdOOWt5QnpqQQ?oc=5",
-      "fecha": "2026-11-23T20:55:33.000Z",
-      "fuente": "Portafolio.co",
-      "imagen": ""
     }
   ]
 }
