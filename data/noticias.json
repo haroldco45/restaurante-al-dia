@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-16T20:06:57.057Z",
+  "actualizado": "2026-12-17T01:29:43.354Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Salario mínimo 2027: ¿están preparados los restaurantes para el aumento de sus costos?",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM29pUXY4bW9TQ2IzWXd0TFhlNkhlTVdhVHZSbkJMTkpoV2luY0hFRGJSOTB4UWo0b2RpTHBMYkIxSFJqMlJRamVIYk5jdVo3WDc2OVpkaU9PS0JGU2dIbEswbnVEclNGZjgzQi1qcTN6eTljOUhXT2l5RkI5VGJRTm90X2dMRUxIZ1p5dmNoLTF4ZmtsZzcwU1BnWGtNZktyd0FHZExQRy11R0VqOXQxWWRMb3ZrRGNWTjd5QzFFd0hmaFZzeFNCcS1hVU1Edw?oc=5",
+      "fecha": "2026-12-16T21:05:00.000Z",
+      "fuente": "Revista La Barra",
+      "imagen": ""
+    },
     {
       "titulo": "Alarma en restaurantes del país y del Valle por ponencia de Ley de Rescate que omite el IVA descontable: 'El corazón del problema sigue intacto'",
       "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0w4bDJQRE5aRTVGQVlWR1FUVFZqVXYyMzlwdkJuODdaS1Y0c3hwQjZTbUJKd290V2t4bXBlVjV5UlZYV3Z4akdYWmtOUE5KVlA2SmRJSjZ4WVdIeTltaW93TFcyTWxodTVhSkZNQjZYMkJqUWpoclhLM0RsZlVuaEdwd1FOZFQ5bnQ4U1hldjd3ZmcwenFfSlVLSVF2ODJpeTBxNndqWlVmSHpQeVdyMF8zcnkyaHBWNF9xalNQWXd2VGZENGRLeWNTQ2U1NGpnT3NUdUFzM29IUnFhTWR4OVZqdWIzVmp4cVp4U0ItZE10M2w5X2U3OVFORF9kanVuZ0h5TVFSVFlSUUZZVVdLWVZCdUhQT3PSAZwCQVVfeXFMTk9iZUFmN3djdFRic0dSbUY4U21kQjZLY3pCZkhFUUctNVlEd0JYeGhnZ0o0UUIxamg1WEVTbmp5aGp5VFpkZ1dNblVadjZ5MVc5ejVUVlNPaElVLVJXelY0RW5IaUpqMERPMDg4eTBJWkpVMkNwZTdzaTh5cUJ4eTdhUlFYU21zaHNJX2FuQktNM0V5YXQyaXBoYUUzUXdpQWxoRm9GZUlTSVJqa3hJMmRHc0hOVmlia2xxczdtcHA0aGlseTdWYUxEaTJrY2VSSUtjSndWbXRKeDJSTEJONklVMUVtY2ZmOUhNZkVFWlI4emVCdFQ5UVVfTXo4bkdyNkFLbnJsamJrNzBQWkRnb3MtY2twOWw2X21nU3c?oc=5",
@@ -39,6 +46,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Presto relanza su marca evocando las raíces del restaurante con su logo de 1981",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1dTZVAtRG5GMU5vbDJWVm9PeXZHVnJyNEJFYjJMb0VQVVZhenJfcmpZdS1mT0Y1ZEY4azctODZYYWdlRmhmb3pOWjZJbGRVRGlxWjdBU2JPYjkwTVRTcFZyMnlMVEZyNF80dUQyMlBOalZjc25kWTJySHhwTXRyaG12Mld4WDdGVGcxV2pKZ2N1TUdGWjZkRGp1MS1nNUt4UkJvQThGeVkyOW0xcGhVbmc3Nm1FSHNlWXVsSlJUZ0XSAcABQVVfeXFMT0NsRUk1ZF9NY2owWjdBa2ZvX2lyMTNDcTJrekx3dU9uSUhrem5GQlpXTlViT0NELW1GRjZkcE9nOU05SWtILWtMc2FBZmJVRHFfTkpzQ0Y4UzM0dmRXRWkxV2ZIdnZVS1ptUGpiV1BGTllpUlNxS2NoOXQyd0pOZWJQMEcxNnF5RVZnMGY0dEtWTDliQ1ZrVnhKY3VTazJacGtkOFVaSV9kWE1ZRXpuaVpuU2ZGbDNyYUV5V3l4emhp?oc=5",
+      "fecha": "2026-12-15T18:12:24.000Z",
+      "fuente": "LaRepublica.co",
+      "imagen": ""
+    },
+    {
       "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusión de propuesta para cambiar el Impoconsumo por IVA diferencial | El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR005Y1JnYVV5a250amVsbm02Ml94UHdiZW50UWx0TTljYVVOaC10c0Z5Vnp5N2lhYmxLTXl2WG1TVmR1VDlGMFlzRy1pT3BVTW11d2M5bVBFOV9hdW9udElmUFpQOUtEX0VIUzljTXRySFVHSElzdXNvd3RGM3JQMnNMV2REaUtjMjRmbVBFanhIRmdvU0kyUjFvVmZHWExBTUllWTRGZFMzMEpVcVIyZ0MtdUhXUUhwRkJF0gHAAUFVX3lxTE9oUVQ4SVJpRW01ei1nTTVhd3lJek53UWtza2pkQWRPd1h6OUtYVVVFUTBWQ3o5cjFfSnpNcUd4MndvSDRfcXRvbVNMOWMwTl9TVjVIN25sRVZTeXRRcVQ3WTQzSmZocGw0Q2FDQ2dkYzdRcUNqQ2VGcGFhOFdHTlhuemhlR3NkQ2VnNzVNRjQzTmRBalRRZHdBdGFHQ2RnbXhxajI1SEZQOEVacFRKN2xhYTdydHN5U3F6LWFtQkpGbg?oc=5",
       "fecha": "2026-12-15T17:51:30.000Z",
@@ -72,6 +86,13 @@
       "fecha": "2026-12-15T06:30:41.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.AMuTfEqmE6o103_hpdsFXw&pid=News"
+    },
+    {
+      "titulo": "Asobares pidi&#243; revisar el impuesto al consumo de bares y restaurantes",
+      "enlace": "https://www.msn.com/es-co/noticias/otras/asobares-pidi%C3%B3-revisar-el-impuesto-al-consumo-de-bares-y-restaurantes/ar-AA2jANQm",
+      "fecha": "2026-12-15T04:34:54.000Z",
+      "fuente": "La Rep&#250;blica on MSN",
+      "imagen": "http://www.bing.com/th?id=ONUT.X__yOZdJ-UcinePcnzX3aQ&pid=News"
     },
     {
       "titulo": "El Mercado Central acoge la I Jornada de Gastronomía Navideña",
@@ -348,10 +369,10 @@
     },
     {
       "titulo": "Medell&#237;n amplia horarios de bares y discotecas en 11 zonas: estas son las nuevas condiciones",
-      "enlace": "https://www.msn.com/es-co/noticias/nacional/medell%C3%ADn-amplia-horarios-de-bares-y-discotecas-en-11-zonas-estas-son-las-nuevas-condiciones/ar-AA2iWayS",
-      "fecha": "2026-12-05T10:46:55.000Z",
-      "fuente": "El Espectador on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.TwsalrKyXGTMgbsX7FOHdg&pid=News"
+      "enlace": "https://www.elespectador.com/colombia/medellin/medellin-amplia-horarios-de-bares-y-discotecas-en-11-zonas-estas-son-las-nuevas-condiciones/",
+      "fecha": "2026-12-05T10:46:00.000Z",
+      "fuente": "El Espectador",
+      "imagen": "http://www.bing.com/th?id=ONUT.6zxiQyew8p9jnNM-w9ee3g&pid=News"
     },
     {
       "titulo": "Cierre de 22 restaurantes y m&#225;s de 1.100 empleos afectados: crisis golpea al sector gastron&#243;mico del Centro Hist&#243;rico",
@@ -540,27 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaE1uaXRlVUthOXRrVTE4VTRUa0hnNnJHa2p3ZHMxQk83Mk9SWmdvUEx1SlRYeGNfcXhlSXVyTUQ0QXRtSXF3Z0dQQ29EbzZJTkdBWklqX1ZXZEhSZU9IS2FMc0xELVNVNmlNcFhfUGpsZWhJWTV1TmFNSEJTclJlMHpkUEJreWN3Tmpxby1yZ2tfWDlLRkZveFpBRmdXanZrc296R01BNUwzR1Z2V0Vwa3kzVjMwZEtOMnZpaUhhUC1qN1JUa3dyZzVueWk5RVFyVVpsZXFubDJzeC13Q3YxZzF2c3F3QWQxbFNCOA?oc=5",
       "fecha": "2026-11-25T15:20:00.000Z",
       "fuente": "Forbes España",
-      "imagen": ""
-    },
-    {
-      "titulo": "Sóller acoge el primero de los talleres de cocina con pescado local programados para el curso 2026-2027",
-      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQzRRU2JoejZkUlB5aVc3cmxMVlBBRzVQNzgtYlRDNmpOQ2ZwNGcydEstLWV2bURuaHlmMThFMW1tZDRmRlRYdGhHdVlpRndUVGVVRm5hSFJRLWNCTGNJZkhHMV9XdldwLWk4a2N4TjlVT0dTQ1NEQmltRldaNV9aQ1NFUGtUWm91R0ltcF9VajFPcE5mSUVqa1FLekU0MzdRMDQwSnM0UkUyVkxkNERlWUZlbEJvSFkxMUU0LVVJeExTVVc1ZTNSSFFXSTNrUm84Q21kcjAyUlFrX0wxYWltbldwa0dLSFJOQ3kyWjI5MFFGa1M0WXV1Yy1tWVNYQVJKQmRkaXpCOGJtdzdxMnc?oc=5",
-      "fecha": "2026-11-25T15:07:45.000Z",
-      "fuente": "www.caib.es",
-      "imagen": ""
-    },
-    {
-      "titulo": "Selma, restaurante de Medellín, sube 40 puestos en los 50 Be",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONl9acW9NdXc2V1Q3VDNsZFlYZnlHTUlVUXk4bkZEcUVlVDdzNE9qcXRELUN3WFBncHFqNTM0cjlwOG9XX3lCdldGUkstenR4TnFJZFNOQ2QwSmRCazN2eFQ0cmNDY3lQNEFqcjJMOXpnYnBIRUZUZFNmRGtwd3p4ZDNSS3lILTRSRjdBeWFDQXRlLVRna0V5OTNHMkk3WTZPQTVoV3lneWhEZFpHTFlUeUdUajZHQQ?oc=5",
-      "fecha": "2026-11-25T13:58:54.000Z",
-      "fuente": "Diario del Cauca",
-      "imagen": ""
-    },
-    {
-      "titulo": "Alpandeire acoge este viernes el proyecto gastronómico y audiovisual \"Cocina con Pink Chadora\"",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUTl3c09uQTg5aHVIVVJZbjhPUkQ3SmJNb3J4V25RUE5QckFzRkhoZkZkTnA1MWNhckFqSFFuNmJwNnp4MVVNZW9SdnBoLWRHUERaRk5tSk9mOE5iQURrU1RoOG96Umw0QkE3SU5rNnZjcWhTOGlLUkdyUHNDUDIzb0c0cnFwcW1nNHFQVVNqWl85SWUzVWxkV25feWVjWmVBT184dTdSX2RNemNjZjd3TEYwZ0ZhUXd2WFNPWUVERTE3aVNMVjd1RWdSZllUN3FYOThxag?oc=5",
-      "fecha": "2026-11-25T13:19:00.000Z",
-      "fuente": "Diario Ronda",
       "imagen": ""
     }
   ]
