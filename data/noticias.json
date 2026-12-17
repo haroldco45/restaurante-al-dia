@@ -1,13 +1,27 @@
 {
-  "actualizado": "2026-12-17T01:29:43.354Z",
+  "actualizado": "2026-12-17T07:40:30.618Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
     {
+      "titulo": "Pamplona acoge el Navarra Innovation Day para conectar ciencia y gastronomía",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHFrT3diSTFQT0FaaDlGeG1zQkprcGhRdUk4NDExNmpkcW05MU9qWVRTR1hQUncwMVJSb1dfdV9melpmd044UWRDVzZlV0xwVW5WY1lSU21lV3FHOHMwdDZFUEJ6a3lDTHpfRXlsSXJYQ05UTTlWWFZCODd3SFB5aUtGTjRYTUUxSFBJeEhndVVOV2N1b2wyZGlkYmp4Nm9CUU16eDRHdF9OS0hlejAxdi1wWGRLcDRGQy0wLVh3?oc=5",
+      "fecha": "2026-12-17T02:29:04.000Z",
+      "fuente": "www.elcomentariodigital.com",
+      "imagen": ""
+    },
+    {
       "titulo": "Salario mínimo 2027: ¿están preparados los restaurantes para el aumento de sus costos?",
       "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM29pUXY4bW9TQ2IzWXd0TFhlNkhlTVdhVHZSbkJMTkpoV2luY0hFRGJSOTB4UWo0b2RpTHBMYkIxSFJqMlJRamVIYk5jdVo3WDc2OVpkaU9PS0JGU2dIbEswbnVEclNGZjgzQi1qcTN6eTljOUhXT2l5RkI5VGJRTm90X2dMRUxIZ1p5dmNoLTF4ZmtsZzcwU1BnWGtNZktyd0FHZExQRy11R0VqOXQxWWRMb3ZrRGNWTjd5QzFFd0hmaFZzeFNCcS1hVU1Edw?oc=5",
-      "fecha": "2026-12-16T21:05:00.000Z",
+      "fecha": "2026-12-16T21:10:00.000Z",
       "fuente": "Revista La Barra",
+      "imagen": ""
+    },
+    {
+      "titulo": "A comer chicharrón en Medellín: seis restaurantes, platos a $25.000 y entrada gratis",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTy1HUjlQbTA2NEZkYjlGM3NGalZLOWQwWHlXdHlEUkhDWVp2Z1FzdnF3eFVZaWI5MnNNd3p4WWZManBUbFdHNi1GN3RkRVBLdTdsb1E3TDlQODF3eEhsMVJnRlAwMm0tY0NhVi1RWWZtbUNPbkliWU9aSmx5OVlOYjRJUVh6WXJXSGluaUtSZERLNHFjdTZCc0tkWGNjanlPUGZ3?oc=5",
+      "fecha": "2026-12-16T20:30:28.000Z",
+      "fuente": "Yahoo",
       "imagen": ""
     },
     {
@@ -75,9 +89,9 @@
     },
     {
       "titulo": "Gremio gastronómico resiste la crisis y se aferra a la temporada turística",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeC1aVk1OQVVuZE1UQmlnaUNUQzk5QUV6QnBKSVREbjVhVnZaT2xVTnNiYXRyaW9TaFd4WWFhQjFURWk1ajE5Z0JVQlNSbTQ3ZHBEd0FfNDhIQ1hXZkpkWkc5TWhNTmdSMzJnYm42Mkw4UTlLdUNicFVIN1gtQUc0WlRYeEhnazVyZ3NTZjVfMGpuZFpuRHctQURsVjJOQl9SeV9ENjhYNi0wUEhyZ2ZhYVlUR3AwN2dZUlE?oc=5",
-      "fecha": "2026-12-15T13:21:25.000Z",
-      "fuente": "RADIO HOY",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNTZxeXQ3ZGZ5TVdUd1Nza0J2bkUtbEhrWVRSMGJaYnM5UGI4SFQxRnZ2ZnY4eUJiLU9uVmxIS0dLVWJhN0xDZW95Uy0wT1M2ZUdkLTEzcjNCelJqNGx2Rmp2MG9aUXRlc3VFLS1NVWtrRkVhSWxKZ3duZGN5ZXVGZ3RwTEFoM3F3X3JqaGoyRFdBQVdWLVJOWlBlSGRlZHNhai03dG9yWFB5Zm8xMEMtWHVGdWpST3ZRaU1PVzNYOVNoTV91czhHSQ?oc=5",
+      "fecha": "2026-12-15T12:38:00.000Z",
+      "fuente": "hoy diario del magdalena",
       "imagen": ""
     },
     {
@@ -131,7 +145,7 @@
     },
     {
       "titulo": "El turismo y la gastronomía buscan superar un año de desafíos en Santa Marta",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnJYTmEzdmZ6OUtaeFNjekhQeS0yRi03b3ZXMnp5Vk9wZGlqcTFxSE1uRV95ZjRlN3BGNTVlaXZuMjdIT1RqTVZIS3otZllIc2llQzFtMHZhOUhmYmNvRVRwcGtDN0J3SnNSd01jNnljdWY5d2hyQWdHaWJRUWJEY0VaRVhNSC1Zdm1STnpyUkw2X1BxUngxRmdEZVZUaGI4NWt1aHNfRy04RzY3RWZDdC1MYWhWUHM1TlVMc29JR3ktTENnNjRB0gHbAUFVX3lxTE03d0ZpQ1M1czRJR3BxMXBhUC1OYzRuamN5em84NW5Ld2RDWFBBbHNUQ0VZWFZGNVEzSmJ3RmN4bHNNT1ZvdlVMM25LU3czbk5scGhQZkt3ZUZ2ZWlRbWx5T2FObmdBZlRNRTZYQXFfRzBUbFBXWi1BRDE0WXNxZkRVblpERV9fZ2ppb04xM3E3RE5sc3VQRVExekFqU19GbGdRdGQwS0V0UG9USnVNWEdDR0ZzWEZJb2Z5T2p1VmNvdERiLS1tYU5mT0NKUWdvTEloTmdMSkZWZWFBZw?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3dGaUNTNXM0SUdwcTFwYVAtTmM0bmpjeXpvODVuS3dkQ1hQQWxzVENFWVhWRjVRM0pid0ZjeGxzTU9Wb3ZVTDNuS1N3M25ObHBoUGZLd2VGdmVpUW1seU9hTm5nQWZUTUU2WEFxX0cwVGxQV1otQUQxNFlzcWZEVW5aREVfX2dqaW9OMTNxN0RObHN1UEVRMXpBalNfRmxnUXRkMEtFdFBvVEp1TVhHQ0dGc1hGSW9meU9qdVZjb3REYi0tbWFOZk9DSlFnb0xJaE5nTEpGVmVhQWfSAdsBQVVfeXFMTTd3RmlDUzVzNElHcHExcGFQLU5jNG5qY3l6bzg1bkt3ZENYUEFsc1RDRVlYVkY1UTNKYndGY3hsc01PVm92VUwzbktTdzNuTmxwaFBmS3dlRnZlaVFtbHlPYU5uZ0FmVE1FNlhBcV9HMFRsUFdaLUFEMTRZc3FmRFVuWkRFX19namlvTjEzcTdETmxzdVBFUTF6QWpTX0ZsZ1F0ZDBLRXRQb1RKdU1YR0NHRnNYRklvZnlPanVWY290RGItLW1hTmZPQ0pRZ29MSWhOZ0xKRlZlYUFn?oc=5",
       "fecha": "2026-12-11T21:02:27.000Z",
       "fuente": "El Espectador",
       "imagen": ""
@@ -369,10 +383,10 @@
     },
     {
       "titulo": "Medell&#237;n amplia horarios de bares y discotecas en 11 zonas: estas son las nuevas condiciones",
-      "enlace": "https://www.elespectador.com/colombia/medellin/medellin-amplia-horarios-de-bares-y-discotecas-en-11-zonas-estas-son-las-nuevas-condiciones/",
-      "fecha": "2026-12-05T10:46:00.000Z",
-      "fuente": "El Espectador",
-      "imagen": "http://www.bing.com/th?id=ONUT.6zxiQyew8p9jnNM-w9ee3g&pid=News"
+      "enlace": "https://www.msn.com/es-co/noticias/nacional/medell%C3%ADn-amplia-horarios-de-bares-y-discotecas-en-11-zonas-estas-son-las-nuevas-condiciones/ar-AA2iWayS",
+      "fecha": "2026-12-05T10:46:55.000Z",
+      "fuente": "El Espectador on MSN",
+      "imagen": "http://www.bing.com/th?id=ONUT.TwsalrKyXGTMgbsX7FOHdg&pid=News"
     },
     {
       "titulo": "Cierre de 22 restaurantes y m&#225;s de 1.100 empleos afectados: crisis golpea al sector gastron&#243;mico del Centro Hist&#243;rico",
@@ -547,20 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmk0ZUhPZHJFamNYclhHdVlIbkdHRkxlSk1WMXd0QUtBZWZDLUJ3c3lTZ0labmNHU2VZYmRtWTBnM2xjSG92NmNvYmE4aUh4VE45a002YzBFUGstSjlNQ3NOV2lZZGMyVzlQWlM4akYzVmVPcDZBMG1raTBlWGlBSXBwZG1UdGRXQU1tOExuTWY0T3Q4Mk9XcVBPUE1sMmtBR0UxSXlIaFZOdU01Rm9GVDVjVGdNa1U1Vzg4Mm82VFNJY0VXczdR?oc=5",
       "fecha": "2026-11-25T23:41:26.000Z",
       "fuente": "Canal 4 Tenerife",
-      "imagen": ""
-    },
-    {
-      "titulo": "Hoteles y restaurantes más caros y dólar barato: por qué Medellín espera menos gasto turístico esta Navidad pese a los 400.000 visitantes proyectados | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU8tQ1phRV81X05NeEZXNENGdGVlT3Rjb1RNRUNKNTVXa1RWNlVnbWZVUXhXMU1KTUc1enA3bm16TmYxNlItdVAyejRsZjcybFdyOEN0YlJvTHFrUTZxUllFWGMxY2pvam5Wdjd0VUNsVGVKaTBOa0FiNVpmZWVPRnM5UjdRalNTT080bkRibkZvRExlY3FfTTRrNlliU3lyem9CaUREOXpUaXVyMTc40gG0AUFVX3lxTE1hQXFmYllBU3pzMUVDWjhuTW9rdWo5RnZPTHExbGlXX210aUc0VXNEalMtci0yQXZLVUROVFhLRzlONTJCWTRNRFBBUU45MGVFemgwQ0R6NDY0dmRXVTVCanhYdVVCZFNpdk9RcXRBWHZvUGppYk94bUNXWDBRR1N4Ri1HRGVWXzVWUXItbVZYZG5ndTNteWdPNnBaVkpPVGxHaHZPNzJEWmluTEtkazhfZE5Rcw?oc=5",
-      "fecha": "2026-11-25T18:12:35.000Z",
-      "fuente": "El Colombiano",
-      "imagen": ""
-    },
-    {
-      "titulo": "Sóller acoge el primero de los talleres de cocina con pescado local para alumnos de FP de este curso",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaE1uaXRlVUthOXRrVTE4VTRUa0hnNnJHa2p3ZHMxQk83Mk9SWmdvUEx1SlRYeGNfcXhlSXVyTUQ0QXRtSXF3Z0dQQ29EbzZJTkdBWklqX1ZXZEhSZU9IS2FMc0xELVNVNmlNcFhfUGpsZWhJWTV1TmFNSEJTclJlMHpkUEJreWN3Tmpxby1yZ2tfWDlLRkZveFpBRmdXanZrc296R01BNUwzR1Z2V0Vwa3kzVjMwZEtOMnZpaUhhUC1qN1JUa3dyZzVueWk5RVFyVVpsZXFubDJzeC13Q3YxZzF2c3F3QWQxbFNCOA?oc=5",
-      "fecha": "2026-11-25T15:20:00.000Z",
-      "fuente": "Forbes España",
       "imagen": ""
     }
   ]
