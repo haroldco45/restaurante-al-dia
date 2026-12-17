@@ -1,8 +1,22 @@
 {
-  "actualizado": "2026-12-17T19:29:23.867Z",
+  "actualizado": "2026-12-17T22:58:59.793Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Capturan a hombre señalado de millonarios robos a restaurantes y comercios de Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BaUlIR0V3UUZuR2JoUDBwdDJVRkZWS2pTLWVKeEk0UVNQcXZHbEUtNURpSUVNR1JYNW81aGRkWmtVZS1xMklNbEdaSDNwRVFEZEozU3JyU3BYR09xaXpORnZyV1AxbXc5N3poNV9zSXhWNHU3SUE?oc=5",
+      "fecha": "2026-12-17T19:44:05.000Z",
+      "fuente": "MiOriente",
+      "imagen": ""
+    },
+    {
+      "titulo": "Acodres dice que el mínimo ha subido 35% en dos años, y será difícil el sostenimiento de restaurantes",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOak1MYWFSMXhUN1JqUjFsQldMdWk0NWZMenZZclAtYVdtRHRsYmZsOF85LXVtWnR6YmR4cXdqc01CR3JBLU1TZVp4MXNHOTl4LU1FWWFQSS1QRmtVWGdWY0VIWlBIRHJ5SGctQ05TWldEUEhMMF9OeGs3aUpSSWJhVS1YdWtrRmVIUkt2NjFYT0ZDVVNjM1RyeXZsMVhqWEtOaHRDRVZXOVdwREJYLU03Wm9pR0loUzNfUEpTQ3l0ajFMbXhvWFcxeHkzZWZ3Tlk3c0tIbGtubEd3RHNKM0Jtb2ZvRWppZXVpNUE?oc=5",
+      "fecha": "2026-12-17T19:35:00.000Z",
+      "fuente": "hoy diario del magdalena",
+      "imagen": ""
+    },
     {
       "titulo": "EN VIDEO | Así fue como identificaron a alias ‘El Frentón’, señalado de cometer millonarios hurtos a restaurantes de un centro comercial en Medellín",
       "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZzlJNnR2VDJWTzJIQkxNS0NLR1dYUUlOaXBBeHlEWlFmeVNNTWstU25CSUJkZVhaVWkwc3ViOGZpUVlGNkdtVDRqUWRCUDRWYm1ObmMwMmhZa2dCX0tUZHJjWlVtNmJsODFJVjhQU3daYWl1OTFSdklIZF9WUUFjZEUwWmhvdlZnWkZkN05VV2d4Q1VmOUUzRmNmUVg0ekVCeDFndzlpZVh0aWtBU0dGaHc5aEh3Q1BOWTBhc3pDZjQ1ODFKT0NCcjdDaEJEVE9KSXRfYmN4dm1aRE5GUWNNVFhyTTJsWG9NUmcxMlpMaFNsWUlDTWxoSEFmbHF3WloyOEhobFdBMjk4UzVraHlSMVg2X0VSeFHSAaMCQVVfeXFMT1ZNTGwwV3dPV3JLWTdOX01VMkRtUjlUQ3R3M1ljMFVxYjVZcnZkci1MNHRjS0RHYjdfTU41bzZzSjZUREktbmJLdFMtMkR1c2VGYWlHam1QZDBhY21TUjN3UGQzc2x5cHdIbWFkX2NCMl9IWWwzc0c4cjBoMWpsSFkzM3BSY1RXVW5iVTNaSUhVTDNrbXpadEhONTI3ZFZUTHM0X3pKekpTeWVBbHl1cHRQOHU1MHNITTRIUmJCUmhSUWRid1REbGZWNGZOYVVCX0ttYms0VjdWcnNfTTZNWl9waEUtdmJTQ01uSmJIS1Rndk9PaXNGQ1U3RzdKTGVYNEo4VzIwbmI2WEpULXZnbk1nbE5pMG5aOFRaTUVmVTNLOXlR?oc=5",
@@ -46,6 +60,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Acodres dice que el m&#237;nimo ha subido 35% en dos a&#241;os, y ser&#225; dif&#237;cil el sostenimiento de restaurantes",
+      "enlace": "https://hoydiariodelmagdalena.com.co/archivos/1317289/acodres-dice-que-el-minimo-ha-subido-35-en-dos-anos-y-sera-dificil-el-sostenimiento-de-restaurantes/",
+      "fecha": "2026-12-17T11:35:00.000Z",
+      "fuente": "HOY DIARIO DEL MAGDALENA",
+      "imagen": "http://www.bing.com/th?id=ONUT.aC1-F1K4C7CNK57NZ64Fog&pid=News"
+    },
+    {
       "titulo": "Pamplona acoge el Navarra Innovation Day para conectar ciencia y gastronomía",
       "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHFrT3diSTFQT0FaaDlGeG1zQkprcGhRdUk4NDExNmpkcW05MU9qWVRTR1hQUncwMVJSb1dfdV9melpmd044UWRDVzZlV0xwVW5WY1lSU21lV3FHOHMwdDZFUEJ6a3lDTHpfRXlsSXJYQ05UTTlWWFZCODd3SFB5aUtGTjRYTUUxSFBJeEhndVVOV2N1b2wyZGlkYmp4Nm9CUU16eDRHdF9OS0hlejAxdi1wWGRLcDRGQy0wLVh3?oc=5",
       "fecha": "2026-12-17T02:29:04.000Z",
@@ -58,6 +79,13 @@
       "fecha": "2026-12-17T00:33:00.000Z",
       "fuente": "Minuto30",
       "imagen": "http://www.bing.com/th?id=ONUT.78eyUAGy378vPQIJ2w8rHg&pid=News"
+    },
+    {
+      "titulo": "Capturan a “El Frent&#243;n”, se&#241;alado de robar restaurantes y locales comerciales en Medell&#237;n",
+      "enlace": "https://caracol.com.co/2026/12/17/capturan-a-hombre-senalado-de-robar-restaurantes-y-locales-comerciales-en-medellin/",
+      "fecha": "2026-12-16T23:08:00.000Z",
+      "fuente": "Caracol Radio",
+      "imagen": "http://www.bing.com/th?id=ONUT.xzMObBQvRtvre1G3BTYcQg&pid=News"
     },
     {
       "titulo": "Capturan a hombre se&#241;alado de robar restaurantes y locales comerciales en Medell&#237;n",
@@ -151,13 +179,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Ley de rescate: gremio de bares y restaurantes cuestiona exclusi&#243;n de propuesta para cambiar el impoconsumo por IVA diferencial",
-      "enlace": "https://www.msn.com/es-co/dinero/econom%C3%ADa/ley-de-rescate-gremio-de-bares-y-restaurantes-cuestiona-exclusi%C3%B3n-de-propuesta-para-cambiar-el-impoconsumo-por-iva-diferencial/ar-AA2jBKQB",
-      "fecha": "2026-12-15T06:30:41.000Z",
-      "fuente": "El Colombiano on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.AMuTfEqmE6o103_hpdsFXw&pid=News"
-    },
-    {
       "titulo": "Asobares pidi&#243; revisar el impuesto al consumo de bares y restaurantes",
       "enlace": "https://www.msn.com/es-co/noticias/otras/asobares-pidi%C3%B3-revisar-el-impuesto-al-consumo-de-bares-y-restaurantes/ar-AA2jANQm",
       "fecha": "2026-12-15T04:34:54.000Z",
@@ -170,6 +191,13 @@
       "fecha": "2026-12-14T17:48:37.000Z",
       "fuente": "Andalucía Información",
       "imagen": ""
+    },
+    {
+      "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusi&#243;n de propuesta para cambiar el Impoconsumo por IVA diferencial",
+      "enlace": "https://www.elcolombiano.com/negocios/ley-de-rescate-asobares-gobierno-impoconsumo-8-por-ciento-restaurantes-HM44840227",
+      "fecha": "2026-12-14T16:00:00.000Z",
+      "fuente": "El Colombiano",
+      "imagen": "http://www.bing.com/th?id=ONUT.tZ9uHkk9QXDw_fAZ7vTm3Q&pid=News"
     },
     {
       "titulo": "El Mercado Central acoge la primera Jornada de Gastronomía Navideña con jóvenes de Asalsido",
@@ -201,7 +229,7 @@
     },
     {
       "titulo": "El turismo y la gastronomía buscan superar un año de desafíos en Santa Marta",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3dGaUNTNXM0SUdwcTFwYVAtTmM0bmpjeXpvODVuS3dkQ1hQQWxzVENFWVhWRjVRM0pid0ZjeGxzTU9Wb3ZVTDNuS1N3M25ObHBoUGZLd2VGdmVpUW1seU9hTm5nQWZUTUU2WEFxX0cwVGxQV1otQUQxNFlzcWZEVW5aREVfX2dqaW9OMTNxN0RObHN1UEVRMXpBalNfRmxnUXRkMEtFdFBvVEp1TVhHQ0dGc1hGSW9meU9qdVZjb3REYi0tbWFOZk9DSlFnb0xJaE5nTEpGVmVhQWfSAdsBQVVfeXFMTTd3RmlDUzVzNElHcHExcGFQLU5jNG5qY3l6bzg1bkt3ZENYUEFsc1RDRVlYVkY1UTNKYndGY3hsc01PVm92VUwzbktTdzNuTmxwaFBmS3dlRnZlaVFtbHlPYU5uZ0FmVE1FNlhBcV9HMFRsUFdaLUFEMTRZc3FmRFVuWkRFX19namlvTjEzcTdETmxzdVBFUTF6QWpTX0ZsZ1F0ZDBLRXRQb1RKdU1YR0NHRnNYRklvZnlPanVWY290RGItLW1hTmZPQ0pRZ29MSWhOZ0xKRlZlYUFn?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnJYTmEzdmZ6OUtaeFNjekhQeS0yRi03b3ZXMnp5Vk9wZGlqcTFxSE1uRV95ZjRlN3BGNTVlaXZuMjdIT1RqTVZIS3otZllIc2llQzFtMHZhOUhmYmNvRVRwcGtDN0J3SnNSd01jNnljdWY5d2hyQWdHaWJRUWJEY0VaRVhNSC1Zdm1STnpyUkw2X1BxUngxRmdEZVZUaGI4NWt1aHNfRy04RzY3RWZDdC1MYWhWUHM1TlVMc29JR3ktTENnNjRB0gHbAUFVX3lxTE03d0ZpQ1M1czRJR3BxMXBhUC1OYzRuamN5em84NW5Ld2RDWFBBbHNUQ0VZWFZGNVEzSmJ3RmN4bHNNT1ZvdlVMM25LU3czbk5scGhQZkt3ZUZ2ZWlRbWx5T2FObmdBZlRNRTZYQXFfRzBUbFBXWi1BRDE0WXNxZkRVblpERV9fZ2ppb04xM3E3RE5sc3VQRVExekFqU19GbGdRdGQwS0V0UG9USnVNWEdDR0ZzWEZJb2Z5T2p1VmNvdERiLS1tYU5mT0NKUWdvTEloTmdMSkZWZWFBZw?oc=5",
       "fecha": "2026-12-11T21:02:27.000Z",
       "fuente": "El Espectador",
       "imagen": ""
@@ -403,13 +431,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Crisis en la gastronomía provoca cierre de 22 restaurantes en Santa Marta",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnNzLWtuTW5vOU9hSjRaQWJZTFJ3dkVqejlwWWRMWG5QSWRfX3pjYll0Nndmdnk5dDBIVmtCelMtYjNjR09iekNGVW5YeUlVaTZPQlJpdVFZaHk0ZzF5NmhFNzlCOXRPS1JrZFJ3ZFg5cl9XNHBaUFN4VG5oZXBnLXhMRXJJRXZ2N19HdXoxbTc0YXVlT0FQQXVEb1lkQVU0S3B2TDZpbi1DalZTa0hHM21tUjhwTVhP?oc=5",
-      "fecha": "2026-12-05T19:09:11.000Z",
-      "fuente": "RADIO HOY",
-      "imagen": ""
-    },
-    {
       "titulo": "\"Cierre de 22 restaurantes y más de mil empleos perdidos\": falta de turistas y apagones golpean a Santa Marta",
       "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeUhjdVZRZ2dBRV9OeHBrMXIxT3dVemZCMVVLYTV4anp6TTZ5U002Qk1XZm5lV0xxdWdUMVJZZEhKa3pscjFienNPUHd4TzMzNVdKMkNZczUxSmpPbWdrUGdpdm9ORzd2bWFHSjZmTUZHTGVFSkpoby1wRWtXT3hqU0dvRkpPWTVPRE83WTJCTzFUNmRIMTMzbUUzbThuSEJCcVdQdzFRbkFFaEMzY2tFTWJnekZuc0FoSFRLNm1UZ3pDUkJDUnd6N2xpZktxQW5LU0ZPWWJKTQ?oc=5",
       "fecha": "2026-12-05T13:07:22.000Z",
@@ -443,6 +464,13 @@
       "fecha": "2026-12-05T10:46:55.000Z",
       "fuente": "El Espectador on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.TwsalrKyXGTMgbsX7FOHdg&pid=News"
+    },
+    {
+      "titulo": "Crisis en la gastronomía provoca cierre de 22 restaurantes en Santa Marta",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHBhTFB6MmZ1Y2c5VlRZcmVSa1hmMmRmckFWZmk0RkFSR3k1ZEU2MENkOWV4eUF4ZU1rQmI0VGlydExpc2xNYXhvMmxDcUpKd2FRb0xpUlRWSjk0ZGhnU1ZsZEJ5Uy1NZDF2X1BoZTlJVFp1MzJjQWZSZmE2eGNIY1IzVi1ra0VManN1bTloS2VkX1dfT19CTzNwVFlPelZpcEhXdUljOHh6RW1sd3pWVlRLZWw1cnlsRVgwT0RzLUIyYlAyMDFj?oc=5",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "fuente": "hoy diario del magdalena",
+      "imagen": ""
     },
     {
       "titulo": "Cierre de 22 restaurantes y m&#225;s de 1.100 empleos afectados: crisis golpea al sector gastron&#243;mico del Centro Hist&#243;rico",
@@ -533,34 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTkZYbDZDUTMzQzY3ajV5aXNPVUEwdWRkcGwwMGJKUU5tYndiRnMxbjZmcVlMdGZ3ZE1CME4zNWZhcTVoSDlxeTJ6TW5EMEd6VlMySVFGcUdHaTJDNWlKY3Y4dnhvejNQZjdZeXd6cEpvMVdvTm9zelF4MUNNdlBqSlNMbGRqYnJyZHBNUE5vRnRTZUZmZ0E?oc=5",
       "fecha": "2026-12-02T02:38:11.000Z",
       "fuente": "Espacio Diario",
-      "imagen": ""
-    },
-    {
-      "titulo": "La papa duplica su precio y obliga a restaurantes peruanos a cambiar sus preparaciones para evitar subir sus tarifas",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYWhWOWlXbWtZLTlTbW0xZXJnVVNzMnR2TFAzUGRjbHB4aGpzTHVWX3NJNWtJclVhaUpUeWpmdUxiWE5sNXdGUDRSMXN5aFJ4bVdsWDdFRTVySnU0WG5UaTh1S1pzNWtvN2UxZzBCY0Q5emlHMk1BbXNfMkRseGpOeXNqUTN3MTc2aXpUWVAtbEQzRXVKSnRmNUhTS1Z1NXVPOFBxTFFwcEdKejlIMzkxN1Z5RUtSVWwwZnlCUUJKM09pNWRZTWxlV1RnYjJvZEoyX3U2bEg3ZFE1bW8wWEE0NTZxVlpkLUZyV1NhSVhR0gGIAkFVX3lxTE43Rzd5MXVQWnpKUnJlLTVZUmtwcWowbEViWWN3LUF0V1g0UXlSNGRfbHpXTzJUNTZrdGRycVJOdDZtNUtpRDBwQTZkZ0V2Z0x5WjMwT0lGR2w5TEdiNEtpbG9XLUZRaExhSS1vaGRTNUs0NGtOdmRVaGpGQ1c2eUF4ejFva1VJS2ZwRF9ZQWQ2MjF5ZXlKWnJ6cFQ4aGxtNm5Kd1g2RkU0X1pBdkp6THlhOS15R1l1UEpSOExsZkJUTDRwdUNENi1LbFhMOVFCLWhDNG1fSm5MYmNIOUY3WlprUzV4RDJDSG9oTDROdjdwbVdCQXhkOXBfX2Vhbm00RE5fQWVRWFlQbA?oc=5",
-      "fecha": "2026-12-01T23:50:00.000Z",
-      "fuente": "Infobae",
-      "imagen": ""
-    },
-    {
-      "titulo": "La Gala Michelin llega por primera vez a Huesca y pone el foco en la gastronomía aragonesa",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSEthdHZrZndycUdvMVBQUXVsQzkzUi1NOWx2V0c0MGpsdnlsNW12MXc2WUZ1cGtsQkp5SFNzeF9jdkdCNUVQcGdtbTM3QzZQa1cyRnZVamVkMFhmVWVUYUxoNzZmVU81MkdsQmc3dFZqblBMOVhsOTltRW5BRUZzSVlxTG5EQ0Y2VFZ0Y2d6TWFiX3YtQmwycEtVQkxxdFB4UWd5aW9Oc1lWX0ZQUFM0cVMxVXVySC13amRTX3QxX0doR1pP?oc=5",
-      "fecha": "2026-12-01T18:53:29.000Z",
-      "fuente": "ZARAGOZALA.com",
-      "imagen": ""
-    },
-    {
-      "titulo": "Torrelavega acoge el festival gastronómico y musical Gilda Fest",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWIzbTBUZ0lRWldCbGhGT3BIRVNGZWsyNGVSeUpIR3dDWVVuWUVfZG5DdzJMSnVGaWZ6T0xUMV9DNE1uVW56ak1KeVo2WDhBNmR5d1haN0xzbXhpVkttRkZKNGJWNDVQbTVlbC1Cd2I3bjloSlp3VWNkZHdhRDE4LUlwZ1J3cjJVcktBY2pFLThHVzR4MmdDZVR2azV3WVN6M2lyOW9rSjh2Qnp5c01fdlBGaU1vNW5GS3ozb3piQ0s?oc=5",
-      "fecha": "2026-12-01T14:13:45.000Z",
-      "fuente": "Europa Press",
-      "imagen": ""
-    },
-    {
-      "titulo": "Guadalajara Acoge a Chefs Globales en el Evento de los 50 Mejores",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFdTaFlIbmMxVGhBMVQ3Z2I4WmtaZlpISkFReVQtTGxfbDFQRWJzLXhJZFdrdHRUMndKNWVjVEFoVk05a2ZtU28wQjhvTTFQRzk5QUtIX1ZGUllhb1c2UFY2MF9fOVVnMFlkRWdhZU9raFlOTi1DbzVRTTVaNldxV2UwNHJoVUtRa1g4dnMyaWo1X1NYc1FfNzdmWXRWRjFLNkE?oc=5",
-      "fecha": "2026-12-01T08:01:36.000Z",
-      "fuente": "Dimension Turistica Magazine",
       "imagen": ""
     }
   ]
