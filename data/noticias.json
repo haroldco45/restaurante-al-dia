@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-18T07:52:26.542Z",
+  "actualizado": "2026-12-18T14:34:48.086Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "El Castillo de Alcalá acoge este domingo el III Belén Viviente Flamenco La Roezna con gastronomía y actividades",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVGdmcDVIVmRJNU40UmJ1UDdJZmdzY3NHSHg1WmZ1U1p6bk9pajdqemZyM1FxNDI2Xzl6cklyQzB5M2EzOWlmZmRVMTBGTk5uLXVvMEQwLXl5dmJ0NDgxOEF1bV9fa2tVUkZySVVuSnBTbUZoSEF0OGJTR3RoRi1QWjVLWFhMZ1c4LWZoQy1IY0lzZFNTTVp6eHZMRjFlZmg4R1VxZzlmS3h1SHRyZk9HRzBpcWo2Y0U3bWYxa1dreGhkOUVOVUVfbEUyQllGdmhvTU1mdnMtTGtpMTd6UzdMQVFQbjNoNzV6cG52TDBRZw?oc=5",
+      "fecha": "2026-12-18T13:06:22.000Z",
+      "fuente": "La Voz de Alcalá",
+      "imagen": ""
+    },
     {
       "titulo": "Capturan a hombre señalado de millonarios robos a restaurantes y comercios de Medellín",
       "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BaUlIR0V3UUZuR2JoUDBwdDJVRkZWS2pTLWVKeEk0UVNQcXZHbEUtNURpSUVNR1JYNW81aGRkWmtVZS1xMklNbEdaSDNwRVFEZEozU3JyU3BYR09xaXpORnZyV1AxbXc5N3poNV9zSXhWNHU3SUE?oc=5",
@@ -193,6 +200,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Ley de rescate: gremio de bares y restaurantes cuestiona exclusi&#243;n de propuesta para cambiar el impoconsumo por IVA diferencial",
+      "enlace": "https://www.msn.com/es-co/dinero/econom%C3%ADa/ley-de-rescate-gremio-de-bares-y-restaurantes-cuestiona-exclusi%C3%B3n-de-propuesta-para-cambiar-el-impoconsumo-por-iva-diferencial/ar-AA2jBKQB",
+      "fecha": "2026-12-15T06:30:41.000Z",
+      "fuente": "El Colombiano on MSN",
+      "imagen": "http://www.bing.com/th?id=ONUT.AMuTfEqmE6o103_hpdsFXw&pid=News"
+    },
+    {
       "titulo": "Asobares pidi&#243; revisar el impuesto al consumo de bares y restaurantes",
       "enlace": "https://www.msn.com/es-co/noticias/otras/asobares-pidi%C3%B3-revisar-el-impuesto-al-consumo-de-bares-y-restaurantes/ar-AA2jANQm",
       "fecha": "2026-12-15T04:34:54.000Z",
@@ -205,13 +219,6 @@
       "fecha": "2026-12-14T17:48:37.000Z",
       "fuente": "Andalucía Información",
       "imagen": ""
-    },
-    {
-      "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusi&#243;n de propuesta para cambiar el Impoconsumo por IVA diferencial",
-      "enlace": "https://www.elcolombiano.com/negocios/ley-de-rescate-asobares-gobierno-impoconsumo-8-por-ciento-restaurantes-HM44840227",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "fuente": "El Colombiano",
-      "imagen": "http://www.bing.com/th?id=ONUT.tZ9uHkk9QXDw_fAZ7vTm3Q&pid=News"
     },
     {
       "titulo": "El Mercado Central acoge la primera Jornada de Gastronomía Navideña con jóvenes de Asalsido",
@@ -257,7 +264,7 @@
     },
     {
       "titulo": "El turismo y la gastronom&#237;a buscan superar un a&#241;o de desaf&#237;os en Santa Marta",
-      "enlace": "https://www.msn.com/es-co/dinero/other/el-turismo-y-la-gastronom%C3%ADa-buscan-superar-un-a%C3%B1o-de-desaf%C3%ADos-en-santa-marta/ar-AA2jnoTp",
+      "enlace": "https://www.msn.com/es-co/viajes/bares-y-restaurantes/el-turismo-y-la-gastronom%C3%ADa-buscan-superar-un-a%C3%B1o-de-desaf%C3%ADos-en-santa-marta/ar-AA2jnoTp",
       "fecha": "2026-12-11T13:03:00.000Z",
       "fuente": "El Espectador on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.hgJouR7yBKfbuD3RzWyj3w&pid=News"
@@ -291,6 +298,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados y 1.100 empleos perdidos; alcalde gestiona alivios ante la Nación",
+      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeWRHNmdiTXlqMmdDQ2Frd1NFWU1tWm85YXdaT25VWUNtQndkTmx0TnhNUHNvaWxzMDJuNTgtR19JYjV2RHJWZVY4RHFBTkotbjNvSXJmNWxubDNFVldEdzFkcGJaa1JFMHpPY1NOT3owaHYway01czF6ZjRrT09iU3ZRWjR2R3Iyd0pvWksyc0NnYklJZWtYLTVnUTVDa2pQZEVDVGhUZVcxNmZ5WXVLdWI4c1ItbWplbjZEd0FMWW9NUWxGc3AzSENqa1dHS1NQNFdVSlY4bGlNMUNCOGFjVHZpRnk0elplaXA2MnR3aTFIMkNLcml1dU1sMGRTT1pBQUVmSXBFYWlQcmZlQ24tSlVlM29aWFnSAZwCQVVfeXFMUFBvX1NFQjBTUXhEa2EwbHd4WHJxVUZGUE9ubUt0SVlZNkVab0JPLUJlaUNhWnVrcnYxOTA2d09VcWtacGt2bmlLZ2l0YllWbEZ2b1pSQWktR1Blc2U5TjR4X3F4V3h1XzR2WFU5STlnUTlWenhXQmhZZ2J5eTdlUDZDUHNOZ012R2RwTFZyajBucUpsTlJzR0dfYnBBZ2V4WEdoTVkyRjFCRklWTjYwY2EteEpWbEMyb2FnUW9TYUwtZlBsRnZBc3didE1Ga2FUc1U5YVF4NkxsX3ROWUI4blJITW5KX0dJdlFLcG8wcUl5WHlmR0FEdnhaaDQ5WUMyMW02aTdfNzRZMGhIa2p5NnB3UnYtX3BoUWNnSEo?oc=5",
+      "fecha": "2026-12-10T22:32:20.000Z",
+      "fuente": "El Tiempo",
+      "imagen": "http://www.bing.com/th?id=ONUT.hCHeiTXNUw-pV0ISEvLopg&pid=News"
+    },
+    {
       "titulo": "¿Cuánto cuesta sostener un restaurante en Colombia? Los retos tributarios y económicos del sector",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcldYNVdORS1HLV9qZG1FWW1DQ3lUa29oVDdmM2dNVlRiWUFqX1RvZ3NWTWRDY0VNOVFiUmN6blhfQzJVenhWcHZzbVM0U3FIaU13QlhQNEl0RWhQVWFhLTk5bU45VnBtTEFzNUt5MTN2UWdjRGc0MDZvUXlBM3VRT181UHdKd1liWk9Hd3VfelNsQVZoS3RKRy00TEp2SXlGMTFBd0lLTFhUX2tLTnBmTGFvVm5VTkZvZ1djbUl6dFgzNGRaUWxEaW1ETF91TzBXZzhqV0hwZ1ZNcDg?oc=5",
       "fecha": "2026-12-10T20:10:06.000Z",
@@ -303,13 +317,6 @@
       "fecha": "2026-12-10T18:57:00.000Z",
       "fuente": "Meganoticias",
       "imagen": ""
-    },
-    {
-      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados y 1.100 empleos perdidos; alcalde gestiona alivios ante la Naci&#243;n",
-      "enlace": "https://www.msn.com/es-co/noticias/other/santa-marta-llega-a-la-temporada-alta-con-22-restaurantes-cerrados-y-1-100-empleos-perdidos-alcalde-gestiona-alivios-ante-la-naci%C3%B3n/ar-AA2jjevu",
-      "fecha": "2026-12-10T14:32:20.000Z",
-      "fuente": "El Tiempo on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.hCHeiTXNUw-pV0ISEvLopg&pid=News"
     },
     {
       "titulo": "Pinedo responde por el cierre de 22 restaurantes y anuncia alivios para el sector gastron&#243;mico",
@@ -473,17 +480,17 @@
       "imagen": "http://www.bing.com/th?id=ONUT.TwsalrKyXGTMgbsX7FOHdg&pid=News"
     },
     {
-      "titulo": "Crisis gastronómica en Santa Marta: 22 restaurantes han cerrado y más de 1.100 empleos se han perdido en 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDdYTXhjU3YzcTZLR3FvbkFnbEVsWHh3WHA2YTFUWG1vNGN4U2pQSjl5NXR3ckQ3elZBNVdJV0FGQ1ZXaGZWV051UXBzZ1A0UHNkYmJuZl9NeldMWF9NZFBsQkd1enhCRFFzNTNidGxUYnlOQUR6dmVnSkZGY2tITndqUmFzSGZGOEJ5QmNhMWNTVEZpT2FwTFlUVl9JX0ZBSGNMNVNxc0U0c055U2ZRUnU5bUNIZThJWkZBamNkSDJPdW5GakxvaTExMEF3UlVZYnNNNkJxZVV1MnF1bHVzMm1COA?oc=5",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "fuente": "Diario La Libertad",
-      "imagen": ""
-    },
-    {
       "titulo": "Crisis en la gastronomía provoca cierre de 22 restaurantes en Santa Marta",
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHBhTFB6MmZ1Y2c5VlRZcmVSa1hmMmRmckFWZmk0RkFSR3k1ZEU2MENkOWV4eUF4ZU1rQmI0VGlydExpc2xNYXhvMmxDcUpKd2FRb0xpUlRWSjk0ZGhnU1ZsZEJ5Uy1NZDF2X1BoZTlJVFp1MzJjQWZSZmE2eGNIY1IzVi1ra0VManN1bTloS2VkX1dfT19CTzNwVFlPelZpcEhXdUljOHh6RW1sd3pWVlRLZWw1cnlsRVgwT0RzLUIyYlAyMDFj?oc=5",
       "fecha": "2026-12-05T08:00:00.000Z",
       "fuente": "hoy diario del magdalena",
+      "imagen": ""
+    },
+    {
+      "titulo": "Crisis gastronómica en Santa Marta: 22 restaurantes han cerrado y más de 1.100 empleos se han perdido en 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDdYTXhjU3YzcTZLR3FvbkFnbEVsWHh3WHA2YTFUWG1vNGN4U2pQSjl5NXR3ckQ3elZBNVdJV0FGQ1ZXaGZWV051UXBzZ1A0UHNkYmJuZl9NeldMWF9NZFBsQkd1enhCRFFzNTNidGxUYnlOQUR6dmVnSkZGY2tITndqUmFzSGZGOEJ5QmNhMWNTVEZpT2FwTFlUVl9JX0ZBSGNMNVNxc0U0c055U2ZRUnU5bUNIZThJWkZBamNkSDJPdW5GakxvaTExMEF3UlVZYnNNNkJxZVV1MnF1bHVzMm1COA?oc=5",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "fuente": "Diario La Libertad",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMU1VX1M0elZQaTllZ2xOcFlBaGxHZzdjaHFqTlgxSEhpZGgwa3I1OC05MGdrbWEwVHpEOVBPQnZ4Vm5KaFNtYkJsTnpEcmtsd3VOb2h2dmFkZEZkYUVjOXRKZmI2MjBNNUhUYkdkNVVvNVZGUXdyOC1hYUFkSzRmeEVpSVNSYktMNTVhZEEtd09waVNiWEJWMFRMaFZTZVlXNkYzLURHOU5SbVBVdngzVkhDRlNfaUxPOFpDZkFzR0szeDlPOVAzX2F1SHVxVm5vN3JkZlg0LTA4UG1yLWJSNDNWQllMNVZZMGkwNEdYYUU0WU5QdFHSAZACQVVfeXFMTksxOU96M1pTdDRPNmlFT0lsNHdNYWVzLXdLT3NDYkU1Q3pTbGN6RzBUMnBXMzJTVHA3UW1CWWNwZ3RkVzd2alByeGk1ZlJlek04WktLOVJta2V3RlZiOXR0a3FoWnlLQTlJUDk1Q1BrWjlJTGltbXFZbERYSms1bnItd25Fc0hpT29OZ1B1Y29oV1RMQUtxT0hRcFZRcEhJcl9EZHoyYjVPclRwc19kWjRsU1g3RzYzeVE1MEp4Vko3TXAtcXFCTktQS1pleE0xcV9HZU1nclBDYUU1T1ZrQ3p2Z1NwYU5SemFpTzhsZHZNUVVtaU1IOUZjUTVLWnVheEFkeHduMFFEVmRidnRQUVA?oc=5",
       "fecha": "2026-12-02T21:15:00.000Z",
       "fuente": "Infobae",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Casino de Agricultura acoge la Primera Gala de la Anguila que unirá tradición, sostenibilidad y alta gastronomía",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS2FsUVhiV3V3MnlnVXpsc29ZSThxdlVLWW9NTkExQTdlNjdVTHEwcjZFRXg3VzRkZ2lnNXFONkJDWnZ6Tlk4SVlmRUVtNE0zVUp2UVRuZ2VwaGxvSmVCeTEtWVZxLXZtSkc0aUlsUGIwTFRGcWx0MjlyVXdoY3Jabk9xN0pjUkRQeTdmTVVqazJIdXJvUk9KQ0VrTDBHNmVtcG1XUTlvQXA1T2JHZmVBc2xsRk9nWDljT2ZQOFU4ZUVYLUpySFE2b0JwZ0Z6MmxQWmdRejZZQzNaOTZ4VmFITldCRmFrMWdVU1psX0UwN3JoNU0?oc=5",
-      "fecha": "2026-12-02T14:05:52.000Z",
-      "fuente": "Valencia Plaza",
       "imagen": ""
     }
   ]
