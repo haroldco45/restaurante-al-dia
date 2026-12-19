@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-19T20:46:35.464Z",
+  "actualizado": "2026-12-19T23:40:33.613Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Medellín extiende la rumba: bares podrán cerrar hasta las 5am",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEFYek9sdmRIQWlqUTN3WmlJbkU5U2pCcXJmVlppTTRUV0MwcUt2U1FYZmd5MWNMRUp2cmlBRXdkVHU3VEJ4MDJ1UmhrbTZTR1dSbm83ZjNaUHByU2JRdzJRRDdNRzZJYURFRkVYdlZYMVhwdXEtSU1fSVNpQmo2ZzhzSTc4ZTdTNUJCOFN1a2ZOX2M?oc=5",
+      "fecha": "2026-12-19T21:17:08.000Z",
+      "fuente": "noscogiolanoche.com",
+      "imagen": ""
+    },
     {
       "titulo": "Bares y discotecas de Medellín podrán funcionar hasta las 5:00 a. m. en diciembre",
       "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUVVYmVEbUtKS29aZHQwQUFzUmNTQ3hPWk1zYVg1VFM1VGFZZGpSRjlycjVNSlR0U2Z4NUdleTdCVGREU2lSZWlYNE1MczBmVVhURE1GSUFQR25sSnZGU1Eyb25WSl9LRVFlNmpnT1VVQ185MU9qNWZnVkczWHJwUUVjUnpWbDF3Sk5TbkFITmVDRlZvRnZxY0hNWFlxQmRkaWhMMWVuYw?oc=5",
@@ -222,7 +229,7 @@
     },
     {
       "titulo": "Alarma en restaurantes del Valle y Colombia por ponencia de ley de rescate que omite el IVA descontable: 'El coraz&#243;n del problema sigue intacto'",
-      "enlace": "https://www.msn.com/es-co/dinero/econom%C3%ADa/alarma-en-restaurantes-del-valle-y-colombia-por-ponencia-de-ley-de-rescate-que-omite-el-iva-descontable-el-coraz%C3%B3n-del-problema-sigue-intacto/ar-AA2jGKWl",
+      "enlace": "https://www.msn.com/es-co/noticias/otras/alarma-en-restaurantes-del-valle-y-colombia-por-ponencia-de-ley-de-rescate-que-omite-el-iva-descontable-el-coraz%C3%B3n-del-problema-sigue-intacto/ar-AA2jGKWl",
       "fecha": "2026-12-16T06:14:30.000Z",
       "fuente": "El Tiempo on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.JDa4tKNMqewHdFC1cmAWUA&pid=News"
@@ -341,7 +348,7 @@
     },
     {
       "titulo": "El turismo y la gastronom&#237;a buscan superar un a&#241;o de desaf&#237;os en Santa Marta",
-      "enlace": "https://www.msn.com/es-co/viajes/bares-y-restaurantes/el-turismo-y-la-gastronom%C3%ADa-buscan-superar-un-a%C3%B1o-de-desaf%C3%ADos-en-santa-marta/ar-AA2jnoTp",
+      "enlace": "https://www.msn.com/es-co/dinero/other/el-turismo-y-la-gastronom%C3%ADa-buscan-superar-un-a%C3%B1o-de-desaf%C3%ADos-en-santa-marta/ar-AA2jnoTp",
       "fecha": "2026-12-11T13:03:00.000Z",
       "fuente": "El Espectador on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.hgJouR7yBKfbuD3RzWyj3w&pid=News"
@@ -555,13 +562,6 @@
       "fecha": "2026-12-05T10:46:55.000Z",
       "fuente": "El Espectador on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.TwsalrKyXGTMgbsX7FOHdg&pid=News"
-    },
-    {
-      "titulo": "Crisis gastronómica en Santa Marta: 22 restaurantes han cerrado y más de 1.100 empleos se han perdido en 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDdYTXhjU3YzcTZLR3FvbkFnbEVsWHh3WHA2YTFUWG1vNGN4U2pQSjl5NXR3ckQ3elZBNVdJV0FGQ1ZXaGZWV051UXBzZ1A0UHNkYmJuZl9NeldMWF9NZFBsQkd1enhCRFFzNTNidGxUYnlOQUR6dmVnSkZGY2tITndqUmFzSGZGOEJ5QmNhMWNTVEZpT2FwTFlUVl9JX0ZBSGNMNVNxc0U0c055U2ZRUnU5bUNIZThJWkZBamNkSDJPdW5GakxvaTExMEF3UlVZYnNNNkJxZVV1MnF1bHVzMm1COA?oc=5",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "fuente": "Diario La Libertad",
-      "imagen": ""
     }
   ]
 }
