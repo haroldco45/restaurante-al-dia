@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:30:50.003Z",
+  "actualizado": "2026-12-20T22:59:16.974Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -88,18 +88,18 @@
       "imagen": "http://www.bing.com/th?id=ONUT.c1Oa4nCACnWQmbZCDS8TtQ&pid=News"
     },
     {
+      "titulo": "Medell&#237;n ampl&#237;a el horario de bares y discotecas en 12 zonas nocturnas: cierres hasta las 5:00 a. m.",
+      "enlace": "https://www.msn.com/es-co/noticias/otras/medell%C3%ADn-ampl%C3%ADa-el-horario-de-bares-y-discotecas-en-12-zonas-nocturnas-cierres-hasta-las-500-a-m/ar-AA2jVZ33",
+      "fecha": "2026-12-19T06:30:09.000Z",
+      "fuente": "El Colombiano on MSN",
+      "imagen": "http://www.bing.com/th?id=ONUT.TJ3kcI6Ss17mNtuGWrcVyg&pid=News"
+    },
+    {
       "titulo": "Esta noche ya aplica: bares y discotecas de Medell&#237;n podr&#225;n abrir hasta m&#225;s tarde en siete fechas de fin de a&#241;o",
       "enlace": "https://www.minuto30.com/horario-de-bares-en-medellin-navidad/2465302/",
       "fecha": "2026-12-19T01:59:00.000Z",
       "fuente": "Minuto30",
       "imagen": "https://www.minuto30.com/uploads/horario-de-bares-en-medellin-dc8619.webp"
-    },
-    {
-      "titulo": "Medell&#237;n ampl&#237;a el horario de bares y discotecas en 12 zonas nocturnas: cierres hasta las 5:00 a. m.",
-      "enlace": "https://www.elcolombiano.com/medellin/medellin-amplia-el-horario-de-bares-y-discotecas-en-12-zonas-MG45078316",
-      "fecha": "2026-12-19T01:30:00.000Z",
-      "fuente": "El Colombiano",
-      "imagen": "http://www.bing.com/th?id=ONUT.q1ER7YGp4NkolBOO5A9eog&pid=News"
     },
     {
       "titulo": "CAE EN MEDELLÍN ALIAS «EL FRENTÓN»: LO INVESTIGAN POR ROBOS A RESTAURANTES QUE SUPERARÍAN LOS 11 MILLONES DE PESOS",
@@ -271,7 +271,7 @@
     },
     {
       "titulo": "Alarma en restaurantes del Valle y Colombia por ponencia de ley de rescate que omite el IVA descontable: 'El coraz&#243;n del problema sigue intacto'",
-      "enlace": "https://www.msn.com/es-co/noticias/otras/alarma-en-restaurantes-del-valle-y-colombia-por-ponencia-de-ley-de-rescate-que-omite-el-iva-descontable-el-coraz%C3%B3n-del-problema-sigue-intacto/ar-AA2jGKWl",
+      "enlace": "https://www.msn.com/es-co/dinero/econom%C3%ADa/alarma-en-restaurantes-del-valle-y-colombia-por-ponencia-de-ley-de-rescate-que-omite-el-iva-descontable-el-coraz%C3%B3n-del-problema-sigue-intacto/ar-AA2jGKWl",
       "fecha": "2026-12-16T06:14:30.000Z",
       "fuente": "El Tiempo on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.JDa4tKNMqewHdFC1cmAWUA&pid=News"
@@ -389,6 +389,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.hgJouR7yBKfbuD3RzWyj3w&pid=News"
     },
     {
+      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
+      "fecha": "2026-12-11T11:02:06.000Z",
+      "fuente": "Tenemos Noticias",
+      "imagen": ""
+    },
+    {
       "titulo": "Tías inaugura la IV Muestra de Artesanía por Navidad con alrededor de 50 casetas, música, gastronomía y talleres",
       "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWVFpLU9Mczg1TWJKcjlwR0w1a2xscHYxZWNDN1c5cmIteGY5ZE9oSXp6RTNEWmdGT0NMUDRIRXpnVjRteDJFUk1CdjhqX3lRbm51OW41SS0zYVdaOUZ6SDdrVDdIbmNsVGk1dTJjNE01cnA5RVdaV3RDSENnaW50LW5HTlhQNFFMM04xZ3c3Tzd6bDduVFVxa25qa29QYWJwaEw2T1hNTW9EeFNORGxISGVFNWZ6TkxUSllacGtJY3drdk9Edl80eHdTNkxaS3BkTUZOVGlZNA?oc=5",
       "fecha": "2026-12-11T10:16:13.000Z",
@@ -407,13 +414,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnJYTmEzdmZ6OUtaeFNjekhQeS0yRi03b3ZXMnp5Vk9wZGlqcTFxSE1uRV95ZjRlN3BGNTVlaXZuMjdIT1RqTVZIS3otZllIc2llQzFtMHZhOUhmYmNvRVRwcGtDN0J3SnNSd01jNnljdWY5d2hyQWdHaWJRUWJEY0VaRVhNSC1Zdm1STnpyUkw2X1BxUngxRmdEZVZUaGI4NWt1aHNfRy04RzY3RWZDdC1MYWhWUHM1TlVMc29JR3ktTENnNjRB0gHbAUFVX3lxTE03d0ZpQ1M1czRJR3BxMXBhUC1OYzRuamN5em84NW5Ld2RDWFBBbHNUQ0VZWFZGNVEzSmJ3RmN4bHNNT1ZvdlVMM25LU3czbk5scGhQZkt3ZUZ2ZWlRbWx5T2FObmdBZlRNRTZYQXFfRzBUbFBXWi1BRDE0WXNxZkRVblpERV9fZ2ppb04xM3E3RE5sc3VQRVExekFqU19GbGdRdGQwS0V0UG9USnVNWEdDR0ZzWEZJb2Z5T2p1VmNvdERiLS1tYU5mT0NKUWdvTEloTmdMSkZWZWFBZw?oc=5",
       "fecha": "2026-12-11T08:00:00.000Z",
       "fuente": "El Espectador",
-      "imagen": ""
-    },
-    {
-      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "fuente": "Tenemos Noticias",
       "imagen": ""
     },
     {
