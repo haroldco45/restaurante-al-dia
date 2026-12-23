@@ -1,14 +1,28 @@
 {
-  "actualizado": "2026-12-22T20:55:58.683Z",
+  "actualizado": "2026-12-23T00:57:45.494Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Se agrava crisis gastronómica en Santa Marta: ya son 30 restaurantes cerrados en diciembre",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRGtQSVJmR1JFOUxuVWYxakhfTDF5d242OFFMbXZqdkVWOXQxV3lOMDJ4S2RLWklVTDJ2QmRQdHAwd0lvMVM5bVhfWGNBbjRSR0pVQjNyY19VaXY0aC1hY3ZkTlp0dG4xeXdxR0hhR0c4NkNYcXpTS1RTaWZZaDJneXprbFp2SmxTMWx6dG45NEpxM1VxSXI4dXloLTNjMm9ZV1pBTjdXb2pjS0g2bzZ2Yk5NaGlqX054Q0NFQVZEUVAzQdIB1gFBVV95cUxPLUNNZ2xFR0xQNnB0YzdWVGZ5RHBEbDU2S2RJc3l4WGF4WDExdmd6OXktOGd0ZzdOSWRUV2ZCWF93cnFIb2lDZGc0VmE1QUVKbmlybmF4b2NESWsxZGZjUDFvQU5TYmVMcVBlZUVQbGRpdXdOc0lqS1p1UFhJc3JuaVhtNnNCWFVqUHVCOExlcDJFUlR0dnJuMjlkOS13M05YQThndm1VRUUxT1Q5Q0x4bmFTeWg0MDZkT2QwZVBRUXZaZ09pU21IQWdJMjdtYmVSUmZJYXl3?oc=5",
+      "fecha": "2026-12-22T23:37:19.000Z",
+      "fuente": "Caracol Radio",
+      "imagen": ""
+    },
     {
       "titulo": "Pamplona amplía el horario de cierre de bares, cafeterías, restaurantes y discotecas para las madrugadas de Nochebuena y Nochevieja",
       "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMHlCTFBra0diSURKbUEtWVB2Y1B5Umx3Y3VTU01SZ1pGQjVIdjF1NVNXQlNUcEIwcVVDczlkOEtTeEluVFFUbUE0MjVLUkVGN2pwR1ZZTk1JeldJWXQ4RTFwRWJSZGZhS1M5bENiQmF0SFNBTUIzLU1CbGRTWW82YjVkaHdWdkNUUWJzamJGeEwtWGJGLVBfd0FMT0hqOTdoMVNrVkRScDlqQ0IyMTRhQ2pfbndiQnZLUjBHZGFCRGJwM3FvblhwYUxhUDdOWkRMUERxOFRPa096dlJYdUdkMi0tcmNOU2ozdll2TEF1cm1BWUtBMjAzVTN1SFRIVDNqMzVYSGtn?oc=5",
       "fecha": "2026-12-22T11:22:25.000Z",
       "fuente": "navarra información",
       "imagen": ""
+    },
+    {
+      "titulo": "Se agrava crisis gastron&#243;mica en Santa Marta: ya son 30 restaurantes cerrados en diciembre",
+      "enlace": "https://caracol.com.co/2026/12/22/se-agrava-crisis-gastronomica-en-santa-marta-ya-son-30-restaurantes-cerrados-en-diciembre/",
+      "fecha": "2026-12-22T10:37:00.000Z",
+      "fuente": "Caracol Radio",
+      "imagen": "http://www.bing.com/th?id=ONUT.wXf48Up8ywhOKFuWhQdQ4A&pid=News"
     },
     {
       "titulo": "Más rumba en Medellín durante fin de año: ampliaron horarios de bares y discotecas en 12 zonas",
@@ -117,10 +131,10 @@
     },
     {
       "titulo": "Medell&#237;n ampl&#237;a el horario de bares y discotecas en 12 zonas nocturnas: cierres hasta las 5:00 a. m.",
-      "enlace": "https://www.msn.com/es-co/dinero/other/medell%C3%ADn-ampl%C3%ADa-el-horario-de-bares-y-discotecas-en-12-zonas-nocturnas-cierres-hasta-las-5-00-a-m/ar-AA2jVZ33",
-      "fecha": "2026-12-19T06:30:09.000Z",
-      "fuente": "El Colombiano on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.TJ3kcI6Ss17mNtuGWrcVyg&pid=News"
+      "enlace": "https://www.elcolombiano.com/medellin/medellin-amplia-el-horario-de-bares-y-discotecas-en-12-zonas-MG45078316",
+      "fecha": "2026-12-19T01:30:00.000Z",
+      "fuente": "El Colombiano",
+      "imagen": "http://www.bing.com/th?id=ONUT.q1ER7YGp4NkolBOO5A9eog&pid=News"
     },
     {
       "titulo": "CAE EN MEDELLÍN ALIAS «EL FRENTÓN»: LO INVESTIGAN POR ROBOS A RESTAURANTES QUE SUPERARÍAN LOS 11 MILLONES DE PESOS",
@@ -194,7 +208,7 @@
     },
     {
       "titulo": "Cogieron a El Frent&#243;n, se&#241;alado de millonarios robos en restaurantes y locales comerciales de Medell&#237;n",
-      "enlace": "https://www.msn.com/es-co/noticias/otras/cogieron-a-el-frent%C3%B3n-se%C3%B1alado-de-millonarios-robos-en-restaurantes-y-locales-comerciales-de-medell%C3%ADn/ar-AA2jOcco",
+      "enlace": "https://www.msn.com/es-co/noticias/other/cogieron-a-el-frent%C3%B3n-se%C3%B1alado-de-millonarios-robos-en-restaurantes-y-locales-comerciales-de-medell%C3%ADn/ar-AA2jOcco",
       "fecha": "2026-12-17T15:34:50.000Z",
       "fuente": "El Colombiano on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.Y7bqq3Wn0M0JVIgZEDem-g&pid=News"
@@ -515,17 +529,17 @@
       "imagen": "http://www.bing.com/th?id=ONUT.-VyENlFpHMi4GIsRVRowoA&pid=News"
     },
     {
-      "titulo": "Alcaldía de Santa Marta responde por cierre de restaurantes y anuncia gestión para apoyar al sector",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlY2RHNDSk5VR3NQYWN2cXRqZHNiVXVSSjYwT1pMRHFaNnpNOUt3emV2V044RkxFdXRqQmRjeEp1VEg4eHhKb19tcXA5RlBVd0hTQ3QxUGFaUUFLaWNCaER2U0l3aExfaWg0Z2tEWFloRkhHa010YzM3LVk1RWttMlMzVFJvajREd21HN2o1Y19JdF8xbkhobFhRR1lxMERnS0FLM1hncE5pRVk4RXpNVlBySkZUaWJKRGZMU2J2VDR5TjJ4a0NhNURMSWRmQ2fSAeMBQVVfeXFMTnY0RHM4R1I5MkJVbTBVNGtCUTVNNmpjb2xTclZMUmlMaHFiN1Zuc1hqQXk4akNRbS1TZFdfQW1PUXhXSGJxWU5KSVQ1bVRpcE1ESFZjX19KOEZKN2dmeUhsNi1nZ2RjaTVMX0lvUVQ1bFF0amRTZlhIN1dILXVxVDc2ejFkMGM0TGFjQmZ6YUs0dUFlT2xDckRoUjVwUjAwMmtoaUx2M0FzTy1HTkRZT0RVSXRQU1owMVU0dWRkN3FYMmd0X09OSzRzWDR5cW5ZaFJFQ0M0WTJQaElTa1N2MFR1dUE?oc=5",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "fuente": "Caracol Radio",
-      "imagen": ""
-    },
-    {
       "titulo": "Gremio gastronómico advierte crisis y pide alivios tributarios ante el aumento de costos en Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQS14bE9jTl9JalVDc2RTbDAwOTNWbXBMby1uSkhkUjlubHNWcGQ3MGNNbTJRTWYwSE1vZ3lybjhrdDhTRnB6RkxmOGo4OHFLaEtUSC1EV1g3TUx4NjhzcE1EVzlCMlFrNUpVQ1BaT0x0T01Edi1nMFM5SnUtWlBrVUNRdDNxZ3lYRkFkNDN0SFp2ZV9mT3lsU3N3WXBTX25lSmVEVEExSE5lX05zWG11VllKdGJycW5JVTU1eUpzUndmMzZ0aGVzR2prSUFxb3p2aVk5SHdlaUFtSnBfUlHSAeMBQVVfeXFMTXhVOF95dFZEWFZBM045V2JOdDk5bDBJc3AtUjh3RUswX192TUVaR0FhMGRKaTZNLUp3TnBpVUdxRjVzbVh4X3dDSEtpdkplOGxKNjZMUjlja2RUNkVHVVg2ZzEwMnpPeVVGM1Nsd1lBYWwzUWQ5WlAyNmZ1SDI0ZHFXcmJpRmZ0OXNjbmlmUnZNUlZqbzVtV0IwdU81QjFHQXR2X2FYczEzRFZ5MW5nVVljWndveGEyNnZnaG9HX0lNblVQRUo5Y0dHT3Z6YzVET0pZMkcwR3pvTExFanljaDdFbDA?oc=5",
       "fecha": "2026-12-09T08:00:00.000Z",
       "fuente": "El País",
+      "imagen": ""
+    },
+    {
+      "titulo": "Alcaldía de Santa Marta responde por cierre de restaurantes y anuncia gestión para apoyar al sector",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlY2RHNDSk5VR3NQYWN2cXRqZHNiVXVSSjYwT1pMRHFaNnpNOUt3emV2V044RkxFdXRqQmRjeEp1VEg4eHhKb19tcXA5RlBVd0hTQ3QxUGFaUUFLaWNCaER2U0l3aExfaWg0Z2tEWFloRkhHa010YzM3LVk1RWttMlMzVFJvajREd21HN2o1Y19JdF8xbkhobFhRR1lxMERnS0FLM1hncE5pRVk4RXpNVlBySkZUaWJKRGZMU2J2VDR5TjJ4a0NhNURMSWRmQ2fSAeMBQVVfeXFMTnY0RHM4R1I5MkJVbTBVNGtCUTVNNmpjb2xTclZMUmlMaHFiN1Zuc1hqQXk4akNRbS1TZFdfQW1PUXhXSGJxWU5KSVQ1bVRpcE1ESFZjX19KOEZKN2dmeUhsNi1nZ2RjaTVMX0lvUVQ1bFF0amRTZlhIN1dILXVxVDc2ejFkMGM0TGFjQmZ6YUs0dUFlT2xDckRoUjVwUjAwMmtoaUx2M0FzTy1HTkRZT0RVSXRQU1owMVU0dWRkN3FYMmd0X09OSzRzWDR5cW5ZaFJFQ0M0WTJQaElTa1N2MFR1dUE?oc=5",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "fuente": "Caracol Radio",
       "imagen": ""
     },
     {
@@ -547,20 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUdyYlVtc2JsQ3c5NjRFN3VNa3RWQTlseDFuOW9leC1MdXQ0NDdBSS1iQUlEV2dvRWZ5QVBQWjRGSHo0dDk3aFcxYzBlaGhJOWRiY1JWekRWT3laSDlUSkFkQW5HMmpXa0owTkFNX2h2RFdfemdEaU1KZFlfMXF5X1hoQVRvVG8zenBXTzgzb0lYa1paczRoV0dR?oc=5",
       "fecha": "2026-12-07T17:00:00.000Z",
       "fuente": "Revista La Barra",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cierre de 22 restaurantes y más de 1.100 empleos afectados: crisis golpea al sector gastronómico del Centro Histórico",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYjZyQWRRUkxNOE5SdUk1YTh3c2JJRFRZMzVDNnJnLVlfYmMwQjcxM2hIUHFueU1CYVVlSlNGODNtbTNIbjIwREYzbWVxX2FTQXNHeGJfTk1vNzIzY2VFZTE3UnlYLS1aWWxjRGF6clhoVGdxdmdidlFubWtCUHhqR2hpckZEWVdrVFpOYWI3ZHpsZlhpbTFIa3k2SmliUmtZU2pISWhoUTlBaGVEZjBSNlRVcjZPTW5RLTRHdV9Na2I1bW9kcDVVTnp6eHRtbW5zbk8tSkV1VWNIVnZ1UGRlck5uS3E2eGdtdUZEVWFn?oc=5",
-      "fecha": "2026-12-07T13:25:09.000Z",
-      "fuente": "Diario La Libertad",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mar del Plata espera una temporada moderada: cuánto cuesta un almuerzo y qué tarifas manejan los hoteles",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWjVQbi1xNGVaZk5JbGVxejNGd18xbDItaGx0WmRTVGZ2UGlYR21mQVB1UnVRZEN5VWVxU2pkeGxPb1NkMlFQNE4tTlNadGVRNExjT0NCUnJDTWF2VW12Nm04YmRKb0RfWW5ndzdVdGxjVElnOEFuVUVJNDRHdTV0VmtCOE1zay1Xak1uYmkxaDRVWnlhdU9LTU9nM2laRkFiMlZaVnJwQTFJUjhxcjNvSHU5SDQ2enNRS2ZrS3VYMjlmSVZ4WlFSWC1HUEd2dS1MMXVwNUduZnFPbzFwcnNOOURB0gH8AUFVX3lxTE1DOGd3MktYNFVsNkZ0NW1vWExaTE1jSXJFamtmWWhWRko3dlBNZVdUZV91TUtCY1NSeW41NVBDaW0xUzRJR0pUQzV0ODZFdzhXUTFjeGo1T3dOa0hvRWdObEJJa0dLMFFmMF9WWGNCamlneEdkWDlGX2lvR1c5OEZTakx1ZTlneFBtWWdxbF9LT0tqaF9rTW0ybUNTTVZOdzB5b3FQYXUwMzhSYlg5c2lSUWNCRUZ5NHJDRUJEdk9RaVMzTzlVeXhCTDY5WVlsSkdWMjQ4eWl6dkU4VFZvazJSdFNZZFNnWDdRZmlBZEFFYU41ajRnLTZqN3lFaA?oc=5",
-      "fecha": "2026-12-07T12:20:00.000Z",
-      "fuente": "Infobae",
       "imagen": ""
     }
   ]
