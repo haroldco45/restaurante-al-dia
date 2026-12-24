@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T14:37:59.178Z",
+  "actualizado": "2026-12-24T20:25:16.766Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -16,6 +16,13 @@
       "fecha": "2026-12-23T17:14:45.000Z",
       "fuente": "Diario La Libertad",
       "imagen": ""
+    },
+    {
+      "titulo": "Playas vac&#237;as y 30 restaurantes cerrados: as&#237; es la crisis del turismo que golpea en Santa Marta y el Caribe",
+      "enlace": "https://www.las2orillas.co/playas-vacias-y-30-restaurantes-cerrados-asi-es-la-crisis-del-turismo-que-golpea-en-santa-marta-y-el-caribe/",
+      "fecha": "2026-12-23T11:10:00.000Z",
+      "fuente": "Las2orillas",
+      "imagen": "https://www.las2orillas.co/wp-content/uploads/2026/12/sin-turistas.jpg"
     },
     {
       "titulo": "C&#243;mo Paola Beltr&#225;n combin&#243; mercadeo disruptivo e inteligencia artificial para transformar el negocio de las hamburguesas",
@@ -117,10 +124,10 @@
     },
     {
       "titulo": "El sinsabor que dej&#243; la gastronom&#237;a en Medell&#237;n en 2026, &#191;c&#243;mo est&#225; el panorama para 2027?",
-      "enlace": "https://www.msn.com/es-co/noticias/otras/el-sinsabor-que-dej%C3%B3-la-gastronom%C3%ADa-en-medell%C3%ADn-en-2026-c%C3%B3mo-est%C3%A1-el-panorama-para-2027/ar-AA2jZivZ",
+      "enlace": "https://www.msn.com/es-co/dinero/general/el-sinsabor-que-dej%C3%B3-la-gastronom%C3%ADa-en-medell%C3%ADn-en-2026-c%C3%B3mo-est%C3%A1-el-panorama-para-2027/ar-AA2jZivZ",
       "fecha": "2026-12-19T13:32:57.000Z",
       "fuente": "El Colombiano on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.8iT2k4KXlpw2_v5uI-PBaw&pid=News"
+      "imagen": "http://www.bing.com/th?id=ONUT.Asc9TMppfB_spTTDTe-ADw&pid=News"
     },
     {
       "titulo": "Medell&#237;n tendr&#225; rumba hasta las 5 de la ma&#241;ana: estas son las 12 zonas donde ampliar&#225;n los horarios de bares y discotecas",
@@ -341,7 +348,7 @@
     },
     {
       "titulo": "Alarma en restaurantes del Valle y Colombia por ponencia de ley de rescate que omite el IVA descontable: 'El coraz&#243;n del problema sigue intacto'",
-      "enlace": "https://www.msn.com/es-co/noticias/otras/alarma-en-restaurantes-del-valle-y-colombia-por-ponencia-de-ley-de-rescate-que-omite-el-iva-descontable-el-coraz%C3%B3n-del-problema-sigue-intacto/ar-AA2jGKWl",
+      "enlace": "https://www.msn.com/es-co/dinero/econom%C3%ADa/alarma-en-restaurantes-del-valle-y-colombia-por-ponencia-de-ley-de-rescate-que-omite-el-iva-descontable-el-coraz%C3%B3n-del-problema-sigue-intacto/ar-AA2jGKWl",
       "fecha": "2026-12-16T06:14:30.000Z",
       "fuente": "El Tiempo on MSN",
       "imagen": "http://www.bing.com/th?id=ONUT.JDa4tKNMqewHdFC1cmAWUA&pid=News"
@@ -358,20 +365,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdjVlS0xmWVd4SUpiaElzYk9STEhOSWQyLWlVclFaM0V3NkpCQ2pweE1ITEJkSGFpUjVfcDk5VENjTXAyMVhHMlRacnhpZzBmeUl2cVVwS3ByVVV3c0ZqNVAzbUQ5MGx1ZTFGdXNuaTlSY3dlb09YdlA5UGNESk1wenB5VWZLZ05ycGdpTXdNZmdaQ040NHU4RUdGcUxsTTZEVUVzSmE0Vy1ucGE5UW9YTDlTa3k3Uy04U3hrT2VZeXhmMHhFcXpEREMtdXVSRUI0TGk0UUI1a1pRNmppX1JfZ0d2MUsySnlVQkdv0gH2AUFVX3lxTE16WFhZazJIWUpYQ2o2LUxxZVZYRi1TQldSRXVzZ3JROGVvdkkzb0FfanFyWHR0b0RvMkc2cUY5X3RCZXFyOWpmN203T2pVRVpFOVRpd0EzSjlkUzctaF82MF8zMFZfdmZNTWNWQWlVVmJhUVprU2RjRWgyMGV2TzNGODBEMjlYNWdSWElyZHk5eVRiazB3NnVKY2VxWFdkN0h0WjdnazVYcmMtR05Lbk5TTW55UHF5U1JjdTFRWVUwSklYbm1pQVphcHZSUmNRWnJ2SVRFLWcwMFVLRGlNYVZUMG82c3hIdjdRRkpIdkUyT3E3Zmlldw?oc=5",
       "fecha": "2026-12-15T21:34:05.000Z",
       "fuente": "Libertad Digital",
-      "imagen": ""
-    },
-    {
-      "titulo": "Presto relanza su marca evocando las raíces del restaurante con su logo de 1981",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1dTZVAtRG5GMU5vbDJWVm9PeXZHVnJyNEJFYjJMb0VQVVZhenJfcmpZdS1mT0Y1ZEY4azctODZYYWdlRmhmb3pOWjZJbGRVRGlxWjdBU2JPYjkwTVRTcFZyMnlMVEZyNF80dUQyMlBOalZjc25kWTJySHhwTXRyaG12Mld4WDdGVGcxV2pKZ2N1TUdGWjZkRGp1MS1nNUt4UkJvQThGeVkyOW0xcGhVbmc3Nm1FSHNlWXVsSlJUZ0XSAcABQVVfeXFMT0NsRUk1ZF9NY2owWjdBa2ZvX2lyMTNDcTJrekx3dU9uSUhrem5GQlpXTlViT0NELW1GRjZkcE9nOU05SWtILWtMc2FBZmJVRHFfTkpzQ0Y4UzM0dmRXRWkxV2ZIdnZVS1ptUGpiV1BGTllpUlNxS2NoOXQyd0pOZWJQMEcxNnF5RVZnMGY0dEtWTDliQ1ZrVnhKY3VTazJacGtkOFVaSV9kWE1ZRXpuaVpuU2ZGbDNyYUV5V3l4emhp?oc=5",
-      "fecha": "2026-12-15T18:12:24.000Z",
-      "fuente": "LaRepublica.co",
-      "imagen": ""
-    },
-    {
-      "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusión de propuesta para cambiar el Impoconsumo por IVA diferencial | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR005Y1JnYVV5a250amVsbm02Ml94UHdiZW50UWx0TTljYVVOaC10c0Z5Vnp5N2lhYmxLTXl2WG1TVmR1VDlGMFlzRy1pT3BVTW11d2M5bVBFOV9hdW9udElmUFpQOUtEX0VIUzljTXRySFVHSElzdXNvd3RGM3JQMnNMV2REaUtjMjRmbVBFanhIRmdvU0kyUjFvVmZHWExBTUllWTRGZFMzMEpVcVIyZ0MtdUhXUUhwRkJF0gHAAUFVX3lxTE9oUVQ4SVJpRW01ei1nTTVhd3lJek53UWtza2pkQWRPd1h6OUtYVVVFUTBWQ3o5cjFfSnpNcUd4MndvSDRfcXRvbVNMOWMwTl9TVjVIN25sRVZTeXRRcVQ3WTQzSmZocGw0Q2FDQ2dkYzdRcUNqQ2VGcGFhOFdHTlhuemhlR3NkQ2VnNzVNRjQzTmRBalRRZHdBdGFHQ2RnbXhxajI1SEZQOEVacFRKN2xhYTdydHN5U3F6LWFtQkpGbg?oc=5",
-      "fecha": "2026-12-15T17:51:30.000Z",
-      "fuente": "El Colombiano",
       "imagen": ""
     },
     {
@@ -393,6 +386,20 @@
       "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNTZxeXQ3ZGZ5TVdUd1Nza0J2bkUtbEhrWVRSMGJaYnM5UGI4SFQxRnZ2ZnY4eUJiLU9uVmxIS0dLVWJhN0xDZW95Uy0wT1M2ZUdkLTEzcjNCelJqNGx2Rmp2MG9aUXRlc3VFLS1NVWtrRkVhSWxKZ3duZGN5ZXVGZ3RwTEFoM3F3X3JqaGoyRFdBQVdWLVJOWlBlSGRlZHNhai03dG9yWFB5Zm8xMEMtWHVGdWpST3ZRaU1PVzNYOVNoTV91czhHSQ?oc=5",
       "fecha": "2026-12-15T12:38:00.000Z",
       "fuente": "hoy diario del magdalena",
+      "imagen": ""
+    },
+    {
+      "titulo": "Presto relanza su marca evocando las raíces del restaurante con su logo de 1981",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1dTZVAtRG5GMU5vbDJWVm9PeXZHVnJyNEJFYjJMb0VQVVZhenJfcmpZdS1mT0Y1ZEY4azctODZYYWdlRmhmb3pOWjZJbGRVRGlxWjdBU2JPYjkwTVRTcFZyMnlMVEZyNF80dUQyMlBOalZjc25kWTJySHhwTXRyaG12Mld4WDdGVGcxV2pKZ2N1TUdGWjZkRGp1MS1nNUt4UkJvQThGeVkyOW0xcGhVbmc3Nm1FSHNlWXVsSlJUZ0XSAcABQVVfeXFMT0NsRUk1ZF9NY2owWjdBa2ZvX2lyMTNDcTJrekx3dU9uSUhrem5GQlpXTlViT0NELW1GRjZkcE9nOU05SWtILWtMc2FBZmJVRHFfTkpzQ0Y4UzM0dmRXRWkxV2ZIdnZVS1ptUGpiV1BGTllpUlNxS2NoOXQyd0pOZWJQMEcxNnF5RVZnMGY0dEtWTDliQ1ZrVnhKY3VTazJacGtkOFVaSV9kWE1ZRXpuaVpuU2ZGbDNyYUV5V3l4emhp?oc=5",
+      "fecha": "2026-12-15T08:00:00.000Z",
+      "fuente": "LaRepublica.co",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusión de propuesta para cambiar el Impoconsumo por IVA diferencial | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR005Y1JnYVV5a250amVsbm02Ml94UHdiZW50UWx0TTljYVVOaC10c0Z5Vnp5N2lhYmxLTXl2WG1TVmR1VDlGMFlzRy1pT3BVTW11d2M5bVBFOV9hdW9udElmUFpQOUtEX0VIUzljTXRySFVHSElzdXNvd3RGM3JQMnNMV2REaUtjMjRmbVBFanhIRmdvU0kyUjFvVmZHWExBTUllWTRGZFMzMEpVcVIyZ0MtdUhXUUhwRkJF0gHAAUFVX3lxTE9oUVQ4SVJpRW01ei1nTTVhd3lJek53UWtza2pkQWRPd1h6OUtYVVVFUTBWQ3o5cjFfSnpNcUd4MndvSDRfcXRvbVNMOWMwTl9TVjVIN25sRVZTeXRRcVQ3WTQzSmZocGw0Q2FDQ2dkYzdRcUNqQ2VGcGFhOFdHTlhuemhlR3NkQ2VnNzVNRjQzTmRBalRRZHdBdGFHQ2RnbXhxajI1SEZQOEVacFRKN2xhYTdydHN5U3F6LWFtQkpGbg?oc=5",
+      "fecha": "2026-12-15T08:00:00.000Z",
+      "fuente": "El Colombiano",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlY2RHNDSk5VR3NQYWN2cXRqZHNiVXVSSjYwT1pMRHFaNnpNOUt3emV2V044RkxFdXRqQmRjeEp1VEg4eHhKb19tcXA5RlBVd0hTQ3QxUGFaUUFLaWNCaER2U0l3aExfaWg0Z2tEWFloRkhHa010YzM3LVk1RWttMlMzVFJvajREd21HN2o1Y19JdF8xbkhobFhRR1lxMERnS0FLM1hncE5pRVk4RXpNVlBySkZUaWJKRGZMU2J2VDR5TjJ4a0NhNURMSWRmQ2fSAeMBQVVfeXFMTnY0RHM4R1I5MkJVbTBVNGtCUTVNNmpjb2xTclZMUmlMaHFiN1Zuc1hqQXk4akNRbS1TZFdfQW1PUXhXSGJxWU5KSVQ1bVRpcE1ESFZjX19KOEZKN2dmeUhsNi1nZ2RjaTVMX0lvUVQ1bFF0amRTZlhIN1dILXVxVDc2ejFkMGM0TGFjQmZ6YUs0dUFlT2xDckRoUjVwUjAwMmtoaUx2M0FzTy1HTkRZT0RVSXRQU1owMVU0dWRkN3FYMmd0X09OSzRzWDR5cW5ZaFJFQ0M0WTJQaElTa1N2MFR1dUE?oc=5",
       "fecha": "2026-12-09T08:00:00.000Z",
       "fuente": "Caracol Radio",
-      "imagen": ""
-    },
-    {
-      "titulo": "Gremio gastronómico advierte crisis y pide alivios tributarios ante el aumento de costos en Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQS14bE9jTl9JalVDc2RTbDAwOTNWbXBMby1uSkhkUjlubHNWcGQ3MGNNbTJRTWYwSE1vZ3lybjhrdDhTRnB6RkxmOGo4OHFLaEtUSC1EV1g3TUx4NjhzcE1EVzlCMlFrNUpVQ1BaT0x0T01Edi1nMFM5SnUtWlBrVUNRdDNxZ3lYRkFkNDN0SFp2ZV9mT3lsU3N3WXBTX25lSmVEVEExSE5lX05zWG11VllKdGJycW5JVTU1eUpzUndmMzZ0aGVzR2prSUFxb3p2aVk5SHdlaUFtSnBfUlHSAeMBQVVfeXFMTXhVOF95dFZEWFZBM045V2JOdDk5bDBJc3AtUjh3RUswX192TUVaR0FhMGRKaTZNLUp3TnBpVUdxRjVzbVh4X3dDSEtpdkplOGxKNjZMUjlja2RUNkVHVVg2ZzEwMnpPeVVGM1Nsd1lBYWwzUWQ5WlAyNmZ1SDI0ZHFXcmJpRmZ0OXNjbmlmUnZNUlZqbzVtV0IwdU81QjFHQXR2X2FYczEzRFZ5MW5nVVljWndveGEyNnZnaG9HX0lNblVQRUo5Y0dHT3Z6YzVET0pZMkcwR3pvTExFanljaDdFbDA?oc=5",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "fuente": "El País",
       "imagen": ""
     }
   ]
