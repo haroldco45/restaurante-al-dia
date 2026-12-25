@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T00:29:21.340Z",
+  "actualizado": "2026-12-25T06:48:10.315Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -79,6 +79,13 @@
       "fecha": "2026-12-20T17:31:04.000Z",
       "fuente": "Portafolio.co",
       "imagen": "http://www.bing.com/th?id=ONUT.tIwmV1vS5i2iR8fjpHvzkQ&pid=News"
+    },
+    {
+      "titulo": "Medellín extenderá horarios de bares y discotecas durante Navidad y Año Nuevo: conozca las zonas",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3oxTW1WSHhvdGNSV2IzV0JwMVhONngxZ0lSaUpBQWIzTmFlSU9BMmItTkdnY3ZxN3lXTUYwRFRqWFZuYnhIaGR6YXNUWEdXZzJUN0N1QWRWM3pJaVpNenB5RTF2VVVkMTJuVUhOcVVuRFY1RUZEbk1Kamp1c0hrNDZiV1d3SXF3OGFlcEFhdXBkTDhFVGZNVWdWNHdWUHZDVWp1YWVmckhiR21QWWVLbTU1cFc0M192aVYwR3BNR19zNDY3ejRRaGxRS3picnUyNWRJUmJTTdIB4wFBVV95cUxPZ2J3QmpVNGhIZUpreGVFTV9zVnF1NUZYdFV0NllhWWpLUlFmemVlY0ZTNWFJMTVRM0VGVVRNU19hdnZwVl8xR3NKMVNBRjVJeDgyOE4xUTdjbVdqbVpvdU1Mc2tvSnFOaDZnM2hZZWxaNDhNNEFoNkpnT0lvb0tnXzNJYXlNMGVRM0RoQWhRczZoWXR5a0dDUS1BSWxYZG1DNldaNGRiY0Y2UEg5am9rejFuVXNZSzQxODNHWi1YWDJpcDYzSHB4VUFHanhORGd0Q0J4WlRsN09MTGJhSWNNSGRKYw?oc=5",
+      "fecha": "2026-12-19T21:52:28.000Z",
+      "fuente": "Teleantioquia",
+      "imagen": ""
     },
     {
       "titulo": "Medellín extiende la rumba: bares podrán cerrar hasta las 5am",
@@ -480,17 +487,17 @@
       "imagen": ""
     },
     {
-      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "fuente": "Tenemos Noticias",
-      "imagen": ""
-    },
-    {
       "titulo": "El turismo y la gastronomía buscan superar un año de desafíos en Santa Marta",
       "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnJYTmEzdmZ6OUtaeFNjekhQeS0yRi03b3ZXMnp5Vk9wZGlqcTFxSE1uRV95ZjRlN3BGNTVlaXZuMjdIT1RqTVZIS3otZllIc2llQzFtMHZhOUhmYmNvRVRwcGtDN0J3SnNSd01jNnljdWY5d2hyQWdHaWJRUWJEY0VaRVhNSC1Zdm1STnpyUkw2X1BxUngxRmdEZVZUaGI4NWt1aHNfRy04RzY3RWZDdC1MYWhWUHM1TlVMc29JR3ktTENnNjRB0gHbAUFVX3lxTE03d0ZpQ1M1czRJR3BxMXBhUC1OYzRuamN5em84NW5Ld2RDWFBBbHNUQ0VZWFZGNVEzSmJ3RmN4bHNNT1ZvdlVMM25LU3czbk5scGhQZkt3ZUZ2ZWlRbWx5T2FObmdBZlRNRTZYQXFfRzBUbFBXWi1BRDE0WXNxZkRVblpERV9fZ2ppb04xM3E3RE5sc3VQRVExekFqU19GbGdRdGQwS0V0UG9USnVNWEdDR0ZzWEZJb2Z5T2p1VmNvdERiLS1tYU5mT0NKUWdvTEloTmdMSkZWZWFBZw?oc=5",
       "fecha": "2026-12-11T08:00:00.000Z",
       "fuente": "El Espectador",
+      "imagen": ""
+    },
+    {
+      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "fuente": "Tenemos Noticias",
       "imagen": ""
     },
     {
@@ -555,13 +562,6 @@
       "fecha": "2026-12-09T09:49:00.000Z",
       "fuente": "El Colombiano",
       "imagen": "http://www.bing.com/th?id=ONUT.-VyENlFpHMi4GIsRVRowoA&pid=News"
-    },
-    {
-      "titulo": "Alcaldía de Santa Marta responde por cierre de restaurantes y anuncia gestión para apoyar al sector",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlY2RHNDSk5VR3NQYWN2cXRqZHNiVXVSSjYwT1pMRHFaNnpNOUt3emV2V044RkxFdXRqQmRjeEp1VEg4eHhKb19tcXA5RlBVd0hTQ3QxUGFaUUFLaWNCaER2U0l3aExfaWg0Z2tEWFloRkhHa010YzM3LVk1RWttMlMzVFJvajREd21HN2o1Y19JdF8xbkhobFhRR1lxMERnS0FLM1hncE5pRVk4RXpNVlBySkZUaWJKRGZMU2J2VDR5TjJ4a0NhNURMSWRmQ2fSAeMBQVVfeXFMTnY0RHM4R1I5MkJVbTBVNGtCUTVNNmpjb2xTclZMUmlMaHFiN1Zuc1hqQXk4akNRbS1TZFdfQW1PUXhXSGJxWU5KSVQ1bVRpcE1ESFZjX19KOEZKN2dmeUhsNi1nZ2RjaTVMX0lvUVQ1bFF0amRTZlhIN1dILXVxVDc2ejFkMGM0TGFjQmZ6YUs0dUFlT2xDckRoUjVwUjAwMmtoaUx2M0FzTy1HTkRZT0RVSXRQU1owMVU0dWRkN3FYMmd0X09OSzRzWDR5cW5ZaFJFQ0M0WTJQaElTa1N2MFR1dUE?oc=5",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "fuente": "Caracol Radio",
-      "imagen": ""
     }
   ]
 }
