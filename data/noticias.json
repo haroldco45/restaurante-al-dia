@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T14:27:58.727Z",
+  "actualizado": "2026-12-25T23:49:33.271Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -58,6 +58,13 @@
       "fecha": "2026-12-22T10:37:00.000Z",
       "fuente": "Caracol Radio",
       "imagen": "http://www.bing.com/th?id=ONUT.wXf48Up8ywhOKFuWhQdQ4A&pid=News"
+    },
+    {
+      "titulo": "Karol G abrió dos restaurantes y una discoteca en Colombia: esta es la temática de cada uno y cómo visitarlos",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQckJ3bWtDYXFRNElVS3NncUlsdzk2b09RVGZMZHJoRi00UVlFNVdxR3ZCQUtZQjIyUUZQdTE5TzU0Vm5sX3VYeDduak9EZlQzODZQeXRaYmcwdXY3N2tVVDVrX0FDSXhnTUR6OHBVUk1lNkRyTmczbFhQb2NWQWVKYlBpakxqNnM4LXNXSFJIQUpvSlZ2N08tN1lpS0xJdFVTQk1kUHFLd3ZfOEVxcnUwbVluTzQ0MEJEWm1UZC0xaEhIeG5BdTFCMzZ4bWphaWloZU5kb1RFQXJMeFVuUEJrX2FxSkhVaEF5OVZfTU9zU0VUdXJ3TGc?oc=5",
+      "fecha": "2026-12-22T08:00:00.000Z",
+      "fuente": "El Universo",
+      "imagen": ""
     },
     {
       "titulo": "Más rumba en Medellín durante fin de año: ampliaron horarios de bares y discotecas en 12 zonas",
@@ -138,10 +145,10 @@
     },
     {
       "titulo": "El sinsabor que dej&#243; la gastronom&#237;a en Medell&#237;n en 2026, &#191;c&#243;mo est&#225; el panorama para 2027?",
-      "enlace": "https://www.msn.com/es-co/dinero/general/el-sinsabor-que-dej%C3%B3-la-gastronom%C3%ADa-en-medell%C3%ADn-en-2026-c%C3%B3mo-est%C3%A1-el-panorama-para-2027/ar-AA2jZivZ",
+      "enlace": "https://www.msn.com/es-co/noticias/otras/el-sinsabor-que-dej%C3%B3-la-gastronom%C3%ADa-en-medell%C3%ADn-en-2026-c%C3%B3mo-est%C3%A1-el-panorama-para-2027/ar-AA2jZivZ",
       "fecha": "2026-12-19T13:32:57.000Z",
       "fuente": "El Colombiano on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.Asc9TMppfB_spTTDTe-ADw&pid=News"
+      "imagen": "http://www.bing.com/th?id=ONUT.8iT2k4KXlpw2_v5uI-PBaw&pid=News"
     },
     {
       "titulo": "Medell&#237;n tendr&#225; rumba hasta las 5 de la ma&#241;ana: estas son las 12 zonas donde ampliar&#225;n los horarios de bares y discotecas",
@@ -403,17 +410,17 @@
       "imagen": ""
     },
     {
-      "titulo": "Presto relanza su marca evocando las raíces del restaurante con su logo de 1981",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1dTZVAtRG5GMU5vbDJWVm9PeXZHVnJyNEJFYjJMb0VQVVZhenJfcmpZdS1mT0Y1ZEY4azctODZYYWdlRmhmb3pOWjZJbGRVRGlxWjdBU2JPYjkwTVRTcFZyMnlMVEZyNF80dUQyMlBOalZjc25kWTJySHhwTXRyaG12Mld4WDdGVGcxV2pKZ2N1TUdGWjZkRGp1MS1nNUt4UkJvQThGeVkyOW0xcGhVbmc3Nm1FSHNlWXVsSlJUZ0XSAcABQVVfeXFMT0NsRUk1ZF9NY2owWjdBa2ZvX2lyMTNDcTJrekx3dU9uSUhrem5GQlpXTlViT0NELW1GRjZkcE9nOU05SWtILWtMc2FBZmJVRHFfTkpzQ0Y4UzM0dmRXRWkxV2ZIdnZVS1ptUGpiV1BGTllpUlNxS2NoOXQyd0pOZWJQMEcxNnF5RVZnMGY0dEtWTDliQ1ZrVnhKY3VTazJacGtkOFVaSV9kWE1ZRXpuaVpuU2ZGbDNyYUV5V3l4emhp?oc=5",
-      "fecha": "2026-12-15T08:00:00.000Z",
-      "fuente": "LaRepublica.co",
-      "imagen": ""
-    },
-    {
       "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusión de propuesta para cambiar el Impoconsumo por IVA diferencial | El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR005Y1JnYVV5a250amVsbm02Ml94UHdiZW50UWx0TTljYVVOaC10c0Z5Vnp5N2lhYmxLTXl2WG1TVmR1VDlGMFlzRy1pT3BVTW11d2M5bVBFOV9hdW9udElmUFpQOUtEX0VIUzljTXRySFVHSElzdXNvd3RGM3JQMnNMV2REaUtjMjRmbVBFanhIRmdvU0kyUjFvVmZHWExBTUllWTRGZFMzMEpVcVIyZ0MtdUhXUUhwRkJF0gHAAUFVX3lxTE9oUVQ4SVJpRW01ei1nTTVhd3lJek53UWtza2pkQWRPd1h6OUtYVVVFUTBWQ3o5cjFfSnpNcUd4MndvSDRfcXRvbVNMOWMwTl9TVjVIN25sRVZTeXRRcVQ3WTQzSmZocGw0Q2FDQ2dkYzdRcUNqQ2VGcGFhOFdHTlhuemhlR3NkQ2VnNzVNRjQzTmRBalRRZHdBdGFHQ2RnbXhxajI1SEZQOEVacFRKN2xhYTdydHN5U3F6LWFtQkpGbg?oc=5",
       "fecha": "2026-12-15T08:00:00.000Z",
       "fuente": "El Colombiano",
+      "imagen": ""
+    },
+    {
+      "titulo": "Presto relanza su marca evocando las raíces del restaurante con su logo de 1981",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1dTZVAtRG5GMU5vbDJWVm9PeXZHVnJyNEJFYjJMb0VQVVZhenJfcmpZdS1mT0Y1ZEY4azctODZYYWdlRmhmb3pOWjZJbGRVRGlxWjdBU2JPYjkwTVRTcFZyMnlMVEZyNF80dUQyMlBOalZjc25kWTJySHhwTXRyaG12Mld4WDdGVGcxV2pKZ2N1TUdGWjZkRGp1MS1nNUt4UkJvQThGeVkyOW0xcGhVbmc3Nm1FSHNlWXVsSlJUZ0XSAcABQVVfeXFMT0NsRUk1ZF9NY2owWjdBa2ZvX2lyMTNDcTJrekx3dU9uSUhrem5GQlpXTlViT0NELW1GRjZkcE9nOU05SWtILWtMc2FBZmJVRHFfTkpzQ0Y4UzM0dmRXRWkxV2ZIdnZVS1ptUGpiV1BGTllpUlNxS2NoOXQyd0pOZWJQMEcxNnF5RVZnMGY0dEtWTDliQ1ZrVnhKY3VTazJacGtkOFVaSV9kWE1ZRXpuaVpuU2ZGbDNyYUV5V3l4emhp?oc=5",
+      "fecha": "2026-12-15T08:00:00.000Z",
+      "fuente": "LaRepublica.co",
       "imagen": ""
     },
     {
@@ -487,17 +494,17 @@
       "imagen": ""
     },
     {
-      "titulo": "Puerto del Carmen se llena de artesanía, música y gastronomía por Navidad",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXV5YWZkVnh1bUVCcW5HSXMwWkJLYWo0bFoyTjBzSHVZX0FPYnJ4LWdnOWNFRzZWTDJNTFlrNjRGYUE0c2xIWVBsSnBWY1I4VXVrcmhFQ1dOUlAzYXhabG9uWkNoYVZjY0t6X2h6V1ZqaDRhZUhmcEotZldTZV9Yc3cwQjlYb08wTVZTYUY0bW5pdjQ1SFZkUU5VRnNWazVxVVYyUjNwbFNzelpkX1ZoQ1c2SzgtZw?oc=5",
-      "fecha": "2026-12-11T10:08:06.000Z",
-      "fuente": "Lancelot Digital",
-      "imagen": ""
-    },
-    {
       "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
       "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
       "fecha": "2026-12-11T08:00:00.000Z",
       "fuente": "Tenemos Noticias",
+      "imagen": ""
+    },
+    {
+      "titulo": "Puerto del Carmen se llena de artesanía, música y gastronomía por Navidad",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXV5YWZkVnh1bUVCcW5HSXMwWkJLYWo0bFoyTjBzSHVZX0FPYnJ4LWdnOWNFRzZWTDJNTFlrNjRGYUE0c2xIWVBsSnBWY1I4VXVrcmhFQ1dOUlAzYXhabG9uWkNoYVZjY0t6X2h6V1ZqaDRhZUhmcEotZldTZV9Yc3cwQjlYb08wTVZTYUY0bW5pdjQ1SFZkUU5VRnNWazVxVVYyUjNwbFNzelpkX1ZoQ1c2SzgtZw?oc=5",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "fuente": "Lancelot Digital",
       "imagen": ""
     },
     {
@@ -555,13 +562,6 @@
       "fecha": "2026-12-09T20:29:28.000Z",
       "fuente": "Diario La Libertad",
       "imagen": ""
-    },
-    {
-      "titulo": "Pinedo responde por el cierre de 22 restaurantes y anuncia alivios para el sector gastronómico",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU1lXOWd5T1JndzFXU1FYR280TXU5NEZoRnh0SUFldVNfdFU4aHhsZ0lDYURzSTZ5VTZtMDBzNTRiRHIwblkzRm5NTURsS1BEdGNpckF1SUhmc3dTX21aajFNS0VsSDVEd0UzZlkzQ3AtTV8yZWR1UnFyRFp5S0VseTVUa2lrV2VpOFZOaGlUbGlZWmJTNUIxa2d3QnAwaUFKbF9BenR4ZVBlRi1RV0I5ZXNSeHc1VWF2RXVrblp4OXI5ZlFuWVEzbF9jejEyNlJJMGdwX0hmTUJ0cG1mUVlOaXVzQVB2QQ?oc=5",
-      "fecha": "2026-12-09T17:11:00.000Z",
-      "fuente": "Seguimiento.co",
-      "imagen": "http://www.bing.com/th?id=ONUT.2mCjZrt7UgIeAHnmiyA2bA&pid=News"
     }
   ]
 }
