@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T23:49:33.271Z",
+  "actualizado": "2026-12-26T11:11:07.267Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -30,6 +30,13 @@
       "fecha": "2026-12-23T11:10:00.000Z",
       "fuente": "Las2orillas",
       "imagen": "https://www.las2orillas.co/wp-content/uploads/2026/12/sin-turistas.jpg"
+    },
+    {
+      "titulo": "Se apaga parte de la oferta gastron&#243;mica de Santa Marta: 30 restaurantes desaparecieron del mercado en diciembre",
+      "enlace": "https://diariolalibertad.com/2026/12/23/se-apaga-parte-de-la-oferta-gastronomica-de-santa-marta-30-restaurantes-desaparecieron-del-mercado-en-diciembre/",
+      "fecha": "2026-12-23T09:14:00.000Z",
+      "fuente": "Diario La Libertad",
+      "imagen": "http://www.bing.com/th?id=ONUT.m92hJtwpGGCMouOoyEksEw&pid=News"
     },
     {
       "titulo": "C&#243;mo Paola Beltr&#225;n combin&#243; mercadeo disruptivo e inteligencia artificial para transformar el negocio de las hamburguesas",
@@ -494,17 +501,17 @@
       "imagen": ""
     },
     {
-      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "fuente": "Tenemos Noticias",
-      "imagen": ""
-    },
-    {
       "titulo": "Puerto del Carmen se llena de artesanía, música y gastronomía por Navidad",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXV5YWZkVnh1bUVCcW5HSXMwWkJLYWo0bFoyTjBzSHVZX0FPYnJ4LWdnOWNFRzZWTDJNTFlrNjRGYUE0c2xIWVBsSnBWY1I4VXVrcmhFQ1dOUlAzYXhabG9uWkNoYVZjY0t6X2h6V1ZqaDRhZUhmcEotZldTZV9Yc3cwQjlYb08wTVZTYUY0bW5pdjQ1SFZkUU5VRnNWazVxVVYyUjNwbFNzelpkX1ZoQ1c2SzgtZw?oc=5",
       "fecha": "2026-12-11T08:00:00.000Z",
       "fuente": "Lancelot Digital",
+      "imagen": ""
+    },
+    {
+      "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "fuente": "Tenemos Noticias",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHhKOEEyeEpndjRKbjJBY01nTUZ0QklGb2JSVnZScG16UlJqTVR2NEJTcEJPSDh2YmZoYndMM0paTjJuZGg0WGVoeG85ZFB0eDNNY2xZOV9BZnVNWEM2NEdTZ2VzMTk5a045bElGNGs0dll4ZVM5YkFyRGlEbjlnU1ZSclhXdDVoTGVFVEQ0NnVTUG02MnNKOGhER3ZqWFpGT1lyY2s4T0wyZzItOGlqOVRJN1BWVG1wdFlVTEJ1Zm9ZNllkS25TSmx3N19ONW1QLXhOcw?oc=5",
       "fecha": "2026-12-10T05:00:00.000Z",
       "fuente": "EL INFORMADOR - Santa Marta, Colombia",
-      "imagen": ""
-    },
-    {
-      "titulo": "Santa Marta enfrenta crisis en el sector gastronómico, mientras la Alcaldía defiende sus resultados y anuncia medidas",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU05jSlpacHA3MzZYUHhSbnpYbXRKY1d6azVOb3VnV1k5Sl9RNjRha3BNeGhscHFudnFQYm03MC1PU0hjVmZFNFZNNUlGV0wtdnVMX014MV9KR1dVdldkUUM0OXJaNVR2TG44OS1DUEFQNXpmZ0xuYkViS2lzTVExYkJOXzB5NmRVSmZjcG8tdzNMVmF5alczZ2Zncm1aRjFVLWFfWVcwNU1hQmIzTXRtZGYzYWhMN09aeVlDSEgtcE5aRnVTRURSRWVIOFRSWnU2ZzNlQW83dnhkSEJwd1VCMGNOU3p4aW9rNU9neUNn?oc=5",
-      "fecha": "2026-12-09T20:29:28.000Z",
-      "fuente": "Diario La Libertad",
       "imagen": ""
     }
   ]
