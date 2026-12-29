@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-29T03:50:37.559Z",
+  "actualizado": "2026-12-29T11:54:41.625Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "La subida de precios de bares y restaurantes superará el 5% y batirá la inflación por el alza de costes",
+      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVdyYmhsRkxob0RxVGdzOUhNRjFsVmoyUGVINlRnRmVBX19EQm5DblFKUG9vUVlwRlFMMzNWXy0wMUdMWklzdG9IbVlfajJGWmNEcVJKS2JzVXVwd2gxLTVBTDhENkp3aEtJRHNHTlNxcG10VmptTE92X085bVZLdQ?oc=5",
+      "fecha": "2026-12-29T03:29:46.000Z",
+      "fuente": "Merca2.es",
+      "imagen": ""
+    },
     {
       "titulo": "¡Ojo si pide domicilio! Estafadores usan IA para cambiar números de restaurantes en Ibagué y robarle la plata",
       "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGZickx1VVJLLWhMQnRtVlpJM2dreTdtdk92bl93X3I2V09LWXhYNGlJRFNBSG5pWTZwNVVYRWtCM0ZxUXoySUNGOG9KaThsc3gxT19QVmdkZy1ZX2lYWTRjdkNrWFA0eVd6RVRRWlJIUjJYZlM2WVRoRFAzSzJsSTdlcmR5Z3Jkekd1WHI1ZVFHS04wanBhRkZjcGI3TjVDeVhadnRtbGktNm9tR05BUWdwTnDSAbQBQVVfeXFMT183bmU1bG4tYVVKMHgtRnB6N25Za2Uyb1JYUjlYa0l2Z2s5OHdIaXRIa2tSS09DbzNzbXJwWDRVWUJxX1NnX1Z4dThiLUllY1ZSVWRQa0N6eUt0bHUwRzN3UXhPc3cyZHZSbkgydS1ienppQXp5LVRtSzV0TlA4N1BMZUVKSVM3SzJOLWVZZlRoSmMzT05kQ0NfcEdsSE1XbGR0cTZNb1plcVQ1dWlZc1A1WjBC?oc=5",
@@ -319,17 +326,17 @@
       "imagen": "http://www.bing.com/th?id=ONUT.aC1-F1K4C7CNK57NZ64Fog&pid=News"
     },
     {
-      "titulo": "Capturan a “El Frentón”, señalado de robar restaurantes y locales comerciales en Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakE3bklBV3dtdy1VOUY3UzNhNWNMWUJVbDFESE5sUjZoS3BrcnkzZkVwaXVjVEVFNnRiejlrNFBuVm1XOWdlSEdvWEdEejhvc3lrVE0tT1JLaVEzdEo1YnhnNmx0V0JBamJ0cXlkWF9LV3Uzdlc0a3lObUtySTN2Tk9sREQ3NXJtQVNldmRxRkhmNWpYc3hUbEpLY2RPX244dDRZdWdVWEJBbVVFMWRpdFp5RjBITWRL0gHMAUFVX3lxTFB0dnFnRm1DNTVzSE1QbXVpVlllMnk3R2NTQlZtSXpVVFVNWWowUDBfcU90eUhSNlV1bFlvek1mcVBVRmVZUlV2bkl2RkYyQzFzdVpiY0VyNHVFaEw1Rnk0MXk3UkE2aG1yb3hWMmJzeG45R0hqU19ZenpRR1VvSm5lYlJTTnQ2WXZHakFHQTBLMFFsN0dKdHhxTnRnSFZ1TGVUVHc0X2E0bF9UakdISkdUYlAyenBqLWFqN29rbEVaajVrTDBFTXYtOVhKTw?oc=5",
-      "fecha": "2026-12-17T08:00:00.000Z",
-      "fuente": "Caracol Radio",
-      "imagen": ""
-    },
-    {
       "titulo": "Cogieron a El Frentón, señalado de millonarios robos en restaurantes y locales comerciales de Medellín",
       "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjIxQ3BqT210NTZ4QWdEWVRycXRQa0RrNTV1Z1NRV3RWVGEzTkR4cjh2X1ZYRlZVSFM1VTh1WjV6RDRwemh5V1V5MXVSZGkzVTJiTHE5dExLLUJMTGNkYWQ3dkVKSXBPWFpoYlF0ZG9aclM2bFV1ZHNOM2dESkxXeWN3aktkWS11QmR6cV8zYjkyMmR3RkQzRXNzRHhHbHpZVE5B?oc=5",
       "fecha": "2026-12-17T08:00:00.000Z",
       "fuente": "Yahoo",
+      "imagen": ""
+    },
+    {
+      "titulo": "Capturan a “El Frentón”, señalado de robar restaurantes y locales comerciales en Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakE3bklBV3dtdy1VOUY3UzNhNWNMWUJVbDFESE5sUjZoS3BrcnkzZkVwaXVjVEVFNnRiejlrNFBuVm1XOWdlSEdvWEdEejhvc3lrVE0tT1JLaVEzdEo1YnhnNmx0V0JBamJ0cXlkWF9LV3Uzdlc0a3lObUtySTN2Tk9sREQ3NXJtQVNldmRxRkhmNWpYc3hUbEpLY2RPX244dDRZdWdVWEJBbVVFMWRpdFp5RjBITWRL0gHMAUFVX3lxTFB0dnFnRm1DNTVzSE1QbXVpVlllMnk3R2NTQlZtSXpVVFVNWWowUDBfcU90eUhSNlV1bFlvek1mcVBVRmVZUlV2bkl2RkYyQzFzdVpiY0VyNHVFaEw1Rnk0MXk3UkE2aG1yb3hWMmJzeG45R0hqU19ZenpRR1VvSm5lYlJTTnQ2WXZHakFHQTBLMFFsN0dKdHhxTnRnSFZ1TGVUVHc0X2E0bF9UakdISkdUYlAyenBqLWFqN29rbEVaajVrTDBFTXYtOVhKTw?oc=5",
+      "fecha": "2026-12-17T08:00:00.000Z",
+      "fuente": "Caracol Radio",
       "imagen": ""
     },
     {
@@ -536,13 +543,6 @@
       "imagen": ""
     },
     {
-      "titulo": "El turismo y la gastronomía buscan superar un año de desafíos en Santa Marta",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnJYTmEzdmZ6OUtaeFNjekhQeS0yRi03b3ZXMnp5Vk9wZGlqcTFxSE1uRV95ZjRlN3BGNTVlaXZuMjdIT1RqTVZIS3otZllIc2llQzFtMHZhOUhmYmNvRVRwcGtDN0J3SnNSd01jNnljdWY5d2hyQWdHaWJRUWJEY0VaRVhNSC1Zdm1STnpyUkw2X1BxUngxRmdEZVZUaGI4NWt1aHNfRy04RzY3RWZDdC1MYWhWUHM1TlVMc29JR3ktTENnNjRB0gHbAUFVX3lxTE03d0ZpQ1M1czRJR3BxMXBhUC1OYzRuamN5em84NW5Ld2RDWFBBbHNUQ0VZWFZGNVEzSmJ3RmN4bHNNT1ZvdlVMM25LU3czbk5scGhQZkt3ZUZ2ZWlRbWx5T2FObmdBZlRNRTZYQXFfRzBUbFBXWi1BRDE0WXNxZkRVblpERV9fZ2ppb04xM3E3RE5sc3VQRVExekFqU19GbGdRdGQwS0V0UG9USnVNWEdDR0ZzWEZJb2Z5T2p1VmNvdERiLS1tYU5mT0NKUWdvTEloTmdMSkZWZWFBZw?oc=5",
-      "fecha": "2026-12-11T08:00:00.000Z",
-      "fuente": "El Espectador",
-      "imagen": ""
-    },
-    {
       "titulo": "Puerto del Carmen se llena de artesanía, música y gastronomía por Navidad",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXV5YWZkVnh1bUVCcW5HSXMwWkJLYWo0bFoyTjBzSHVZX0FPYnJ4LWdnOWNFRzZWTDJNTFlrNjRGYUE0c2xIWVBsSnBWY1I4VXVrcmhFQ1dOUlAzYXhabG9uWkNoYVZjY0t6X2h6V1ZqaDRhZUhmcEotZldTZV9Yc3cwQjlYb08wTVZTYUY0bW5pdjQ1SFZkUU5VRnNWazVxVVYyUjNwbFNzelpkX1ZoQ1c2SzgtZw?oc=5",
       "fecha": "2026-12-11T08:00:00.000Z",
@@ -550,17 +550,17 @@
       "imagen": ""
     },
     {
+      "titulo": "El turismo y la gastronomía buscan superar un año de desafíos en Santa Marta",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnJYTmEzdmZ6OUtaeFNjekhQeS0yRi03b3ZXMnp5Vk9wZGlqcTFxSE1uRV95ZjRlN3BGNTVlaXZuMjdIT1RqTVZIS3otZllIc2llQzFtMHZhOUhmYmNvRVRwcGtDN0J3SnNSd01jNnljdWY5d2hyQWdHaWJRUWJEY0VaRVhNSC1Zdm1STnpyUkw2X1BxUngxRmdEZVZUaGI4NWt1aHNfRy04RzY3RWZDdC1MYWhWUHM1TlVMc29JR3ktTENnNjRB0gHbAUFVX3lxTE03d0ZpQ1M1czRJR3BxMXBhUC1OYzRuamN5em84NW5Ld2RDWFBBbHNUQ0VZWFZGNVEzSmJ3RmN4bHNNT1ZvdlVMM25LU3czbk5scGhQZkt3ZUZ2ZWlRbWx5T2FObmdBZlRNRTZYQXFfRzBUbFBXWi1BRDE0WXNxZkRVblpERV9fZ2ppb04xM3E3RE5sc3VQRVExekFqU19GbGdRdGQwS0V0UG9USnVNWEdDR0ZzWEZJb2Z5T2p1VmNvdERiLS1tYU5mT0NKUWdvTEloTmdMSkZWZWFBZw?oc=5",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "fuente": "El Espectador",
+      "imagen": ""
+    },
+    {
       "titulo": "Santa Marta llega a la temporada alta con 22 restaurantes cerrados",
       "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWM3VHZVclBJUGVfaXpadlVmdldmajBHMnZnamN5bEV2MUlDNS0yR1Z2Wm13VTlXZE5KUnJvN1JCY0drTjQ2UEdzbmMtUXBRdHBlRFNIOVdEMTJjXzRDMnM3VmozYkx2b0lERDZkNV9wT0U1WXUza1RBcEVqRnBKSi0wMS1lcFZUU3Q4THZROXRFMEdrYjFybHdJb1BPc2NKbm9DN09yNGhKdjJ2OFpvX1pxeTVzZFBVbHlfbkxsSkR3aG85YW5nZjlqc3g1Zw?oc=5",
       "fecha": "2026-12-11T08:00:00.000Z",
       "fuente": "Tenemos Noticias",
-      "imagen": ""
-    },
-    {
-      "titulo": "Alcalde de Santa Marta anuncia gestiones para aliviar el cierre de 22 restaurantes",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUGJFU05keUJhVzlmeHhQdHZnRk5QQ0ZVbmYyTjFhOVdqaGktcXpzZTVoUWtKcW9wSjdKNnBtWm5qQjVuMVhlaG1ERjRicFYxTTRmV2d5bXVHSF9DNGVGU1VRaGNzTUdjOXM0c09ON0diRFliaFNnSzVWMVpHZnlLMmFqZzM2ckEyN19RQXB1WGN3eUJlYnl4NWVFVmxWS1ZabGZBeTFjZ1VFa3RPUzZFUEc0UkZtUFJzTC1fWGI4VjBGUU3SAcMBQVVfeXFMTW5mY3ZZM2NnMTQ4ekFHM0cxbjJIZEYyWmsxOS0yRkpsYkhlYXdKRklFTHNKazJwNWF5Sjd1MTlsdFJqNUJZUDZvRzhFUEVlb011aHdMaW9jdEJNTW1pYVdZUGlDdDdjTGFtZlVtQ29BcWFFVkZ1WW5PQWNJSEVKbFdVVFJ5aUJWVEVNNUI2cnlObWpROS0ydjVua2FubDFtZEZfdEZmN2JvZzRMVXhmODJQbFBna0hnaXdBTlRlblViUHVJ?oc=5",
-      "fecha": "2026-12-10T23:06:23.000Z",
-      "fuente": "Alerta",
       "imagen": ""
     }
   ]
