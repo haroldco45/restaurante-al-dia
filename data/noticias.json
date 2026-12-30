@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T07:32:15.439Z",
+  "actualizado": "2026-12-30T21:45:25.708Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
@@ -9,6 +9,13 @@
       "fecha": "2026-12-30T06:39:26.000Z",
       "fuente": "7 Caníbales",
       "imagen": ""
+    },
+    {
+      "titulo": "M&#225;s software y bares, menos confecci&#243;n: as&#237; cambiaron los negocios en Medell&#237;n en 2026",
+      "enlace": "https://abceconomia.co/2026/12/30/negocios-en-medellin-software-confeccion-2026/",
+      "fecha": "2026-12-30T03:37:00.000Z",
+      "fuente": "ABC Econom&#237;a",
+      "imagen": "http://www.bing.com/th?id=ONUT.Pakv22jDVUwE9B_vgUWKww&pid=News"
     },
     {
       "titulo": "¡Presto entró en liquidación! La famosa marca de hamburguesas no logró el plan de reorganización",
@@ -555,13 +562,6 @@
       "fecha": "2026-12-11T16:56:17.000Z",
       "fuente": "Minuto30",
       "imagen": ""
-    },
-    {
-      "titulo": "El turismo y la gastronom&#237;a buscan superar un a&#241;o de desaf&#237;os en Santa Marta",
-      "enlace": "https://www.msn.com/es-co/dinero/other/el-turismo-y-la-gastronom%C3%ADa-buscan-superar-un-a%C3%B1o-de-desaf%C3%ADos-en-santa-marta/ar-AA2jnoTp",
-      "fecha": "2026-12-11T13:03:00.000Z",
-      "fuente": "El Espectador on MSN",
-      "imagen": "http://www.bing.com/th?id=ONUT.hgJouR7yBKfbuD3RzWyj3w&pid=News"
     }
   ]
 }
