@@ -1,8 +1,15 @@
 {
-  "actualizado": "2027-01-01T12:01:36.964Z",
+  "actualizado": "2027-01-01T20:13:02.690Z",
   "zona": "America/Bogota",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Quiebras de restaurantes en EE. UU. alcanzaron récord en 2026 y podría continuar",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVlpb3p5SmVFR3ZYNk1tRjhjRFgxWnhNRG52Vk8tN2ZZOVRvYjRPWXB3eWs0UHEzVEx2OTJPVlMzZ2VhMTd0Zk9kcWNvLS1CSV90Z0w4Tjc4RE1Fbkw3QWhxVTJ0TFpfdXgxTGZ4MWFQbklpdE9zaXZ1RjAyb0pHaTFRMFY?oc=5",
+      "fecha": "2027-01-01T17:07:42.000Z",
+      "fuente": "Kienyke",
+      "imagen": ""
+    },
     {
       "titulo": "Cocina colombiana: un año de aplausos afuera y cuentas difíciles adentro",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0Y2bnJaVjBBMFBTMXdhZ3VHaWZWSlVpYjJpV1JXRll0eV9obHpUTWpSZk5OTm93RDZMR01Yd1dkZ2xHN1ZCbEJpS0hqMkp2MUJLOTk3YlVMLXNJV19GdG1yaFBXUGxKMG1qbmNqN3pEc2NJb0dlQ3doVWt4c1RvZGNpeFJTY2ZKOWZLeW16SEJLUnE5VjBJQ3RTQzlmU2FWTF80UlZxbW5KSW5oVS1saTFlT0N1SjdKeGpYYU43cGFFc2pwZlHSAcsBQVVfeXFMTkFic1dMWDRvWHY5T0t1MVFNUmxId09qSklSb0s4em8yUVA3M3FlRGhtYTFqQUFVMHhOb0YxM2RLV2VCR1pzTVR1QngwNGNxLWc5NThqRmZLb2FmTG52dmRLOGt5cWZUSEpCWnotcHNLbDl1Sl90Z0NBUThpZWUydVZwTGhmc3NTdnNFYnh3akV0TERCMmZDSTBMbGQ2RFNCc2JFT1dkSlNNeWJKNzc3RFk5U2NiUm0ybEVGRW0tOVZSMlRGMzVVSUVhZlU?oc=5",
@@ -172,10 +179,10 @@
       "imagen": "http://www.bing.com/th?id=ONUT.DahvjfKh-6VcDyXNnSvkwA&pid=News"
     },
     {
-      "titulo": "La alta cocina colombiana gana reconocimiento internacional, pero enfrenta un sector bajo presi&#243;n",
-      "enlace": "https://www.msn.com/es-co/noticias/otras/la-alta-cocina-colombiana-gana-reconocimiento-internacional-pero-enfrenta-un-sector-bajo-presi%C3%B3n/ar-AA2jZvG9",
-      "fecha": "2026-12-20T09:31:51.000Z",
-      "fuente": "Portafolio on MSN",
+      "titulo": "La alta cocina colombiana gana reconocimiento internacional, pero enfrenta un sector bajo presión",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeEZIa01oeGNBVm9DZUtIczc4azNCT2oyTVRIRHNiUF85RW9maXdFRmhUZHBHV3lTN0VkYlFuSllrNU1kMk5TeFlYZHVrTnFYc2tkcG5Dc0JTdEVyRnZEdmpka0IxLTlneWtldVRpR2VGTVo0X0tlQ09FOTJ6OGdSWG5CUmF1WEdxQlllRDVkd0ZFZExUZkYtV2s2SG95eGdkbWpvT2txVUNmcmtOcXRpOXJ2T1p3dGtpNmVlWmtjREhRTUR6WnlndUJWOTQxRG9xOHV5ZlNMSXVsVWwtdlUyYdIB5gFBVV95cUxNVVZOODZTbF9XbUxrQ09QZ1hJOWNfM0V0SmtrdV9qcHdjTEo5RXVXR0IwS2M1ZjQ2VDlvYXJFOEZ0YUVmMlVuTDE0cXo0eU01NmlVNUN4cjY3VDM4bjFSMndWUnl4QXVYMG1vbzdXTkNlN2lLQVI5Ty1qOVF2MXJZR25WYkt2cnJ3VlZTNDM0RG9UV1poTkFZdmNpbXNBSGVjT1NRd2NoRFlqVjVjRDVRdzNFcGpBZUh2WlBHSXJfUDNPS0FZSDBCWlFDVjBZQVpoeU5PYUpTVUxhTnhKTmdMVExySkRFZw?oc=5",
+      "fecha": "2026-12-20T17:31:04.000Z",
+      "fuente": "Portafolio.co",
       "imagen": "http://www.bing.com/th?id=ONUT.tIwmV1vS5i2iR8fjpHvzkQ&pid=News"
     },
     {
@@ -375,17 +382,17 @@
       "imagen": ""
     },
     {
-      "titulo": "Cogieron a El Frentón, señalado de millonarios robos en restaurantes y locales comerciales de Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjIxQ3BqT210NTZ4QWdEWVRycXRQa0RrNTV1Z1NRV3RWVGEzTkR4cjh2X1ZYRlZVSFM1VTh1WjV6RDRwemh5V1V5MXVSZGkzVTJiTHE5dExLLUJMTGNkYWQ3dkVKSXBPWFpoYlF0ZG9aclM2bFV1ZHNOM2dESkxXeWN3aktkWS11QmR6cV8zYjkyMmR3RkQzRXNzRHhHbHpZVE5B?oc=5",
-      "fecha": "2026-12-17T08:00:00.000Z",
-      "fuente": "Yahoo",
-      "imagen": ""
-    },
-    {
       "titulo": "EN VIDEO | Así fue como identificaron a alias ‘El Frentón’, señalado de cometer millonarios hurtos a restaurantes de un centro comercial en Medellín",
       "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZzlJNnR2VDJWTzJIQkxNS0NLR1dYUUlOaXBBeHlEWlFmeVNNTWstU25CSUJkZVhaVWkwc3ViOGZpUVlGNkdtVDRqUWRCUDRWYm1ObmMwMmhZa2dCX0tUZHJjWlVtNmJsODFJVjhQU3daYWl1OTFSdklIZF9WUUFjZEUwWmhvdlZnWkZkN05VV2d4Q1VmOUUzRmNmUVg0ekVCeDFndzlpZVh0aWtBU0dGaHc5aEh3Q1BOWTBhc3pDZjQ1ODFKT0NCcjdDaEJEVE9KSXRfYmN4dm1aRE5GUWNNVFhyTTJsWG9NUmcxMlpMaFNsWUlDTWxoSEFmbHF3WloyOEhobFdBMjk4UzVraHlSMVg2X0VSeFHSAaMCQVVfeXFMT1ZNTGwwV3dPV3JLWTdOX01VMkRtUjlUQ3R3M1ljMFVxYjVZcnZkci1MNHRjS0RHYjdfTU41bzZzSjZUREktbmJLdFMtMkR1c2VGYWlHam1QZDBhY21TUjN3UGQzc2x5cHdIbWFkX2NCMl9IWWwzc0c4cjBoMWpsSFkzM3BSY1RXVW5iVTNaSUhVTDNrbXpadEhONTI3ZFZUTHM0X3pKekpTeWVBbHl1cHRQOHU1MHNITTRIUmJCUmhSUWRid1REbGZWNGZOYVVCX0ttYms0VjdWcnNfTTZNWl9waEUtdmJTQ01uSmJIS1Rndk9PaXNGQ1U3RzdKTGVYNEo4VzIwbmI2WEpULXZnbk1nbE5pMG5aOFRaTUVmVTNLOXlR?oc=5",
       "fecha": "2026-12-17T08:00:00.000Z",
       "fuente": "Teleantioquia",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cogieron a El Frentón, señalado de millonarios robos en restaurantes y locales comerciales de Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjIxQ3BqT210NTZ4QWdEWVRycXRQa0RrNTV1Z1NRV3RWVGEzTkR4cjh2X1ZYRlZVSFM1VTh1WjV6RDRwemh5V1V5MXVSZGkzVTJiTHE5dExLLUJMTGNkYWQ3dkVKSXBPWFpoYlF0ZG9aclM2bFV1ZHNOM2dESkxXeWN3aktkWS11QmR6cV8zYjkyMmR3RkQzRXNzRHhHbHpZVE5B?oc=5",
+      "fecha": "2026-12-17T08:00:00.000Z",
+      "fuente": "Yahoo",
       "imagen": ""
     },
     {
@@ -487,13 +494,6 @@
       "imagen": ""
     },
     {
-      "titulo": "El Corte Inglés de A Coruña acoge mañana la firma del libro La cocina hace hogar. Recetas de familia",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZkg4VjJnZHVnWWVZbUhTQVM4OVNFSlJHa2JCaVB3dnZZUkppTWVYVUxJSWJ1SkJ6Q2NUMkt4WG5ZdElPOWM5Ty16RXNhMGd6d2VEa1NCQnVtbzM2VnktQWhHLVZRdVRDRDh5VHdTYTRWYlJaZGxwR1JXSm1NWHFNdU9Udld6RHdhRV9sZVhLcDJUMlN6S3ByeDFOekktWjNObElQOGZQcV9YNFJUb0YwQkdEdmNkUFdjZGkxWlFYMzg1cmlEWmViNzM0TmI0NWQ3bWlsa0R4SDg4QkE?oc=5",
-      "fecha": "2026-12-15T13:22:00.000Z",
-      "fuente": "GaliciaPress",
-      "imagen": ""
-    },
-    {
       "titulo": "Presto relanza su marca evocando las raíces del restaurante con su logo de 1981",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1dTZVAtRG5GMU5vbDJWVm9PeXZHVnJyNEJFYjJMb0VQVVZhenJfcmpZdS1mT0Y1ZEY4azctODZYYWdlRmhmb3pOWjZJbGRVRGlxWjdBU2JPYjkwTVRTcFZyMnlMVEZyNF80dUQyMlBOalZjc25kWTJySHhwTXRyaG12Mld4WDdGVGcxV2pKZ2N1TUdGWjZkRGp1MS1nNUt4UkJvQThGeVkyOW0xcGhVbmc3Nm1FSHNlWXVsSlJUZ0XSAcABQVVfeXFMT0NsRUk1ZF9NY2owWjdBa2ZvX2lyMTNDcTJrekx3dU9uSUhrem5GQlpXTlViT0NELW1GRjZkcE9nOU05SWtILWtMc2FBZmJVRHFfTkpzQ0Y4UzM0dmRXRWkxV2ZIdnZVS1ptUGpiV1BGTllpUlNxS2NoOXQyd0pOZWJQMEcxNnF5RVZnMGY0dEtWTDliQ1ZrVnhKY3VTazJacGtkOFVaSV9kWE1ZRXpuaVpuU2ZGbDNyYUV5V3l4emhp?oc=5",
       "fecha": "2026-12-15T08:00:00.000Z",
@@ -501,10 +501,10 @@
       "imagen": ""
     },
     {
-      "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusión de propuesta para cambiar el Impoconsumo por IVA diferencial | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR005Y1JnYVV5a250amVsbm02Ml94UHdiZW50UWx0TTljYVVOaC10c0Z5Vnp5N2lhYmxLTXl2WG1TVmR1VDlGMFlzRy1pT3BVTW11d2M5bVBFOV9hdW9udElmUFpQOUtEX0VIUzljTXRySFVHSElzdXNvd3RGM3JQMnNMV2REaUtjMjRmbVBFanhIRmdvU0kyUjFvVmZHWExBTUllWTRGZFMzMEpVcVIyZ0MtdUhXUUhwRkJF0gHAAUFVX3lxTE9oUVQ4SVJpRW01ei1nTTVhd3lJek53UWtza2pkQWRPd1h6OUtYVVVFUTBWQ3o5cjFfSnpNcUd4MndvSDRfcXRvbVNMOWMwTl9TVjVIN25sRVZTeXRRcVQ3WTQzSmZocGw0Q2FDQ2dkYzdRcUNqQ2VGcGFhOFdHTlhuemhlR3NkQ2VnNzVNRjQzTmRBalRRZHdBdGFHQ2RnbXhxajI1SEZQOEVacFRKN2xhYTdydHN5U3F6LWFtQkpGbg?oc=5",
+      "titulo": "El Corte Inglés de A Coruña acoge mañana la firma del libro La cocina hace hogar. Recetas de familia",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZkg4VjJnZHVnWWVZbUhTQVM4OVNFSlJHa2JCaVB3dnZZUkppTWVYVUxJSWJ1SkJ6Q2NUMkt4WG5ZdElPOWM5Ty16RXNhMGd6d2VEa1NCQnVtbzM2VnktQWhHLVZRdVRDRDh5VHdTYTRWYlJaZGxwR1JXSm1NWHFNdU9Udld6RHdhRV9sZVhLcDJUMlN6S3ByeDFOekktWjNObElQOGZQcV9YNFJUb0YwQkdEdmNkUFdjZGkxWlFYMzg1cmlEWmViNzM0TmI0NWQ3bWlsa0R4SDg4QkE?oc=5",
       "fecha": "2026-12-15T08:00:00.000Z",
-      "fuente": "El Colombiano",
+      "fuente": "GaliciaPress",
       "imagen": ""
     },
     {
@@ -512,6 +512,13 @@
       "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNTZxeXQ3ZGZ5TVdUd1Nza0J2bkUtbEhrWVRSMGJaYnM5UGI4SFQxRnZ2ZnY4eUJiLU9uVmxIS0dLVWJhN0xDZW95Uy0wT1M2ZUdkLTEzcjNCelJqNGx2Rmp2MG9aUXRlc3VFLS1NVWtrRkVhSWxKZ3duZGN5ZXVGZ3RwTEFoM3F3X3JqaGoyRFdBQVdWLVJOWlBlSGRlZHNhai03dG9yWFB5Zm8xMEMtWHVGdWpST3ZRaU1PVzNYOVNoTV91czhHSQ?oc=5",
       "fecha": "2026-12-15T08:00:00.000Z",
       "fuente": "hoy diario del magdalena",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ley de Rescate: gremio de bares y restaurantes cuestiona exclusión de propuesta para cambiar el Impoconsumo por IVA diferencial | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR005Y1JnYVV5a250amVsbm02Ml94UHdiZW50UWx0TTljYVVOaC10c0Z5Vnp5N2lhYmxLTXl2WG1TVmR1VDlGMFlzRy1pT3BVTW11d2M5bVBFOV9hdW9udElmUFpQOUtEX0VIUzljTXRySFVHSElzdXNvd3RGM3JQMnNMV2REaUtjMjRmbVBFanhIRmdvU0kyUjFvVmZHWExBTUllWTRGZFMzMEpVcVIyZ0MtdUhXUUhwRkJF0gHAAUFVX3lxTE9oUVQ4SVJpRW01ei1nTTVhd3lJek53UWtza2pkQWRPd1h6OUtYVVVFUTBWQ3o5cjFfSnpNcUd4MndvSDRfcXRvbVNMOWMwTl9TVjVIN25sRVZTeXRRcVQ3WTQzSmZocGw0Q2FDQ2dkYzdRcUNqQ2VGcGFhOFdHTlhuemhlR3NkQ2VnNzVNRjQzTmRBalRRZHdBdGFHQ2RnbXhxajI1SEZQOEVacFRKN2xhYTdydHN5U3F6LWFtQkpGbg?oc=5",
+      "fecha": "2026-12-15T08:00:00.000Z",
+      "fuente": "El Colombiano",
       "imagen": ""
     },
     {
@@ -554,13 +561,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRmtZWDB1RDV0aEoxd3BHRGFhRmF3S2tXZUFBdmtieFBSblRvZXZQSlAxVG14MWNCOWl5bVRkNy1lVFpNR2ZtM1JZbnd6Q1Nyd2JwTXRjUnBma0ZaQTdULXhGQWtJMkQ2ZVFWdkpRVUhLdzdUQ1hJc0hCUzVjS29RZFRRTkMxLXBhWlJ0YzdHLVB4ZFBEb21oakVYR3NEb3AtTkFQcDlpODlQbGtlM0I0TmdNOVdTVEF3REQ1V2hycjMwT21kMDY4S3FlMEZwQmRVTzFnY3NkYlZWS2xlRGkzOXBRLUwwMEwwdThJM0pVblNGaUQtWWVr0gH8AUFVX3lxTE1EVVdDNU12dTRLdWw0VTB5LXZreVRkNWtxeVFpODhyNXpSU3hfOXFhc0kzdi0wV3ZsUDBlRVI0YlpONWMtZjE1dUJEQUNvaXNxUGlSaDlyc3dpbDRqd0FmMl9VRXZWTDBhQVFGX1NneGpnOTl6TEdDeV9UdlNIajZ6MXlmREdEUnVXZUtZM29HTFp0dDhtUXRfWGZ2TnU3cHU4dk5vaWpCb3VGcThaWWpjOWNyWTIwVmxscVEwQW15blVuazlLOGtMcDhhbWl1LUZzXzJuYllUd2wwcnB4NTBRcTRlNl93UzVOeXhtVF9mODVCbVRwcUluY2k5NQ?oc=5",
       "fecha": "2026-12-13T08:00:00.000Z",
       "fuente": "Imagen de Veracruz",
-      "imagen": ""
-    },
-    {
-      "titulo": "Situación de la gastronomía colombiana entre galardones internacionales y crisis financiera",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblQ5cHR4SFNoV1ZWSThnSzQxTF9Fc1pqYWR4aDliYUY1MEw3Qm9FQnp0a053cU5CcnJKV2ppd1ZLZm1rX2hCaF9hNW5aUkUyMmY1WnZCX3k5VERRZGZ2T01rZm9uZmxKdDJpX09oWXIxR1RWdDdtRXdTa3B6d2pHeVRPT2RlMGI1MzREVTRsRV9RYVU4TW9nQl95cnFWWUtlN1JLVGRTSHZWTDZ1NlhZUlpFSklxMDdJ?oc=5",
-      "fecha": "2026-12-13T08:00:00.000Z",
-      "fuente": "IFM Noticias",
       "imagen": ""
     }
   ]
